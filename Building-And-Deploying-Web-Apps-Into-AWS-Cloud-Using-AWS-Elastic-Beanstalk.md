@@ -1,14 +1,22 @@
 <properties pageTitle="Building And Deploying Web Apps Into AWS Cloud Using AWS Elastic Beanstalk" metaKeywords="" description="Learn how to deploy an application in AWS Elastic Beanstalk" metaCanonical="" services="AWS-management" documentationCenter="Elastic Beanstalk" title="Building And Deploying Web Apps Into AWS Cloud Using AWS Elastic Beanstalk" authors="AccelFrontline" solutions="" manager="AccelFrontline" editor="" />
 
 <tags ms.service="Elastic Beanstalk-management" ms.workload="mobile" ms.tgt_pltfrm="na" ms.devlang="na" ms.topic="article" ms.date="11/26/2014" ms.author="AccelFrontline" />
-##<a name="introduction"></a>Introduction
-Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
+
+This guide shows you how to deploy and manage web apps in Amazon Web Services (AWS) cloud platform using AWS Elastic Beanstalk.
+ You will learn how to:
+• Create web app in AWS with AWS Elastic Beanstalk
+• Deploy web apps into AWS using AWS Elastic Beanstalk
+• Monitor web apps in AWS
+• Auto scaling the web apps in AWS
+
 ###Table of Contents
 * [Introduction][]
 * [What is Elastic Beanstalk][]
 * [Why we are using Elastic Beanstalk][]
 * [How we can use Elastic Beanstalk][]
 
+##<a name="introduction"></a>Introduction
+Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
 
 ##<a name="what-is-elastic-beanstalk"> </a>What is Elastic Beanstalk
 AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.<br><br>
