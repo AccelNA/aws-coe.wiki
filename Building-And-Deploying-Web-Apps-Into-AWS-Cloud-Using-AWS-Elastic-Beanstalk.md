@@ -127,9 +127,9 @@ Before starting CLI method we should need some configuration. Here explained con
 **Step 4:** You should setup environment variable in windows. First locate your CLI Tool folder after downloaded. Then setup you environment variable.
 ![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb13.png)<br>
 **Step 5:** Take your command prompt .Then redirect to your application page by using DOS command  <br>
-    **cd c:\your application folder path**<br>
-**Step 6:**Initialize GIT by **git init** command.
-**Step 7:**Add files and folder to Git by **git add filename**.If you need to add entire folder then use **git add .** [Note: ‘.’ Is important]. 
+    **cd c:\your application folder path** <br>
+**Step 6:** Initialize GIT by **git init** command.
+**Step 7:** Add files and folder to Git by **git add filename**.If you need to add entire folder then use **git add .** [Note: ‘.’ Is important]. 
 **Step 8:** Commit the current files or folders .use the command **git commit -m "comments"**.The comment specify any comment related to commit.
 **Step 9:** For initializing Elastic Beanstalk you can type command **eb start**.
 **Step 10:** Then proceed with following information like
