@@ -60,17 +60,17 @@ Then it will redirect to next page as showing on step2.<br><br>
 <br>
 If any Elastic Beanstalk application already exists you should follow another step.If you need now then jump to [here][].Else you can follow these steps.<br><br>
 Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)
-When we are selecting platform as PHP then default running environment will display just under dropdown box .we can easy to change these environment by change default link. When we click on change default link two more drop down box will display with version and loading balancing or single instance technology. Image as shown below.<br>
-![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br>
-Now ready to click on **Launch Now** button. But before click on this button you need some idea about two parameter **Select version** and **Environment Type** <br>
-The Select version drop down box contains the version of your programming language and which platform you need.<br>
+When we are selecting platform as PHP then default running environment will display just under dropdown box.we can easy to change these environment by click default link.When we click on change default link two more drop down box will display with version and loading balancing or single instance technology. Image as shown below.<br>
+![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br><br>
+Now ready to click on **Launch Now** button. But before click on this button you need some idea about two parameter **Select version** and **Environment Type** <br>.<br>
+The **Select version** drop down box contains the version of your programming language and which platform you need.<br>
 Depending on your application you can choose single instance or Load balancing-auto scaling instance. If your application is small and there is no traffic then single instance is enough .Otherwise depending on your application you can choose Load balancing. Single instance is low cost rather than load balancing .<br><br>
-Then click on **Launch Now** button.<br>
-After several minute environment will ready for use. Here some important action will going on after click on **Launch Now** button. The actions are<br>
-(1)	Creating AWS Beanstalk application named **My First Elastic Beanstalk Application**.<br>
-(2)	Creating new **Sample Application** in this environment.<br>
-(3)	Launching new environment named **Default-environment**.<br>
-(4)	The above **sample application** automatically deploy into **Default-environment**.<br>
+Then click on **Launch Now** button.<br><br>
+After several minute environment will ready for use. Here some important action will going on after click on **Launch Now** button. The actions are:<br>
+* Creating AWS Beanstalk application named **My First Elastic Beanstalk Application**.<br>
+* Creating new **Sample Application** in this environment.<br>
+* Launching new environment named **Default-environment**.<br>
+* The above **sample application** automatically deploy into **Default-environment**.<br>
 
 Then we will get a window as shown below <br>![Launching first application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb5.png)<br>
 
