@@ -1,4 +1,3 @@
-Building And Deploying Web Apps Into AWS Cloud Using AWS Elastic Beanstalk
 **Welcome to the aws-coe wiki!**
 
 **AWS Elastic Beanstalk**<br>
