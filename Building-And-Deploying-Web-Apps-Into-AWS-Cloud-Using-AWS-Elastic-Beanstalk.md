@@ -50,15 +50,15 @@ Let’s Move detail view in each deploying method.
 ####<a name="Use-Amazon-management-console"></a>Use Amazon management console
 Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.[ sign up here](https://www.amazon.com/ap/register?openid.pape.max_auth_age=0&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&prevRID=07ZVRA23C57NEPK8VEK9&pageId=usflex&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.assoc_handle=usflex&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dnav_ya_signin)<br><br>
 Now we have amazon account .Let’s move to management console page.<br><br>
-**Step 1:** This is the entry point of your Elastic Beans talk. Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
+**Step 1:** This is the entry point of your Elastic Beanstalk.Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb1.png)
 <br>
 Then it will redirect to next page as showing on step2.<br><br>
-**Step 2**: In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page. Select any region as shown below.<br>
+**Step 2**: In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page.Select any region as shown below.<br>
 ![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
 <br>
-If any Elastic Beanstalk application already exists you should follow another step .If you need now then jump to **[Beanstalk application already exists]**. Else you can follow these steps.<br>
+If any Elastic Beanstalk application already exists you should follow another step .If you need now then jump to <a name="Beanstalk-application-already-exists"></a>Beanstalk application already exists.Else you can follow these steps.<br>
 Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)<br>
 When we are selecting platform as PHP then default running environment will display just under dropdown box .we can easy to change these environment by change default link. When we click on change default link two more drop down box will display with version and loading balancing or single instance technology. Image as shown below.<br>
 ![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br>
