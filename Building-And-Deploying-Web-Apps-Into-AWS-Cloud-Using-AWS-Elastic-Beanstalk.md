@@ -89,14 +89,13 @@ For this purpose,you need click on Upload and Deploy button as shown below:<br>
 ![Deploy Application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb7.png)<br><br>
 It generate a popup window:<br>
 ![Versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb8.png)<br><br>
-First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button**.<br><br>That’s it<br><br>.It may take several minutes.Then URL is ready for use.Just click on that URL.
+First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button**.<br>That’s it.<br>It may take several minutes.Then URL is ready for use.Just click on that URL.
 ####<a name="Beanstalk-application-already-exists"></a>Beanstalk application already exists
-**Step 1:** Click **Create New Environment**.<br>
-**Step 2:** The second step screen as follows<br>
+**Step 1:** Click **Create New Environment**.Then a generated screen as follows:<br>
 ![Environment type](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb9.png)<br>
-In this page, The first drop down box showing Environment tier .The first value is web server, which is used for handling web request .The second value worker tier ,which is used for background job.<br><br>
-The second drop down is used for select your platform.<br><br>
-The third drop down specify single or load balancing instance .<br><br>
+In the above image,The first drop down box showing Environment tier.The first value is web server, which is used for handling web request .The second value worker tier ,which is used for background job.<br><br>
+The second drop down is used for select your platform.<br>
+The third drop down specify single or load balancing instance .<br>
 After you select these entire values click **next** button<br>
 <br><br>
 ![Application versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb10.png)<br>
