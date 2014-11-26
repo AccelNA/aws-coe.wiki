@@ -27,4 +27,12 @@ You can concentrate only to your writing code not for configuration because Elas
 
 **(4)	Full control over resources<br>**
 You can easily implement Amazon provides resources and your own resources without any barrier.
+
+
+**How we can use Elastic Beanstalk?**
+Amazon provides different method to deploy your application. These are 
+(1)	Use Amazon management console
+(2)	Command Line interface(CLI)
+(3)	Integrated tool with Visual studio or Eclipse.
+
   
