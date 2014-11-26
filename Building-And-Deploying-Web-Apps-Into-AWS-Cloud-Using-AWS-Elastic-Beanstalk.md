@@ -7,6 +7,7 @@ Amazon web service provides different services .Each service expose an area of f
 * [Introduction][]
 * [What is Elastic Beanstalk][]
 * [Why we are using Elastic Beanstalk][]
+* *[Elastic Beanstalk simple to use][]
 * [How we can use Elastic Beanstalk][]
 
 
@@ -16,12 +17,12 @@ You can simply upload your code which was developed in your favorite language li
 Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2][],[S3][],[RDS][] and [Cloudwatch][] in scalable infrastructure.<br><br>
 If you are using IDE like Visual studio or Eclipse then it is great news for you. These two IDE provides integrate tool for deploy and manage your application within in these IDE. But if you are using other tools then don’t worry! Amazon provides good SDK kit for you.<br><br>
 
-##<a name="Why-we-are-using-Elastic-Beanstalk"> </a>Why we are using Elastic Beanstalk?
+##<a name="Why-we-are-using-Elastic-Beanstalk"> </a>Why we are using Elastic Beanstalk
 In web world, there are number of option for deploying web applications. But deploying scalable application can bring some complexities. You need to solve these complexities yourself. But Elastic Beanstalk replaces these headaches with some clicks. Elastic Beanstalk provides complete scalable solutions without manual configurations.<br><br>
 A scalable web application bring additional resources automatically rather than manual configuration. These scalable infrastructures include application servers, Database servers, load balancer, log aggregation, firewall, monitoring, and alerting.
 
 ####Elastic Beanstalk provides number of benefits both in technical and business areas.<br>
-#####(1)Elastic Beanstalk simple to use 
+#####(1)<a name="Elastic-Beanstalk-simple-to-use"> </a>Elastic Beanstalk simple to use
 Elastic beanstalk is pretty straight forward. Amazon provides Management console, Command line interface (CLI) or IDE such as Visual studio and Eclipse to upload your application. Elastic beanstalk is the fastest and simplest way to deploy your application.
 #####(2)Auto scaling facility
 According to your needs Elastic Beanstalks scale your application up and down instead of manual configuration as normal.
@@ -129,3 +130,4 @@ Before starting CLI method we should need some configuration. Here explained con
 [S3]:http://aws.amazon.com/s3/
 [RDS]:http://aws.amazon.com/rds/
 [Cloudwatch]:http://aws.amazon.com/cloudwatch/
+[Elastic Beanstalk simple to use]:#Elastic-Beanstalk-simple-to-use
