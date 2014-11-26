@@ -19,9 +19,9 @@ If you are using IDE like Visual studio or Eclipse then it is great news for you
 ##<a name="Why-we-are-using-Elastic-Beanstalk"> </a>Why we are using Elastic Beanstalk?
 In web world, there are number of option for deploying web applications. But deploying scalable application can bring some complexities. You need to solve these complexities yourself. But Elastic Beanstalk replaces these headaches with some clicks. Elastic Beanstalk provides complete scalable solutions without manual configurations.<br><br>
 A scalable web application bring additional resources automatically rather than manual configuration. These scalable infrastructures include application servers, Database servers, load balancer, log aggregation, firewall, monitoring, and alerting.
-<br><br>
-###Elastic Beanstalk provides number of benefits both in technical and business areas.<br>
-####(1)	Elastic Beans talk simple to use <br>**
+
+####Elastic Beanstalk provides number of benefits both in technical and business areas.<br>
+#####(1)	Elastic Beans talk simple to use <br>**
 Elastic beanstalk is pretty straight forward. Amazon provides Management console, Command line interface (CLI) or IDE such as Visual studio and Eclipse to upload your application. Elastic beanstalk is the fastest and simplest way to deploy your application.
 
 **(2)	Auto scaling facility<br>**
