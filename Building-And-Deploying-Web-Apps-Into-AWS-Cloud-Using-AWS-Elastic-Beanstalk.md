@@ -145,6 +145,14 @@ Before starting CLI method we should need some configuration. Here explained con
 
 Then it will check with some permission.You can proceed these step without attaching instance profile. An application is created and it should be displayed on your dashboard.
 
+![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb14.png)<br>
+
+**Step 11:** Now we can start Elastic Beanstalk by **eb start** command.<br>
+**Step 12:** Then Deploy latest GIT commit on your environment.<br>
+**Step 13:**  Push all files **git aws.push** command.<br>
+That’s it ! your application is ready for use. The second method for deploy an application is over.<br>
+
+
 ####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
 
 
