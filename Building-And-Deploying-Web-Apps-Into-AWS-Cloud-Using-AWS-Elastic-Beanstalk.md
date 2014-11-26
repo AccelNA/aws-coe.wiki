@@ -93,9 +93,9 @@ First click on **Application Version** link and check your label name is unique 
 ####<a name="Beanstalk-application-already-exists"></a>Beanstalk application already exists
 **Step 1:** Click **Create New Environment**.Then a generated screen as follows:<br>
 ![Environment type](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb9.png)<br>
-In the above image,<br>The first drop down box showing Environment tier.The first value is web server, which is used for handling web request .The second value worker tier ,which is used for background job.<br>
-The second drop down is used for select your platform.<br>
-The third drop down specify single or load balancing instance .<br><br>
+In the above image,<br>* The first drop down box showing Environment tier.The first value is web server, which is used for handling web request .The second value worker tier ,which is used for background job.<br>
+* The second drop down is used for select your platform.<br>
+* The third drop down specify single or load balancing instance .<br><br>
 After you select these entire values click **next** button<br>
 ![Application versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb10.png)<br>
 In this page specie you application file and **[S3 URL]**.You have option to choose existing application or new application file upload. Then click **Next** button.<br><br>
