@@ -1,21 +1,19 @@
 **Welcome to the aws-coe wiki!**
 
 **AWS Elastic Beanstalk**<br>
-Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
+Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.<br>
 
 **What is Elastic Beanstalk?**<br>
-AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.
-You can simply upload your code which was developed in your favorite language like PHP, JAVA or any other language  and Elastic beanstalk automatically handles the deployment ,[load balancing] and [auto-scaling to application health monitoring].At the same time you should have full control over your application.
-Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2],[S3],[RDS] and [Cloudwatch] in scalable infrastructure.
-If you are using IDE like Visual studio or Eclipse then it is great news for you. These two IDE provides integrate tool for deploy and manage your application within in these IDE. But if you are using other tools then don’t worry! Amazon provides good SDK kit for you.. 
+AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.<br><br>
+You can simply upload your code which was developed in your favorite language like PHP, JAVA or any other language  and Elastic beanstalk automatically handles the deployment ,[load balancing] and [auto-scaling to application health monitoring].At the same time you should have full control over your application.<br>
+Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2],[S3],[RDS] and [Cloudwatch] in scalable infrastructure.<br><br>
+If you are using IDE like Visual studio or Eclipse then it is great news for you. These two IDE provides integrate tool for deploy and manage your application within in these IDE. But if you are using other tools then don’t worry! Amazon provides good SDK kit for you.. <br><br>
  
 **Why we are using Elastic Beanstalk?**<br>
-In web world, there are number of option for deploying web applications. But deploying scalable application can bring some complexities. You need to solve these complexities yourself. But Elastic Beanstalk replaces these headaches with some clicks. Elastic Beanstalk provides complete scalable solutions without manual configurations.
+In web world, there are number of option for deploying web applications. But deploying scalable application can bring some complexities. You need to solve these complexities yourself. But Elastic Beanstalk replaces these headaches with some clicks. Elastic Beanstalk provides complete scalable solutions without manual configurations.<br><br>
 A scalable web application bring additional resources automatically rather than manual configuration. These scalable infrastructures include application servers, Database servers, load balancer, log aggregation, firewall, monitoring, and alerting.
-
-
-Elastic Beanstalk provides number of benefits both in technical and business areas.
-
+<br><br><br>
+Elastic Beanstalk provides number of benefits both in technical and business areas.<br>
 **(1)	Elastic Beans talk simple to use <br>**
 Elastic beanstalk is pretty straight forward. Amazon provides Management console, Command line interface (CLI) or IDE such as Visual studio and Eclipse to upload your application. Elastic beanstalk is the fastest and simplest way to deploy your application.
 
@@ -52,10 +50,10 @@ Then it will redirect to next page as showing on step2.<br><br>
 If any Elastic Beanstalk application already exists you should follow another step .If you need now then jump to **[Beanstalk application already exists]**. Else you can follow these steps.<br>
 Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)<br>
 Now ready to click on **Launch Now** button. But before click on this button you need some idea about two parameter **Select version** and **Environment Type** <br>
-The Select version drop down box contains the version of your programming language and which platform you need.
+The Select version drop down box contains the version of your programming language and which platform you need.<br>
 Depending on your application you can choose single instance or Load balancing-auto scaling instance. If your application is small and there is no traffic then single instance is enough .Otherwise depending on your application you can choose Load balancing. Single instance is low cost rather than load balancing .<br><br>
 Then click on **Launch Now** button.<br>
-After several minute environment will ready for use. Here some important action will going on after click on **Launch Now** button. The actions are<br><br>
+After several minute environment will ready for use. Here some important action will going on after click on **Launch Now** button. The actions are<br>
 (1)	Creating AWS Beanstalk application named **My First Elastic Beanstalk Application**.<br>
 (2)	Creating new **Sample Application** in this environment.<br>
 (3)	Launching new environment named **Default-environment**.<br>
