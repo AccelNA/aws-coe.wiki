@@ -36,6 +36,7 @@ Amazon provides different method to deploy your application. These are
 (3)	Integrated tool with Visual studio or Eclipse.
 
 
+
 Let’s Move details view in each deploying method.
 Use Amazon management console 
 Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.
