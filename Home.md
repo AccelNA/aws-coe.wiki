@@ -3,8 +3,7 @@
 **AWS Elastic Beanstalk**<br>
 Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
 
-**What is Elastic Beanstalk?**
-
+**What is Elastic Beanstalk?**<br>
 AWS is an Easy to use amazon service for deploying and scaling web application and that services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.
 You can simply upload your code which was developed in your favorite language like PHP, JAVA or any other language  and Elastic beanstalk automatically handles the deployment ,[load balancing] and [auto-scaling to application health monitoring].At the same time you should have full control over your application.
 Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2],[S3],[RDS] and [Cloudwatch] in scalable infrastructure.
