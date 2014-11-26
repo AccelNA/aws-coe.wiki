@@ -1,10 +1,11 @@
 <properties pageTitle="Building And Deploying Web Apps Into AWS Cloud Using AWS Elastic Beanstalk" metaKeywords="" description="Learn how to deploy an application in AWS Elastic Beanstalk" metaCanonical="" services="AWS-management" documentationCenter="Elastic Beanstalk" title="Building And Deploying Web Apps Into AWS Cloud Using AWS Elastic Beanstalk" authors="AccelFrontline" solutions="" manager="AccelFrontline" editor="" />
 
 <tags ms.service="Elastic Beanstalk-management" ms.workload="mobile" ms.tgt_pltfrm="na" ms.devlang="na" ms.topic="article" ms.date="11/26/2014" ms.author="AccelFrontline" />
-<br>
+##<a name="introduction"></a>Introduction
 Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
-## In this topic
--   [What is Elastic Beanstalk][]
+###Table of Contents
+* [Introduction][]
+* [What is Elastic Beanstalk][]
 ## <a name="what-is-elastic-beanstalk"> </a>What is Elastic Beanstalk
 AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.<br><br>
 You can simply upload your code which was developed in your favorite language like PHP, JAVA or any other language  and Elastic beanstalk automatically handles the deployment ,[load balancing] and [auto-scaling to application health monitoring].At the same time you should have full control over your application.<br>
@@ -109,8 +110,8 @@ Amazon provides another method to deploy your application.You can choose this me
 <br>
 **Lets begin journey through CLI**<br>
 Before starting CLI method we should need some configuration. Here explained configuration for Windows operating system.<br>
-
-
+[introduction]:#introduction
+[What is Elastic Beanstalk]: #what-is-elastic-beanstalk
 
 
 
