@@ -4,10 +4,10 @@
 
 This guide shows you how to deploy and manage web apps in Amazon Web Services (AWS) cloud platform using AWS Elastic Beanstalk.
  You will learn how to:
-• Create web app in AWS with AWS Elastic Beanstalk
-• Deploy web apps into AWS using AWS Elastic Beanstalk
-• Monitor web apps in AWS
-• Auto scaling the web apps in AWS
+* Create web app in AWS with AWS Elastic Beanstalk
+* Deploy web apps into AWS using AWS Elastic Beanstalk
+* Monitor web apps in AWS
+* Auto scaling the web apps in AWS
 
 ###Table of Contents
 * [Introduction][]
