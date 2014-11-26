@@ -47,7 +47,7 @@ Amazon provides different method to deploy your application. These are
 
 
 Let’s Move detail view in each deploying method.
-#####<a name="Use-Amazon-management-console"></a>Use Amazon management console
+####<a name="Use-Amazon-management-console"></a>Use Amazon management console
 Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.[ sign up here](https://www.amazon.com/ap/register?openid.pape.max_auth_age=0&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&prevRID=07ZVRA23C57NEPK8VEK9&pageId=usflex&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.assoc_handle=usflex&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dnav_ya_signin)<br><br>
 Now we have amazon account .Let’s move to management console page.<br>
 **Step 1:** This is the entry point of your Elastic Beans talk. Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
@@ -114,7 +114,7 @@ Specify instance type, notification email address etc. Then click Next button.<b
 Your application is now ready for use.<br><br><br>
 
 
-#####<a name="Command-Line-interface"></a>Command Line interface(CLI)
+####<a name="Command-Line-interface"></a>Command Line interface(CLI)
 Amazon provides another method to deploy your application.You can choose this method if you are uncomforted with management console .But this method should have its own advantage. If you need to change single file from your application instead of entire zip folder then CLI method is more suitable than management console.<br>
 <br>
 **Lets begin journey through CLI**<br>
