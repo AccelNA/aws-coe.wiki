@@ -39,7 +39,7 @@ You can concentrate only to your writing code not for configuration because Elas
 You can easily implement Amazon provides resources and your own resources without any barrier.
 
 
-##<a name="How-we-can-use-Elastic-Beanstalk"> </a>How we can use Elastic Beanstalk
+##<a name="How-we-can-use-Elastic-Beanstalk"></a>How we can use Elastic Beanstalk
 Amazon provides different method to deploy your application. These are 
 #####(1)[Use Amazon management console][]
 #####(2)[Command Line interface][]
@@ -58,7 +58,7 @@ Then it will redirect to next page as showing on step2.<br><br>
 **Step 2**: In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page.Select any region as shown below.<br>
 ![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
 <br>
-If any Elastic Beanstalk application already exists you should follow another step.If you need now then jump to #####<a name="Beanstalk-application-already-exists"></a>here.Else you can follow these steps.<br>
+If any Elastic Beanstalk application already exists you should follow another step.If you need now then jump to [here][].Else you can follow these steps.<br>
 Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)<br>
 When we are selecting platform as PHP then default running environment will display just under dropdown box .we can easy to change these environment by change default link. When we click on change default link two more drop down box will display with version and loading balancing or single instance technology. Image as shown below.<br>
 ![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br>
@@ -89,7 +89,7 @@ For this purpose .you need click on Upload and Deploy button as shown below.<br>
 It will produce a popup window .<br>
 ![Versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb8.png)<br><br>
 First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button** .That’s it . It may take several minutes. Then URL is ready for use. Just click on that URL .<br><br><br>
-[Beanstalk application already exists][]
+<a name="Beanstalk-application-already-exists">Beanstalk application already exists</a>
 **Step 1:** Click **Create New Environment**.<br>
 **Step 2:** The second step screen as follows<br>
 ![Environment type](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb9.png)<br>
@@ -144,4 +144,4 @@ Before starting CLI method we should need some configuration. Here explained con
 [Use Amazon management console]:#Use-Amazon-management-console
 [Command Line interface]:#Command-Line-interface
 [Integrated tool with Visual studio or Eclipse]:#Integrated-tool-with-Visual-studio-or-Eclipse
-[Beanstalk-application-already-exists]:#Beanstalk application already exists
+[here]:#Beanstalk-application-already-exists
