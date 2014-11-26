@@ -109,9 +109,9 @@ If you need additional resources like **relational database** or **Virtual priva
 **Step 5: Configuration details**
 ![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb12.png)<br>
 Specify instance type, notification email address etc. Then click Next button.<br>
-**Step 6: Here you can add up to 7 unique key values**.
-**Step 7: It is a review page before launching the application and you application is now one click away**.
-**Step 8: Click Launch**
+**Step 6: Here you can add up to 7 unique key values**.<br>
+**Step 7: It is a review page before launching the application and you application is now one click away**.<br>
+**Step 8: Click Launch**<br>
 Your application is now ready for use.<br><br>
 
 
