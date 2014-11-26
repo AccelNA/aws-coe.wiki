@@ -43,7 +43,7 @@ You can easily implement Amazon provides resources and your own resources withou
 Amazon provides different method to deploy your application. These are 
 #####(1)[Use Amazon management console][]
 #####(2)[Command Line interface][]
-#####(3)[Integrated tool with Visual studio or Eclipse.][]
+#####(3)[Integrated tool with Visual studio or Eclipse][]
 
 
 Let’s Move detail view in each deploying method.
@@ -126,6 +126,9 @@ Before starting CLI method we should need some configuration. Here explained con
 **Step 4:** You should setup environment variable in windows. First locate your CLI Tool files after downloaded. Then setup you environment variable.
 
 
+####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
+
+
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
 [Why we are using Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
@@ -140,3 +143,4 @@ Before starting CLI method we should need some configuration. Here explained con
 [Elastic Beanstalk simple to use]:#Elastic-Beanstalk-simple-to-use
 [Use Amazon management console]:#Use-Amazon-management-console
 [Command Line interface]:#Command-Line-interface
+[Integrated tool with Visual studio or Eclipse]:#Integrated-tool-with-Visual-studio-or-Eclipse
