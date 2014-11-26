@@ -122,4 +122,7 @@ Before starting CLI method we should need some configuration. Here explained con
 
 
 [Introduction]: #introduction
+[What is Elastic Beanstalk]: #what-is-elastic-beanstalk
+[Why we are using Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
+[Introduction]: #introduction
   
