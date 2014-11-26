@@ -1,1 +1,111 @@
 Building And Deploying Web Apps Into AWS Cloud Using AWS Elastic Beanstalk
+**Welcome to the aws-coe wiki!**
+
+**AWS Elastic Beanstalk**<br>
+Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.<br>
+
+**What is Elastic Beanstalk?**<br>
+AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.<br><br>
+You can simply upload your code which was developed in your favorite language like PHP, JAVA or any other language  and Elastic beanstalk automatically handles the deployment ,[load balancing] and [auto-scaling to application health monitoring].At the same time you should have full control over your application.<br>
+Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2],[S3],[RDS] and [Cloudwatch] in scalable infrastructure.<br><br>
+If you are using IDE like Visual studio or Eclipse then it is great news for you. These two IDE provides integrate tool for deploy and manage your application within in these IDE. But if you are using other tools then don’t worry! Amazon provides good SDK kit for you.. <br><br>
+ 
+**Why we are using Elastic Beanstalk?**<br>
+In web world, there are number of option for deploying web applications. But deploying scalable application can bring some complexities. You need to solve these complexities yourself. But Elastic Beanstalk replaces these headaches with some clicks. Elastic Beanstalk provides complete scalable solutions without manual configurations.<br><br>
+A scalable web application bring additional resources automatically rather than manual configuration. These scalable infrastructures include application servers, Database servers, load balancer, log aggregation, firewall, monitoring, and alerting.
+<br><br><br>
+Elastic Beanstalk provides number of benefits both in technical and business areas.<br>
+**(1)	Elastic Beans talk simple to use <br>**
+Elastic beanstalk is pretty straight forward. Amazon provides Management console, Command line interface (CLI) or IDE such as Visual studio and Eclipse to upload your application. Elastic beanstalk is the fastest and simplest way to deploy your application.
+
+**(2)	Auto scaling facility<br>**
+According to your needs Elastic Beanstalks scale your application up and down instead of manual configuration as normal.
+
+**(3)	Fastest productivity<br>**
+You can concentrate only to your writing code not for configuration because Elastic Beanstalk will manage all these things .So time spending for configuration will reduce.
+
+**(4)	Full control over resources<br>**
+You can easily implement Amazon provides resources and your own resources without any barrier.
+
+
+**How we can use Elastic Beanstalk?**
+Amazon provides different method to deploy your application. These are 
+(1)	Use Amazon management console
+(2)	Command Line interface(CLI)
+(3)	Integrated tool with Visual studio or Eclipse.
+
+
+
+Let’s Move details view in each deploying method.
+Use Amazon management console 
+Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.[ sign up here](https://www.amazon.com/ap/register?openid.pape.max_auth_age=0&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&prevRID=07ZVRA23C57NEPK8VEK9&pageId=usflex&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.assoc_handle=usflex&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dnav_ya_signin)<br><br>
+Now we have amazon account .Let’s move to management console page.<br>
+**Step 1:** This is the entry point of your Elastic Beans talk. Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb1.png)
+<br>
+Then it will redirect to next page as showing on step2.<br><br>
+**Step 2**: In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page. Select any region as shown below.<br>
+![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
+<br>
+If any Elastic Beanstalk application already exists you should follow another step .If you need now then jump to **[Beanstalk application already exists]**. Else you can follow these steps.<br>
+Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)<br>
+When we are selecting platform as PHP then default running environment will display just under dropdown box .we can easy to change these environment by change default link. When we click on change default link two more drop down box will display with version and loading balancing or single instance technology. Image as shown below.<br>
+![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br>
+Now ready to click on **Launch Now** button. But before click on this button you need some idea about two parameter **Select version** and **Environment Type** <br>
+The Select version drop down box contains the version of your programming language and which platform you need.<br>
+Depending on your application you can choose single instance or Load balancing-auto scaling instance. If your application is small and there is no traffic then single instance is enough .Otherwise depending on your application you can choose Load balancing. Single instance is low cost rather than load balancing .<br><br>
+Then click on **Launch Now** button.<br>
+After several minute environment will ready for use. Here some important action will going on after click on **Launch Now** button. The actions are<br>
+(1)	Creating AWS Beanstalk application named **My First Elastic Beanstalk Application**.<br>
+(2)	Creating new **Sample Application** in this environment.<br>
+(3)	Launching new environment named **Default-environment**.<br>
+(4)	The above **sample application** automatically deploy into **Default-environment**.<br>
+
+Then we will get a window as shown below <br>![Launching first application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb5.png)<br>
+
+The **configuration menu** provides all setting like **Scaling, Instances, Notifications, Software Configuration, Updates and Deployments and Network tier** etc. We can change all these configuration according to your needs. <br><br>
+The **Log** provides all information about instance as log file. We can down last 100 line log information.<br>
+The **Monitoring** provides the details about CPU utilization network usage etc. We create Alarm according to that usage. <br>
+The **Alarms** is cloud watch alarm. If we set any alarm in **monitoring** page then it will display on this page.<br>
+The **Events** page shows all information and about this environment. We can easily filter these information. <br>
+The **Tags** page shows all meta data like Key-Value pair assigned to environment.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eg : **Key** is **Name** .Then **Value** is **Default-Environment**.<br>
+<br>
+The above Image have marked with label ONE(1) .Just click on that link new sample page will show on new tab.The new sample page as follows<br>![Success page](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb6.png)<br><br>
+Step 3: You need to deploy your own application.<br>
+For this purpose .you need click on Upload and Deploy button as shown below.<br>
+![Deploy Application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb7.png)<br><br>
+It will produce a popup window .<br>
+![Versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb8.png)<br><br>
+First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button** .That’s it . It may take several minutes. Then URL is ready for use. Just click on that URL .<br><br><br>
+**Beanstalk application already exists**<br>
+**Step 1:** Click **Create New Environment**.<br>
+**Step 2:** The second step screen as follows<br>
+![Environment type](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb9.png)<br>
+In this page, The first drop down box showing Environment tier .The first value is web server, which is used for handling web request .The second value worker tier ,which is used for background job.<br><br>
+The second drop down is used for select your platform.<br><br>
+The third drop down specify single or load balancing instance .<br><br>
+After you select these entire values click **next** button<br>
+<br><br>
+![Application versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb10.png)<br>
+In this page specie you application file and **[S3 URL]**.You have option to choose existing application or new application file upload. Then click **Next** button.<br><br>
+**Step 4: In this page specify environment name, URL and any descriptions. **<br>
+Here you have an option for availability of UR.Then click Next button.<br>
+![Environment Info](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb11.png)<br><br>
+**Step 5: Additional resources.**
+If you need additional resources like **relational database** or **Virtual private cloud** etc. then choose that parameter also.<br><br><br>
+**Step 6: Configuration details.**<br>
+![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb12.png)<br>
+Specify instance type, notification email address etc. Then click Next button.<br>
+**Step 7: Here you can add up to 7 unique key values.**<br><br>
+**Step 8: It is a review page before launching the application and you application is now one click away.**<br><br>
+**Step 9: Click Launch .**<br><br>
+Your application is now ready for use.<br><br><br>
+
+Deploy Your Application through Command Line interface (CLI)
+
+
+
+
+  
