@@ -114,9 +114,11 @@ Amazon provides another method to deploy your application.You can choose this me
 <br>
 **Lets begin journey through CLI**<br>
 Before starting CLI method we should need some configuration. Here explained configuration for Windows operating system.<br>
-[introduction]:#introduction
-[What is Elastic Beanstalk]: #what-is-elastic-beanstalk
-[Why we are using Elastic Beanstalk]:#Why-we-are-using-Elastic-Beanstalk
+Before starting CLI method we should need some configuration. Here explained configuration for Windows operating system.<br>
+**Step 1:** First download a **GIT** for Windows. Here the link **[https://windows.github.com/]**
+**Step 2:** After successful installation of GIT .we need some more configuration based on AWS-CLI tool.
+**Step 3:** Download and unzip Command Line Tool .Here the link for download  **[http://aws.amazon.com/code/6752709412171743] **
+**Step 4:** You should setup environment variable in windows. First locate your CLI Tool files after downloaded. Then setup you environment variable.
 
 
 
