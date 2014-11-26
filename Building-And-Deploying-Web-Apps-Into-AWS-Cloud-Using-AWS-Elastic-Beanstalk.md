@@ -123,8 +123,8 @@ Before starting CLI method we should need some configuration. Here explained con
 **Step 1:** First download and install GIT.<br>
 **Step 2:** After successful installation of GIT.we need some more configuration based on AWS-CLI tool.<br>
 **Step 3:** Download and unzip Command Line Tool.Here the link for download.<br>
-[http://aws.amazon.com/code/6752709412171743] **
-**Step 4:** You should setup environment variable in windows. First locate your CLI Tool files after downloaded. Then setup you environment variable.
+[http://aws.amazon.com/code/6752709412171743] **<br>
+**Step 4:** You should setup environment variable in windows. First locate your CLI Tool folder after downloaded. Then setup you environment variable.
 
 
 ####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
