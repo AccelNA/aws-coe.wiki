@@ -39,5 +39,5 @@ Amazon provides different method to deploy your application. These are
 
 Let’s Move details view in each deploying method.
 Use Amazon management console 
-Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.
+Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.[ sign up here](https://www.amazon.com/ap/register?openid.pape.max_auth_age=0&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&prevRID=07ZVRA23C57NEPK8VEK9&pageId=usflex&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.assoc_handle=usflex&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dnav_ya_signin)[
   
