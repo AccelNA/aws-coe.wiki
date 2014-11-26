@@ -42,7 +42,7 @@ You can easily implement Amazon provides resources and your own resources withou
 ##<a name="How-we-can-use-Elastic-Beanstalk"> </a>How we can use Elastic Beanstalk
 Amazon provides different method to deploy your application. These are 
 #####(1)[Use Amazon management console][]
-#####(2)[Command Line interface(CLI)][]
+#####(2)[ Command Line interface(CLI) ][]
 #####(3)[Integrated tool with Visual studio or Eclipse.][]
 
 
@@ -139,4 +139,4 @@ Before starting CLI method we should need some configuration. Here explained con
 [Cloudwatch]:http://aws.amazon.com/cloudwatch/
 [Elastic Beanstalk simple to use]:#Elastic-Beanstalk-simple-to-use
 [Use Amazon management console]:#Use-Amazon-management-console
-[Command Line interface]:#Command-Line-interface
+[Command Line interface (CLI)]:#Command-Line-interface
