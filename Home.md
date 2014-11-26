@@ -1,4 +1,3 @@
-<p style="font-family: verdana">
 **Welcome to the aws-coe wiki!**
 
 **AWS Elastic Beanstalk**<br>
@@ -45,6 +44,37 @@ Now we have amazon account .Let’s move to management console page.<br>
 **Step 1:** This is the entry point of your Elastic Beans talk. Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb1.png)
-</p>
+<br>
+Then it will redirect to next page as showing on step2.<br><br>
+**Step 2**: In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page. Select any region as shown below.<br>
+![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
+<br>
+If any Elastic Beanstalk application already exists you should follow another step .If you need now then jump to **[Beanstalk application already exists]**. Else you can follow these steps.<br>
+Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)<br>
+Now ready to click on **Launch Now** button. But before click on this button you need some idea about two parameter **Select version** and **Environment Type** <br>
+The Select version drop down box contains the version of your programming language and which platform you need.
+Depending on your application you can choose single instance or Load balancing-auto scaling instance. If your application is small and there is no traffic then single instance is enough .Otherwise depending on your application you can choose Load balancing. Single instance is low cost rather than load balancing .<br><br>
+Then click on **Launch Now** button.<br>
+After several minute environment will ready for use. Here some important action will going on after click on **Launch Now** button. The actions are<br><br>
+(1)	Creating AWS Beanstalk application named **My First Elastic Beanstalk Application**.<br>
+(2)	Creating new **Sample Application** in this environment.<br>
+(3)	Launching new environment named **Default-environment**.<br>
+(4)	The above **sample application** automatically deploy into **Default-environment**.<br>
+
+Then we will get a window as shown below <br>![Launching first application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br>
+
+The **configuration menu** provides all setting like **Scaling, Instances, Notifications, Software Configuration, Updates and Deployments and Network tier** etc. We can change all these configuration according to your needs. <br><br>
+The **Log** provides all information about instance as log file. We can down last 100 line log information.<br>
+The **Monitoring** provides the details about CPU utilization network usage etc. We create Alarm according to that usage. <br>
+The **Alarms** is cloud watch alarm. If we set any alarm in **monitoring** page then it will display on this page.<br>
+The **Events** page shows all information and about this environment. We can easily filter these information. <br>
+The **Tags** page shows all meta data like Key-Value pair assigned to environment.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eg : **Key** is **Name** .Then **Value** is **Default-Environment**.
+
+
+
+
+
+
 
   
