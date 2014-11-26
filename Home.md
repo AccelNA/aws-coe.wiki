@@ -1,4 +1,4 @@
-**Welcome to the aws-coe wiki!**
+<P style="font-family: calibri(body)">**Welcome to the aws-coe wiki!**
 
 **AWS Elastic Beanstalk**<br>
 Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
@@ -44,5 +44,6 @@ Now we have amazon account .Let’s move to management console page.<br>
 **Step 1:** This is the entry point of your Elastic Beans talk. Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb1.png)
+</p>
 
   
