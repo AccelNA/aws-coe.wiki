@@ -55,7 +55,7 @@ Now we have amazon account .Let’s move to management console page.<br><br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb1.png)
 <br>
 Then it will redirect to next page as showing on step2.<br><br>
-**Step 2**: In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page.Select any region as shown below.<br>
+**Step 2:** In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page.Select any region as shown below.<br>
 ![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
 <br>
 If any Elastic Beanstalk application already exists you should follow another step.If you need now then jump to [here][].Else you can follow these steps.<br><br>
@@ -83,13 +83,13 @@ The **Events** page shows all information and about this environment. We can eas
 The **Tags** page shows all meta data like Key-Value pair assigned to environment.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eg : **Key** is **Name** .Then **Value** is **Default-Environment**.<br>
 <br>
-The above Image have marked with label ONE(1) .Just click on that link new sample page will show on new tab.The new sample page as follows<br>![Success page](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb6.png)<br><br>
-Step 3: You need to deploy your own application.<br>
-For this purpose .you need click on Upload and Deploy button as shown below.<br>
+The above Image have marked with label **ONE(1)**.Just click on that link new sample page will show on new tab.The new sample page as follows:<br>![Success page](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb6.png)<br><br>
+**Step 3:** If you need to deploy your own application.<br>
+For this purpose,you need click on Upload and Deploy button as shown below:<br>
 ![Deploy Application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb7.png)<br><br>
-It will produce a popup window .<br>
+It generate a popup window:<br>
 ![Versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb8.png)<br><br>
-First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button** .That’s it . It may take several minutes. Then URL is ready for use. Just click on that URL.
+First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button**.<br><br>That’s it<br><br>.It may take several minutes.Then URL is ready for use.Just click on that URL.
 ####<a name="Beanstalk-application-already-exists"></a>Beanstalk application already exists
 **Step 1:** Click **Create New Environment**.<br>
 **Step 2:** The second step screen as follows<br>
