@@ -16,15 +16,15 @@ A scalable web application bring additional resources automatically rather than 
 
 Elastic Beanstalk provides number of benefits both in technical and business areas.
 
-**(1)	**Elastic Beans talk simple to use **<br>**
+**(1)	Elastic Beans talk simple to use <br>**
 Elastic beanstalk is pretty straight forward. Amazon provides Management console, Command line interface (CLI) or IDE such as Visual studio and Eclipse to upload your application. Elastic beanstalk is the fastest and simplest way to deploy your application.
 
-**(2)	**Auto scaling facility**<br>**
+**(2)	Auto scaling facility<br>**
 According to your needs Elastic Beanstalks scale your application up and down instead of manual configuration as normal.
 
-**(3)	**Fastest productivity**<br>**
+**(3)	Fastest productivity<br>**
 You can concentrate only to your writing code not for configuration because Elastic Beanstalk will manage all these things .So time spending for configuration will reduce.
 
-**(4)	**Full control over resources.**<br>**
+**(4)	Full control over resources<br>**
 You can easily implement Amazon provides resources and your own resources without any barrier.
   
