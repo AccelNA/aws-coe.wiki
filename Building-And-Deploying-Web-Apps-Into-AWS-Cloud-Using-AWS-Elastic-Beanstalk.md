@@ -98,20 +98,20 @@ In the above image,
 * The second drop down is used for select your platform.<br>
 * The third drop down specify single or load balancing instance .<br><br>
 After you select these entire values click **next** button<br>
-** Step 2:Choose Application version**
+**Step 2:Choose Application version**
 ![Application versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb10.png)<br>
 In this page specify your application file and S3 URL.You have option to choose existing application or new application file upload.Then click **Next** button.<br>
-** Step 3: In this page specify environment name, URL and any descriptions.<br>
-Here you have an option for availability of URL.Then click Next button.<br>
+**Step 3: In this page specify environment name, URL and any descriptions.<br>
+Here you have an option for availability of URL.Then click Next button**.<br>
 ![Environment Info](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb11.png)<br><br>
-** Step 4: Additional resources.**
+**Step 4: Additional resources**
 If you need additional resources like **relational database** or **Virtual private cloud** etc. then choose that parameter also.<br>
-**Step 5: Configuration details.**
+**Step 5: Configuration details**
 ![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb12.png)<br>
 Specify instance type, notification email address etc. Then click Next button.<br>
-** Step 6: Here you can add up to 7 unique key values.**
-** Step 7: It is a review page before launching the application and you application is now one click away.**<br><br>
-** Step 8: Click Launch .**<br>
+**Step 6: Here you can add up to 7 unique key values**.
+**Step 7: It is a review page before launching the application and you application is now one click away**.
+**Step 8: Click Launch**
 Your application is now ready for use.<br><br>
 
 
