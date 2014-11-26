@@ -1,7 +1,6 @@
 **Welcome to the aws-coe wiki!**
 
-**AWS Elastic Beanstalk**
-
+**AWS Elastic Beanstalk**<br>
 Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
 
 **What is Elastic Beanstalk?**
