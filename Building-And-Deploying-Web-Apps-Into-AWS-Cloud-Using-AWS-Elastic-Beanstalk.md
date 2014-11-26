@@ -137,3 +137,4 @@ Before starting CLI method we should need some configuration. Here explained con
 [RDS]:http://aws.amazon.com/rds/
 [Cloudwatch]:http://aws.amazon.com/cloudwatch/
 [Elastic Beanstalk simple to use]:#Elastic-Beanstalk-simple-to-use
+[Use Amazon management console]:#Use-Amazon-management-console
