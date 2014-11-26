@@ -74,26 +74,26 @@ Step 3: You need to deploy your own application.<br>
 For this purpose .you need click on Upload and Deploy button as shown below.<br>
 ![Deploy Application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb6.png)<br><br>
 It will produce a popup window .<br>
-![Versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb6.png)<br><br>
+![Versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb7.png)<br><br>
 First click on **Application Version** link and check your label name is unique or not. Then upload your entire **ZIP** file which contain your application as normal file upload then click **Deploy button** .That’s it . It may take several minutes. Then URL is ready for use. Just click on that URL .<br><br><br>
 **Beanstalk application already exists**<br>
 **Step 1:** Click **Create New Environment**.<br>
 **Step 2:** The second step screen as follows<br>
-![Environment type](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb7.png)<br>
+![Environment type](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb8.png)<br>
 In this page, The first drop down box showing Environment tier .The first value is web server, which is used for handling web request .The second value worker tier ,which is used for background job.<br><br>
 The second drop down is used for select your platform.<br><br>
 The third drop down specify single or load balancing instance .<br><br>
 After you select these entire values click **next** button<br>
 <br><br>
-![Application versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb8.png)<br>
+![Application versioning](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb9.png)<br>
 In this page specie you application file and **[S3 URL]**.You have option to choose existing application or new application file upload. Then click **Next** button.<br><br>
 **Step 4: In this page specify environment name, URL and any descriptions. **<br>
 Here you have an option for availability of UR.Then click Next button.<br>
-![Environment Info](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb9.png)<br><br>
+![Environment Info](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb10.png)<br><br>
 **Step 5: Additional resources.**
 If you need additional resources like **relational database** or **Virtual private cloud** etc. then choose that parameter also.<br><br><br>
 **Step 6: Configuration details.**<br>
-![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb10.png)<br>
+![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb11.png)<br>
 Specify instance type, notification email address etc. Then click Next button.<br>
 **Step 7: Here you can add up to 7 unique key values.**<br><br>
 **Step 8: It is a review page before launching the application and you application is now one click away.**<br><br>
