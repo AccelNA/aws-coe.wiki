@@ -133,15 +133,15 @@ Before starting CLI method we should need some configuration. Here explained con
 **Step 8:** Commit the current files or folders .use the command **git commit -m "comments"**.The comment specify any comment related to commit.
 **Step 9:** For initializing Elastic Beanstalk you can type command **eb start**.
 **Step 10:** Then proceed with following information like
-*AWS access key ID
-*AWS secret access key
-*Service Region
-*Elastic Beanstalk Application name.
-*Elastic Beanstalk environment name
-*Environment Tier (worker or Webserver)
-*Available solution stack
-*Available environment type
-*If you need relational database instance.
+* AWS access key ID.
+* AWS secret access key.
+* Service Region.
+* Elastic Beanstalk Application name.
+* Elastic Beanstalk environment name.
+* Environment Tier (worker or Webserver).
+* Available solution stack.
+* Available environment type.
+* If you need relational database instance.
 
 
 ####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
