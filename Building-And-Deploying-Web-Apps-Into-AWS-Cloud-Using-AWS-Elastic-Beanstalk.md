@@ -7,7 +7,7 @@ Amazon web service provides different services .Each service expose an area of f
 * [Introduction][]
 * [What is Elastic Beanstalk][]
 * [Why we are using Elastic Beanstalk][]
-* [How we can use Elastic Beanstalk?][]
+* [How we can use Elastic Beanstalk][]
 
 
 ##<a name="what-is-elastic-beanstalk"> </a>What is Elastic Beanstalk
