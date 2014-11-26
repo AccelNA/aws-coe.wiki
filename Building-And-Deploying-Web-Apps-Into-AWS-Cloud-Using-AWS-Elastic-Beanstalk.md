@@ -112,7 +112,7 @@ Specify instance type, notification email address etc. Then click Next button.<b
 **Step 6: Here you can add up to 7 unique key values**.<br>
 **Step 7: It is a review page before launching the application and you application is now one click away**.<br>
 **Step 8: Click Launch**<br>
-Your application is now ready for use.<br><br>
+Your application is now ready to use.<br><br>
 
 
 ####<a name="Command-Line-interface"></a>Command Line interface(CLI)
