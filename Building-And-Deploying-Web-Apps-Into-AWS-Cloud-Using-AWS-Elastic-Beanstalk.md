@@ -72,9 +72,10 @@ After several minute environment will ready for use. Here some important action 
 * Launching new environment named **Default-environment**.<br>
 * The above **sample application** automatically deploy into **Default-environment**.<br>
 
-Then we will get a window as shown below <br>![Launching first application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb5.png)<br>
+Then we will get a window as shown below <br>![Launching first application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb5.png)<br><br>
 
-The **configuration menu** provides all setting like **Scaling, Instances, Notifications, Software Configuration, Updates and Deployments and Network tier** etc. We can change all these configuration according to your needs. <br><br>
+In Left side of screen showing some menu list.<br><br>
+The **configuration** provides all setting like **Scaling, Instances, Notifications, Software Configuration, Updates and Deployments and Network tier** etc. We can change all these configuration according to your needs. <br><br>
 The **Log** provides all information about instance as log file. We can down last 100 line log information.<br>
 The **Monitoring** provides the details about CPU utilization network usage etc. We create Alarm according to that usage. <br>
 The **Alarms** is cloud watch alarm. If we set any alarm in **monitoring** page then it will display on this page.<br>
