@@ -31,11 +31,11 @@ You can concentrate only to your writing code not for configuration because Elas
 You can easily implement Amazon provides resources and your own resources without any barrier.
 
 
-##<a name="How-we-can-use-Elastic-Beanstalk"> </a>How we can use Elastic Beanstalk?
+##<a name="How-we-can-use-Elastic-Beanstalk"> </a>How we can use Elastic Beanstalk
 Amazon provides different method to deploy your application. These are 
-(1)	Use Amazon management console
-(2)	Command Line interface(CLI)
-(3)	Integrated tool with Visual studio or Eclipse.
+###(1)	Use Amazon management console
+###(2)	Command Line interface(CLI)
+###(3)	Integrated tool with Visual studio or Eclipse.
 
 
 
