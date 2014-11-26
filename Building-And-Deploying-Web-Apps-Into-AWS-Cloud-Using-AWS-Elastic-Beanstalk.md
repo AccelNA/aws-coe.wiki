@@ -141,8 +141,9 @@ Before starting CLI method we should need some configuration. Here explained con
 * Environment Tier (worker or Webserver).
 * Available solution stack.
 * Available environment type.
-* If you need relational database instance.
+* If you need relational database instance.<br>
 
+Then it will check with some permission.You can proceed these step without attaching instance profile. An application is created and it should be displayed on your dashboard.
 
 ####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
 
