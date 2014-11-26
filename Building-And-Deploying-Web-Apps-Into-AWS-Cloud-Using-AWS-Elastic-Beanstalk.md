@@ -13,7 +13,7 @@ Amazon web service provides different services .Each service expose an area of f
 ##<a name="what-is-elastic-beanstalk"> </a>What is Elastic Beanstalk
 AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.<br><br>
 You can simply upload your code which was developed in your favorite language like PHP, JAVA or any other language  and Elastic beanstalk automatically handles the deployment,[load balancing][] and [auto-scaling][] to application [health monitoring][].At the same time you should have full control over your application.<br>
-Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2],[S3],[RDS] and [Cloudwatch] in scalable infrastructure.<br><br>
+Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2][],[S3],[RDS] and [Cloudwatch] in scalable infrastructure.<br><br>
 If you are using IDE like Visual studio or Eclipse then it is great news for you. These two IDE provides integrate tool for deploy and manage your application within in these IDE. But if you are using other tools then don’t worry! Amazon provides good SDK kit for you.. <br><br>
 
 ##<a name="Why-we-are-using-Elastic-Beanstalk"> </a>Why we are using Elastic Beanstalk?
@@ -128,3 +128,4 @@ Before starting CLI method we should need some configuration. Here explained con
 [load balancing]:http://en.wikipedia.org/wiki/Load_balancing_%28computing%29
 [auto-scaling]:http://aws.amazon.com/autoscaling/  
 [health monitoring]:http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.healthstatus.html
+[EC2]:http://aws.amazon.com/ec2/
