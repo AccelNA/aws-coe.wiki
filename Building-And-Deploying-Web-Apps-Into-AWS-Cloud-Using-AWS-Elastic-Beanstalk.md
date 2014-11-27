@@ -7,7 +7,7 @@ This guide shows you how to deploy and manage web apps in Amazon Web Services (A
 * Create web app in AWS with AWS Elastic Beanstalk
 * Deploy web apps into AWS using AWS Elastic Beanstalk
 * Monitor web apps in AWS
-* Auto scaling the web apps in AWS
+* Auto scaling web apps in AWS
 
 ###Table of Contents
 * [Introduction][]
@@ -16,7 +16,7 @@ This guide shows you how to deploy and manage web apps in Amazon Web Services (A
 * [How we can use Elastic Beanstalk][]
 
 ##<a name="introduction"></a>Introduction
-Amazon web service provides different services .Each service expose an area of functionality .But just think about manage your own AWS infrastructure. How it is possible? Is there any way in amazon .The answer is YES.  AWS Elastic beanstalk provides functionality to manage your own AWS infrastructure.
+Platform as a Service (PaaS) model in the Cloud platforms, provide the capability to quickly build apps in the Cloud, in which you can easily manage, monitor and auto scale you apps. AWS Elastic Beanstalk is the PaaS offering from AWS which allows you to deploy your web apps into the AWS Cloud, whereby you don't have to worry about setting up the virtual machines from your end. The real power of the Cloud is the operation agility provided by the Cloud platform, where customer can just focus on building apps instead of spending time for setting up IT infrastructure. The PaaS model provides the real operational agility to Cloud apps.     
 
 ##<a name="what-is-elastic-beanstalk"> </a>What is Elastic Beanstalk
 AWS Elastic Beanstalk is an Easy to use amazon service for deploying and scaling web application and the services deployed with  JAVA,PHP,.NET,Ruby ,node.js,python and Dockers and very familiar web server like  Apache, Nginx, Passenger, and IIS.<br><br>
