@@ -199,6 +199,7 @@ The Auto Scaling instance should have four state:<br>
  
 
 ##<a name="conclusion"></a>Conclusion
+In this article, we showed you how easy it is to deploy a application on Elastic Beanstalk.In the process, we introduced basic concept and detail study to deploy application in elastic Beanstalk.
 
 [Conclusion]: #conclusion
 [Introduction]: #introduction
