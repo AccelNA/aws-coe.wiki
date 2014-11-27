@@ -168,7 +168,7 @@ Your application not respond to application health check URL within last five mi
 Your application's health status is unknown because status is reported when the application is not in the ready state.<br>
 * Red<br>
 Your application hasn't responded to the application health check URL for more than five minutes.<br>
-##### Health check URL
+#####Health check URL
 To check the health of your application,Elastic load balancing send request every one or two minutes to health check URL.If you specify a path like **/app/mydemo.php** then health check URL is **http:80//app/mydemo.php**.Elastic load balancing use TCP:80 for non legacy and HTTP:80 for legacy(legacy applications and data are those that have been inherited from languages, platforms, and techniques earlier than current technology)configurations.
 ##<a name="Auto-scaling"></a>Auto scaling
 
