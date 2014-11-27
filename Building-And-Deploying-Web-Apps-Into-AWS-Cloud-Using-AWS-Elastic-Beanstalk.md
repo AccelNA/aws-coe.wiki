@@ -180,7 +180,7 @@ Auto scaling is a mechanism in which increase or decrease the number of EC2 inst
 ####How Auto Scaling Works
 ![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/auto%20scaling.jpg)<br>
 1.We have auto scaling group with capacity two instances.<br>
-2.When a scale out event occurred.That means some additional task occur.<br>
+2.When a scale out event occurred.That means some additional task occured.<br>
 3.Auto scaling launches and configure new instance.<br>
 4.The new instance is added to instance group.<br>
 5.When scale out event occurred.That means additional task removed.<br>
