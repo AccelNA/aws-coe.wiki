@@ -177,6 +177,16 @@ Auto scaling is a mechanism in which increase or decrease the number of EC2 inst
 * [More highly available][]<br>
 * Auto scaling offers your network scale dynamically.<br>
 
+####How Auto Scaling Works
+![Configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/auto%20scaling.jpg)<br>
+1.We have auto scaling group with capacity two instances.
+2.When a scale out event occurred.That means some additional task occur.
+3.Auto scaling launches and configure new instance.
+4.The new instance is added to instance group.
+5.When scale out event occurred.That means additional task removed.
+6.Instance will remove from instance group.
+7.The removed instance will terminate.
+
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
 [Why Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
