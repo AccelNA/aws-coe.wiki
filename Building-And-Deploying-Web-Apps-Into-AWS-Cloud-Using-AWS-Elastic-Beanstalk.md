@@ -158,7 +158,12 @@ That’s it ! your application is ready for use. The second method for deploy an
 ####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
 
 ##<a name="How-to-Monitoring"></a>How to Monitoring
-In your web application,It is very important to know your application is currently running stage and responding to every request.Manual monitoring all these things is very complex task and it should be need more infrastructures.For replacing all these barrier AWS introduce more useful technology along with Elastic Beanstalk called Health Monitoring. 
+In your web application,It is very important to know your application is currently running stage and responding to every request.Manual monitoring all these things is very complex task and it should be need more infrastructures.For replacing all these barrier AWS introduce more useful technology along with Elastic Beanstalk called Health Monitoring.<br>
+After the health check of particular web application respond as one of four colors.The four colors are:
+* Green
+* Yellow
+* Gray
+* Red    
 ##<a name="Auto-scaling"></a>Auto scaling
 
 [Introduction]: #introduction
