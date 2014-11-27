@@ -60,7 +60,7 @@ Then it will redirect to next page as showing on step2.<br><br>
 **Step 2:** In this section you need to deploy a sample application. First ensure where you are standing either in United States, Singapore, Tokyo or Ireland. Region can easily find out from top right corner of management console page.Select any region as shown below.<br>
 ![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
 <br>
-If any AWS Elastic Beanstalk applications already exist in the region in which you want to create and deploy an application, then jump to[here][].Else you can follow these steps.<br><br>
+If any AWS Elastic Beanstalk applications already exist in the region in which you want to create and deploy an application, then jump to [here][].Else you can follow these steps.<br><br>
 Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)
 When we are selecting platform as PHP then default running environment will display just under dropdown box.we can easy to change these environment by click default link.When we click on change default link two more drop down box will display with version and loading balancing or single instance technology. Image as shown below.<br>
 ![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br><br>
