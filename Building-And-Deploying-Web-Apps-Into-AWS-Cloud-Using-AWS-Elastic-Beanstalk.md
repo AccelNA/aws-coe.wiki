@@ -12,7 +12,7 @@ This guide shows you how to deploy and manage web apps in Amazon Web Services (A
 ###Table of Contents
 * [Introduction][]
 * [What is Elastic Beanstalk][]
-* [Why we are using Elastic Beanstalk][]
+* [Why Elastic Beanstalk][]
 * [How we can use Elastic Beanstalk][]
 
 ##<a name="introduction"></a>Introduction
@@ -24,7 +24,7 @@ You can simply upload your code which was developed in your favorite language li
 Elastic beanstalk is not separate technology from Amazon but it bring together the traditional component from [EC2][],[S3][],[RDS][] and [Cloudwatch][] in scalable infrastructure.<br><br>
 If you are using IDE like Visual studio or Eclipse then it is great news for you. These two IDE provides integrate tool for deploy and manage your application within in these IDE. But if you are using other tools then don’t worry! Amazon provides good SDK kit for you.<br><br>
 
-##<a name="Why-we-are-using-Elastic-Beanstalk"> </a>Why we are using Elastic Beanstalk
+##<a name="Why-we-are-using-Elastic-Beanstalk"> </a>Why Elastic Beanstalk
 In web world, there are number of option for deploying web applications. But deploying scalable application can bring some complexities. You need to solve these complexities yourself. But Elastic Beanstalk replaces these headaches with some clicks. Elastic Beanstalk provides complete scalable solutions without manual configurations.<br><br>
 A scalable web application bring additional resources automatically rather than manual configuration. These scalable infrastructures include application servers, Database servers, load balancer, log aggregation, firewall, monitoring, and alerting.<br>
 
@@ -158,7 +158,7 @@ That’s it ! your application is ready for use. The second method for deploy an
 
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
-[Why we are using Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
+[Why Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
 [How we can use Elastic Beanstalk]: #How-we-can-use-Elastic-Beanstalk
 [load balancing]:http://en.wikipedia.org/wiki/Load_balancing_%28computing%29
 [auto-scaling]:http://aws.amazon.com/autoscaling/  
