@@ -196,5 +196,5 @@ Auto scaling is a mechanism in which increase or decrease the number of EC2 inst
 [How to Monitoring]:#How-to-Monitoring
 [Auto scaling]:#Auto-scaling
 [click here]:#monitor-health
-[More fault tolerance]http://media.amazonwebservices.com/architecturecenter/AWS_ac_ra_ftha_04.pdf
-[More high availability]http://media.amazonwebservices.com/architecturecenter/AWS_ac_ra_ftha_04.pdf
+[More fault tolerance]:http://media.amazonwebservices.com/architecturecenter/AWS_ac_ra_ftha_04.pdf
+[More high availability]:http://media.amazonwebservices.com/architecturecenter/AWS_ac_ra_ftha_04.pdf
