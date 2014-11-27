@@ -187,6 +187,14 @@ Auto scaling is a mechanism in which increase or decrease the number of EC2 inst
 6.Instance will remove from instance group.<br>
 7.The removed instance will terminate.<br>
 
+####Auto Scaling Instance States
+The Auto Scaling instance should have four state:
+1.Pending State - Installing software to pending instances.
+2.InService - Updating and modifying instances in auto scaling group.
+3.Terminating - Analyzing an instance before terminating. 
+4.Terminated - Instance terminated. 
+ 
+
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
 [Why Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
