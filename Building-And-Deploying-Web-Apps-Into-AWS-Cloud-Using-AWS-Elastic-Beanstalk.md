@@ -161,7 +161,9 @@ That’s it ! your application is ready for use. The second method for deploy an
 In your web application,It is very important to know your application is currently running stage and responding to every request.Manual monitoring all these things is very complex task and it should be need more infrastructures.For replacing all these barrier AWS introduce more useful technology along with Elastic Beanstalk called Health Monitoring.<br>
 After the health check of particular web application respond as one of four colors.The four colors are:
 * Green
+Your application respond to application health check URL within last minute.
 * Yellow
+
 * Gray
 * Red
     
