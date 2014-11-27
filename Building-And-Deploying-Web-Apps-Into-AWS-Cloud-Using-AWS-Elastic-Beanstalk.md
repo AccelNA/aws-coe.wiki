@@ -16,6 +16,7 @@ This guide shows you how to deploy and manage web apps in Amazon Web Services (A
 * [Deploy web Apps in Elastic Beanstalk][]
 * [How to Monitoring][]
 * [Auto scaling][]
+* [Conclusion][]
 
 ##<a name="introduction"></a>Introduction
 Platform as a Service (PaaS) model in the Cloud platforms, provide the capability to quickly build apps in the Cloud, in which you can easily manage, monitor and auto scale you apps. AWS Elastic Beanstalk is the PaaS offering from AWS which allows you to deploy your web apps into the AWS Cloud, whereby you don't have to worry about setting up the virtual machines from your end. The real power of the Cloud is the operation agility provided by the Cloud platform, where customer can just focus on building apps instead of spending time for setting up IT infrastructure. The PaaS model provides the real operational agility to Cloud apps.     
@@ -197,6 +198,9 @@ The Auto Scaling instance should have four state:<br>
 4.Terminated - Instance terminated. <br>
  
 
+##<a name="conclusion"></a>Conclusion
+
+[Conclusion]: #conclusion
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
 [Why Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
