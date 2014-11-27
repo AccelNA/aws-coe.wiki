@@ -173,9 +173,9 @@ To check the health of your application,Elastic load balancing send request ever
 
 ##<a name="Auto-scaling"></a>Auto scaling
 Auto scaling is a mechanism in which increase or decrease the number of EC2 instance within your application's architecture.Auto scaling offer maximum benefit of AWS cloud.Here some significant features,these are:<br>
-*[More fault tolerance][]<br>
-*[More high availability][]<br>
-*Auto scaling offers your network scale dynamically.<br>
+* [More fault tolerance][]<br>
+* [More high availability][]<br>
+* Auto scaling offers your network scale dynamically.<br>
 
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
