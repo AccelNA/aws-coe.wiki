@@ -13,7 +13,7 @@ This guide shows you how to deploy and manage web apps in Amazon Web Services (A
 * [Introduction][]
 * [What is Elastic Beanstalk][]
 * [Why Elastic Beanstalk][]
-* [How we can use Elastic Beanstalk][]
+* [Deploy web Apps in Elastic Beanstalk][]
 
 ##<a name="introduction"></a>Introduction
 Platform as a Service (PaaS) model in the Cloud platforms, provide the capability to quickly build apps in the Cloud, in which you can easily manage, monitor and auto scale you apps. AWS Elastic Beanstalk is the PaaS offering from AWS which allows you to deploy your web apps into the AWS Cloud, whereby you don't have to worry about setting up the virtual machines from your end. The real power of the Cloud is the operation agility provided by the Cloud platform, where customer can just focus on building apps instead of spending time for setting up IT infrastructure. The PaaS model provides the real operational agility to Cloud apps.     
@@ -39,7 +39,7 @@ You can concentrate only to your writing code not for configuration because Elas
 You can easily implement Amazon provides resources and your own resources without any barrier.
 
 
-##<a name="How-we-can-use-Elastic-Beanstalk"></a>How we can use Elastic Beanstalk
+##<a name="How-we-can-use-Elastic-Beanstalk"></a>Deploy web Apps in Elastic Beanstalk
 Amazon provides different method to deploy your application. These are 
 #####(1)[Use Amazon management console][]
 #####(2)[Command Line interface][]
@@ -159,7 +159,7 @@ That’s it ! your application is ready for use. The second method for deploy an
 [Introduction]: #introduction
 [What is Elastic Beanstalk]: #what-is-elastic-beanstalk
 [Why Elastic Beanstalk]: #Why-we-are-using-Elastic-Beanstalk
-[How we can use Elastic Beanstalk]: #How-we-can-use-Elastic-Beanstalk
+[Deploy web Apps in Elastic Beanstalk]: #How-we-can-use-Elastic-Beanstalk
 [load balancing]:http://en.wikipedia.org/wiki/Load_balancing_%28computing%29
 [auto-scaling]:http://aws.amazon.com/autoscaling/  
 [health monitoring]:http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.healthstatus.html
