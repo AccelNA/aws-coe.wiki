@@ -163,7 +163,8 @@ After the health check of particular web application respond as one of four colo
 * Green
 * Yellow
 * Gray
-* Red    
+* Red
+    
 ##<a name="Auto-scaling"></a>Auto scaling
 
 [Introduction]: #introduction
