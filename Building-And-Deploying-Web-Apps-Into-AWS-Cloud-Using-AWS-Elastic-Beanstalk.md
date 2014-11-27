@@ -155,7 +155,7 @@ Then it will check with some permission.You can proceed these step without attac
 That’s it ! your application is ready for use. The second method for deploy an application is over.<br>
 
 
-####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio or Eclipse
+####<a name="Integrated-tool-with-Visual-studio-or-Eclipse"></a>Integrated tool with Visual studio and Eclipse
 Visual studio provides integrated tool for deploy an application through Elastic Beanstalk. Amozon provides excellent guideline through their document.[For more details visit here][].<br><br>
 The Eclipse also provide integrated tool for deploy your application.[For more detail study visit here][].  
 
