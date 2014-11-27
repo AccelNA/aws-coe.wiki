@@ -79,7 +79,7 @@ Then we will get a window as shown below <br>![Launching first application](http
 In Left side of screen showing some menu list.<br><br>
 The **configuration** provides all setting like **Scaling, Instances, Notifications, Software Configuration, Updates and Deployments and Network tier** etc. We can change all these configuration according to your needs. <br>
 The **Log** provides all information about instance as log file. We can down last 100 line log information.<br>
-The **Monitoring** provides the details about CPU utilization network usage etc. We create Alarm according to that usage.To know more about monitoring application health <a name=How-to-Monitoring></a>click here.<br>
+The **Monitoring** provides the details about CPU utilization network usage etc. We create Alarm according to that usage.<br>
 The **Alarms** is cloud watch alarm. If we set any alarm in **monitoring** page then it will display on this page.<br>
 The **Events** page shows all information and about this environment. We can easily filter these information. <br>
 The **Tags** page shows all meta data like Key-Value pair assigned to environment.<br>
