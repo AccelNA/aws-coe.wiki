@@ -188,11 +188,11 @@ Auto scaling is a mechanism in which increase or decrease the number of EC2 inst
 7.The removed instance will terminate.<br>
 
 ####Auto Scaling Instance States
-The Auto Scaling instance should have four state:
-1.Pending State - Installing software to pending instances.
-2.InService - Updating and modifying instances in auto scaling group.
-3.Terminating - Analyzing an instance before terminating. 
-4.Terminated - Instance terminated. 
+The Auto Scaling instance should have four state:<br>
+1.Pending State - Installing software to pending instances.<br>
+2.InService - Updating and modifying instances in auto scaling group.<br>
+3.Terminating - Analyzing an instance before terminating. <br>
+4.Terminated - Instance terminated. <br>
  
 
 [Introduction]: #introduction
