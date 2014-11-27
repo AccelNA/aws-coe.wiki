@@ -164,8 +164,10 @@ After the health check of particular web application respond as one of four colo
 Your application respond to application health check URL within last minute.<br>
 * Yellow<br>
 Your application not respond to application health check URL within last five minutes<br>
-* Gray
-* Red
+* Gray<br>
+Your application's health status is unknown because status is reported when the application is not in the ready state.<br>
+* Red<br>
+Your application hasn't responded to the application health check URL for more than five minutes.<br>
     
 ##<a name="Auto-scaling"></a>Auto scaling
 
