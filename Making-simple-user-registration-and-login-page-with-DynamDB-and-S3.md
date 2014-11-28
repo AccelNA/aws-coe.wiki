@@ -11,7 +11,8 @@ The goal of the application are simple:<br>
 <br>
 **At the end of the tutorial series application is look like these:**
 [imge here].<br><br>
-###Requirements
+##Requirements<br>
+This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal.
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
