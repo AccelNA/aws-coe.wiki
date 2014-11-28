@@ -100,6 +100,7 @@ User registration interface is:
 Email address and password is used for login purpose.The user interface of login page as follows.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20login.PNG)<br>
 The use login page also have some PHP code for handling DynamoDb operation.<br><br>
+
           <?php
                $response = $client->getItem(array(
                           "TableName" =>"usr_reg",
