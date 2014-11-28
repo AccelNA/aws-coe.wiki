@@ -21,7 +21,7 @@ The source code of this application here.[You can download from here][].Just put
 Create a file _**config.php**_.This file should be placed in root directory which is _**/www/you application folder name/awssample/**_.The content of **_config.php_** file as shown below.<br>
 
 		<?php
-                     require 'vendor/autoload.php';
+                     require 'vendor\autoload.php';
                      use Aws\Common\Enum\Region;
                      use Aws\DynamoDb\Enum\Type;
 		     
