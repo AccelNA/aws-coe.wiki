@@ -111,7 +111,7 @@ The use login page also have some PHP code for handling DynamoDb operation.<br><
                                             ));
           ?>
 
-In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**.Both are set as Hash and Range key, When we are creating table.  
+In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**.Both are set as Hash and Range key, When we are creating table.The entire code can check from [login.php][] file  
 
 
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
@@ -132,3 +132,4 @@ In the above code $client->getItem() is used to fetch user details from database
 [visit here]:http://docs.aws.amazon.com/aws-sdk-php/guide/latest/installation.html
 [You can download from here]:https://github.com/AccelNA/aws-coe
 [entire code from here]:https://github.com/AccelNA/aws-coe/blob/master/demos/user-registration/index.php
+[login.php]:https://github.com/AccelNA/aws-coe/blob/master/demos/user-registration/login.php
