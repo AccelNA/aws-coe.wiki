@@ -39,10 +39,16 @@ Your files and folder are ready for running.But we need to create some more item
 So let's move to create a S3 bucket.The purpose this bucket is to store the uploaded images for future purpose.
 
 ####How to create a S3 bucket.<br>
-**(1)Step 1: After login amazon account,select S3 service from amazon services**.<br>
-**(2)Step 2:Click _Create Button_,It will generate a popup window and fill bucket name and region.**<br>
+**Step 1: After login amazon account,select S3 service from amazon services**.<br>
+**Step 2: Click _Create Button_,It will generate a popup window and fill bucket name and region.**<br>
 Now your bucket is ready for use.<br>
  
+####How to create database in DynamoDb.<br>
+Assume you logged in to amazon account. 
+**Step 1: Select Amazon service DynamoDb and make sure about your region.**<br>
+**Step 2: Click **_Create Table_** button.<br>**
+
+
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
