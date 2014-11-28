@@ -7,3 +7,14 @@ The goal of the application are simple:
 ** [It provides basic concept of DynamoDb][]
 ** [It provides basic concept of S3]
 ** [Conclusion]
+
+##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
+##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
+##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
+##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDb
+##<a name="It-provides-basic-concept-of-S3"></a>It provides basic concept of S3
+##<a name="Conclusion"></a>Conclusion
+
+
+[Conclusion]: #conclusion
+[Conclusion]: #conclusion
