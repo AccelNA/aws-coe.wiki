@@ -92,8 +92,9 @@ In this page user can register their details.**index.php** is used for this pupo
               ?>
  
 Some essential files are included.For creating new item in table DynamoDb using _$client->putItem()_ method._$client_ is DynamoDb object.Parameter inside these function is table name and key-value pair for items that are insert into these.After successful registration the page will redirect to login page. 
-![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DyanamoDb%20data.JPG)
-
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DyanamoDb%20data.JPG)<br>
+User registration interface is:
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
 
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
