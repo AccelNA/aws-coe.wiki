@@ -12,7 +12,9 @@ The goal of the application are simple:<br>
 **At the end of the tutorial series application is look like these:**
 [imge here].<br><br>
 ##Requirements<br>
-This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal.For more detail to setup Amazon PHP SDK [visit here][] 
+This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal.For more detail to setup Amazon PHP SDK [visit here][].Here all the data are stored in DynamoDB and images are uploaded in S3 buckets.The basic concept of [DynamoDB][] and [S3][] bucket explained here.
+
+
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
@@ -26,6 +28,8 @@ This tutorial assume that you are familiar with PHP code,to know how to setup PH
 [It should allow registered user can signIn]: #It-should-allow-registered-user-can-signIn
 [It should allow logged user can logout]: #It-should-allow-logged-user-can-logout
 [It provides basic concept of DynamoDb]: #It-provides-basic-concept-of-DynamoDb
+[DynamoDB]: #It-provides-basic-concept-of-DynamoDb
 [It provides basic concept of S3]: #It-provides-basic-concept-of-S3
+[S3]: #It-provides-basic-concept-of-S3
 [Conclusion]: #conclusion
 [visit here]:http://docs.aws.amazon.com/aws-sdk-php/guide/latest/installation.html
