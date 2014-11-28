@@ -52,9 +52,8 @@ Assume you logged in to amazon account. <br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)<br>
 **Step 4: Make sure table read and write throuhput**.<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG)<br>
-**Step 5:**Next set is optional.This step is used for setting alarm.<br> 
-
-https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG
+**Step 5: Next set is optional.This step is used for setting alarm.**<br> 
+**Step 6: Now your table is one click away.Just click _Create_ button.Table Created.**<br>
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
