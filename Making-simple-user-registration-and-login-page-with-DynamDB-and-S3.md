@@ -8,6 +8,11 @@ The goal of the application are simple:<br>
 * [It provides basic concept of S3][]
 * [Conclusion][]
 
+<br>
+**At the end of the tutorial series application is look like these:**
+
+
+
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
