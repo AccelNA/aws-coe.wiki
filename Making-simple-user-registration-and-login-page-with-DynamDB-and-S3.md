@@ -97,6 +97,22 @@ User registration interface is:
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
 
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
+Email address and password is used for login purpose.The user interface of login page as follows.
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20login.PNG)<br>
+The use login page also have some PHP code for handling DynamoDb operation.<br><br>
+          <?php
+               $response = $client->getItem(array(
+                          "TableName" =>"usr_reg",
+                                         "Key" => array(
+                                                 "useremail" => array( Type::STRING => $usrId),
+                                                 "password"  => array( Type::STRING => $password)
+                                                )
+                                            ));
+          ?>
+
+In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**.Both are set as Hash and Range key, When we are creating table.  
+
+
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
 ##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDb
 ##<a name="It-provides-basic-concept-of-S3"></a>It provides basic concept of S3
