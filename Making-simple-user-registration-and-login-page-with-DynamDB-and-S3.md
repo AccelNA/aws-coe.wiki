@@ -25,8 +25,8 @@ Create a file _**config.php**_.This file should be placed in root directory whic
                      use Aws\Common\Enum\Region;
                      use Aws\DynamoDb\Enum\Type;
 		     
-                     $bucket='userprofilebucket';
-                     $tableName = "usr_reg";
+                     $bucket='userprofilebucket';  #Replace with your Bucket name 
+                     $tableName = "usr_reg"; #Replace with your Database table name
                      $config = array(
                                      'key'    => 'Your Amazon Key',
                                      'secret' => 'Your Amazon secret Key',
@@ -34,7 +34,12 @@ Create a file _**config.php**_.This file should be placed in root directory whic
                                      'region' => Region::US_EAST_1 #replace with your desired region     
                                    );
                   ?>
+<br>
+Your files and folder are ready for running.But we need to create some more items like S3 bucket and Database.
+So let's move to create a S3 bucket.The purpose this bucket is to store the uploaded images for future purpose.
 
+####How to create a S3 bucket.
+ 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
