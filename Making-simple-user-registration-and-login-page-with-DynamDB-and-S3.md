@@ -55,7 +55,7 @@ Assume you logged in to amazon account. <br>
 **Step 5: Next set is optional.This step is used for setting alarm.**<br> 
 **Step 6: Now your table is one click away.Just click _Create_ button.Table Created.**<br>
 <br>
-Now you can run your application.
+Now you can run your application.But you should understand the code as in detail.
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
