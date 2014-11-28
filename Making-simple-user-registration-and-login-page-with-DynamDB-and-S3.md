@@ -10,8 +10,8 @@ The goal of the application are simple:<br>
 
 <br>
 **At the end of the tutorial series application is look like these:**
-[imge here].
-
+[imge here].<br><br>
+###Requirements
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
