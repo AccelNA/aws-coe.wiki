@@ -58,7 +58,23 @@ Assume you logged in to amazon account. <br>
 Now you can run your application.But you should understand the code as in detail.
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
-In this page user can register their details.**index.php** is used for this pupose.You will get [entire code from here][]
+In this page user can register their details.**index.php** is used for this pupose.You will get [entire code from here][].We are trying to explain small part of this code.
+
+         <?php
+              $response = $client->putItem(array(
+                                   "TableName" => $tableName,
+                                         "Item" => $client->formatAttributes(array(
+                                         "Id" =>  $profileId,
+                                         "name" => $userName,
+                                         "useremail" => $userEmail,
+                                         "password" => md5($password),
+                                         "profileImagename" => $actual_image_name,
+                                         "createddate" => date('D-M-Y h:i:s')
+                                                 )),
+              "ReturnConsumedCapacity" => 'TOTAL'
+              ));
+              ?>
+ 
 
 
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
