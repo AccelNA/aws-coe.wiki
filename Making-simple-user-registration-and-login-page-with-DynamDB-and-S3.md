@@ -10,7 +10,7 @@ The goal of the application are simple:<br>
 
 <br>
 **At the end of the tutorial series application is look like these:**
-
+[imge here].
 
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
