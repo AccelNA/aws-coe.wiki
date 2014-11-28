@@ -49,6 +49,8 @@ Assume you logged in to amazon account. <br>
 **Step 2: Click _Create Table_ button.**<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/dynamodb.PNG)
 **Step 3: Specify your table name,Hash key and range key.If you need to know more about Hash and Range keys.[jump here][]**<br>
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)
+**Step 4: 
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
