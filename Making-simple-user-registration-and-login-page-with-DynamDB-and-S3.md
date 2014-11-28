@@ -29,7 +29,7 @@ Create a file _**config.php**_.This file should be placed in root directory whic
                      $tableName = "usr_reg";
                      $config = array(
                                      'key'    => 'Your Amazon Key',
-                                     'secret' => 'Your amazon secret key',
+                                     'secret' => 'Your Amazon secret Key',
                                      'profile' => 'default',
                                      'region' => Region::US_EAST_1 #replace with your desired region     
                                    );
