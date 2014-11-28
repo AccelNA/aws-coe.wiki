@@ -58,6 +58,9 @@ Assume you logged in to amazon account. <br>
 Now you can run your application.But you should understand the code as in detail.
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
+In this page user can register their details.**index.php** is used for this pupose.You will get [entire code from here][]
+
+
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
 ##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDb
@@ -76,3 +79,4 @@ Now you can run your application.But you should understand the code as in detail
 [Conclusion]: #conclusion
 [visit here]:http://docs.aws.amazon.com/aws-sdk-php/guide/latest/installation.html
 [You can download from here]:https://github.com/AccelNA/aws-coe
+[entire code from here]:https://github.com/AccelNA/aws-coe/blob/master/demos/user-registration/index.php
