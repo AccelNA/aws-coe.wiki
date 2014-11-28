@@ -61,6 +61,22 @@ Now you can run your application.But you should understand the code as in detail
 In this page user can register their details.**index.php** is used for this pupose.You will get [entire code from here][].We are trying to explain small part of this code.
 
          <?php
+
+                  require 'vendor/autoload.php';
+                  require 'config.php';
+                  include('image_check.php');
+
+                  use Aws\DynamoDb\DynamoDbClient;
+                  use Aws\Common\Enum\Region;
+                  use Aws\DynamoDb\Enum\Type;
+                  use Aws\DynamoDb\Enum\AttributeAction;
+                  use Aws\DynamoDb\Enum\ReturnValue;
+                  use Aws\DynamoDb\Enum\KeyType;
+                  use Aws\S3\S3Client;
+
+                  $client = DynamoDbClient::factory($config);
+                  $s3 = S3Client::factory($config);
+
               $response = $client->putItem(array(
                                    "TableName" => $tableName,
                                          "Item" => $client->formatAttributes(array(
