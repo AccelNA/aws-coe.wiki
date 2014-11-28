@@ -65,7 +65,7 @@ In this page user can register their details.**index.php** is used for this pupo
                   require 'vendor/autoload.php';
                   require 'config.php';
                   include('image_check.php');
-
+           
                   use Aws\DynamoDb\DynamoDbClient;
                   use Aws\Common\Enum\Region;
                   use Aws\DynamoDb\Enum\Type;
@@ -75,7 +75,7 @@ In this page user can register their details.**index.php** is used for this pupo
                   use Aws\S3\S3Client;
 
                   $client = DynamoDbClient::factory($config);
-                  $s3 = S3Client::factory($config);
+                  
 
               $response = $client->putItem(array(
                                    "TableName" => $tableName,
@@ -91,7 +91,7 @@ In this page user can register their details.**index.php** is used for this pupo
               ));
               ?>
  
-
+Some essential files are included.For creating new item in table DynamoDb using _$client->putItem()_ method._$client_ is DynamoDb object.Paramaeter inside these function is table name and key-value pair for items that are insert into these. 
 
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
