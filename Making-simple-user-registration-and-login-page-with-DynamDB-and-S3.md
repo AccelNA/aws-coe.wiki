@@ -49,8 +49,12 @@ Assume you logged in to amazon account. <br>
 **Step 2: Click _Create Table_ button.**<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/dynamodb.PNG)
 **Step 3: Specify your table name,Hash key and range key.If you need to know more about Hash and Range keys.[jump here][]**<br>
-![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)
-**Step 4: 
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)<br>
+**Step 4: Make sure table read and write throuhput**.<br>
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG)<br>
+**Step 5:**Next set is optional.This step is used for setting alarm.<br> 
+
+https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
