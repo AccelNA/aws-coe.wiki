@@ -16,8 +16,8 @@ The goal of the application are simple:<br>
 This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal.For more detail to setup Amazon PHP SDK [visit here][].Here all the data are stored in DynamoDB and images are uploaded in S3 buckets.The basic concept of [DynamoDB][] and [S3][] bucket explained here.
 ##Folder Stracture<br>
 The below diagram shows the folder structure of the application. 
-![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)
-The source code for this application here.[You can download from here][].
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br>
+The source code of this application here.[You can download from here][].Just put all these code into your PHP SDK installed diretory .Noramally it is ** /www/you application folder name/awssample/ **
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
