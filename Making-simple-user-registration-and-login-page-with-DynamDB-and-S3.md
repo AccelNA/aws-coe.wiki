@@ -1,1 +1,1 @@
-Making simple user registration and login page with DynamDB and S3
+In this tutorial we will build a user registration and login page with DynamoDb and S3.
