@@ -17,7 +17,7 @@ This tutorial assume that you are familiar with PHP code,to know how to setup PH
 ##Folder Stracture<br>
 The below diagram shows the folder structure of the application. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br><br>
-The source code of this application here.[You can download from here][].Just put all these code into your PHP SDK installed directory .Normally it is **/www/you application folder name/awssample/** .You need some more configuration for running this application.<br>
+The source code of this application here.[You can download from here][].Just put all these code into your PHP SDK installed directory .Normally it is **/www/your application folder name/awssample/** .You need some more configuration for running this application.<br>
 Create a file _**config.php**_.This file should be placed in root directory which is _**/www/you application folder name/awssample/**_.The content of **_config.php_** file as shown below.<br>
 
 		<?php
@@ -54,6 +54,8 @@ Assume you logged in to amazon account. <br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG)<br>
 **Step 5: Next set is optional.This step is used for setting alarm.**<br> 
 **Step 6: Now your table is one click away.Just click _Create_ button.Table Created.**<br>
+<br>
+Now you can run your application.
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
