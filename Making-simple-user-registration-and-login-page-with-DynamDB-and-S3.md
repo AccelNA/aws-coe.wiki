@@ -44,10 +44,10 @@ So let's move to create a S3 bucket.The purpose this bucket is to store the uplo
 Now your bucket is ready for use.<br>
  
 ####How to create database in DynamoDb.<br>
-Assume you logged in to amazon account. 
+Assume you logged in to amazon account. <br>
 **Step 1: Select Amazon service DynamoDb and make sure about your region.**<br>
-**Step 2: Click **_Create Table_** button.<br>**
-
+**Step 2: Click **_Create Table_** button.**<br>
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/dynamodb.PNG)
 
 ##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
 ##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
