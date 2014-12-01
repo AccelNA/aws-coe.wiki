@@ -1,11 +1,11 @@
 In this tutorial we will build a user registration and login page with DynamoDb and S3.
 ###Goals 
 The goal of the application are simple:<br>
-* [It should allow any user to register][]
-* [It should allow registered user can signIn]
-* [It should allow logged user can logout][]
-* [It provides basic concept of DynamoDb][]
-* [It provides basic concept of S3][]
+* [Allow any user to register][]
+* [Allow registered user can signIn]
+* [Allow logged user can logout][]
+* [Basic concept of DynamoDb][]
+* [Basic concept of S3][]
 * [Conclusion][]
 
 <br>
@@ -57,7 +57,7 @@ Assume you logged in to amazon account. <br>
 <br>
 Now you can run your application.But you should understand the code as in detail.
 
-##<a name="It-should-allow-any-user-to-register"></a>It should allow any user to register
+##<a name="It-should-allow-any-user-to-register"></a>Allow any user to register
 In this page user can register their details.**index.php** is used for this pupose.You will get [entire code from here][].We are trying to explain small part of this code.
 
          <?php
@@ -96,7 +96,7 @@ Some essential files are included.For creating new item in table DynamoDb using 
 User registration interface is:
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
 
-##<a name="It-should-allow-registered-user-can-signIn"></a>It should allow registered user can signIn
+##<a name="It-should-allow-registered-user-can-signIn"></a>Allow registered user can signIn
 Email address and password is used for login purpose.The user interface of login page as follows.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20login.PNG)<br>
 The use login page also have some PHP code for handling DynamoDb operation.<br><br>
@@ -113,10 +113,10 @@ The use login page also have some PHP code for handling DynamoDb operation.<br><
 
 In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**.Both are set as Hash and Range key, When we are creating table.The entire code can check from [login.php][] file.After successful login,the user can see their details with profile image!    
 
-##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
+##<a name="It-should-allow-logged-user-can-logout"></a>Allow logged user can logout
 The logout.php file is used for user sign out page.This file contains simple php session clear code.
 
-##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDB
+##<a name="It-provides-basic-concept-of-DynamoDb"></a>Basic concept of DynamoDB
 DynamoDB is the first non relational database which is developed at Amazon.Amazon DynamoDB data are stored in solid state drivers(SSD) and replicate it synchronously across multiple availability zones.DynamoDB is fully managed NOSQL database with high performance and scalability.Amazon DynamoDB offeres high availability,reliability, and incremental scalability, with no limits on dataset. <br>
 ####Features of DynamoDB
 * DynamoDB accessible via simple web service APIs.<br>
@@ -137,10 +137,10 @@ DynamoDB is the first non relational database which is developed at Amazon.Amazo
 ##<a name="Conclusion"></a>Conclusion
 
 
-[It should allow any user to register]: #It-should-allow-any-user-to-register
-[It should allow registered user can signIn]: #It-should-allow-registered-user-can-signIn
-[It should allow logged user can logout]: #It-should-allow-logged-user-can-logout
-[It provides basic concept of DynamoDb]: #It-provides-basic-concept-of-DynamoDb
+[Allow any user to register]: #It-should-allow-any-user-to-register
+[Allow registered user can signIn]: #It-should-allow-registered-user-can-signIn
+[Allow logged user can logout]: #It-should-allow-logged-user-can-logout
+[Basic concept of DynamoDb]: #It-provides-basic-concept-of-DynamoDb
 [DynamoDB]: #It-provides-basic-concept-of-DynamoDb
 [jump here]: #It-provides-basic-concept-of-DynamoDb
 [It provides basic concept of S3]: #It-provides-basic-concept-of-S3
