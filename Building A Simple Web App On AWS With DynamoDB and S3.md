@@ -148,7 +148,7 @@ String set,Binary set and Number set.<br>
 Managing, distributing and storing data is very big challenge.We should need more storage space in every day.Building and maintaining more server need high cost and man power.What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files.All data are kept unauthorized access through authentication mechanism.All the objects are stored in buckets.Buckets are simply a container for files or objects.A key is avalibale for each object in bucket.A bucket and key together uniquely identify each object in S3.  
 
 ##<a name="Conclusion"></a>Conclusion
-
+So, in this way we have to create a simple user registration and login page.This article also covered creation of S3 bucket and DynamoDB. 
 
 [Allow any user to register]: #It-should-allow-any-user-to-register
 [Allow registered user can signIn]: #It-should-allow-registered-user-can-signIn
