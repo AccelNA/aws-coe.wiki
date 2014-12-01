@@ -116,8 +116,8 @@ In the above code $client->getItem() is used to fetch user details from database
 ##<a name="It-should-allow-logged-user-can-logout"></a>It should allow logged user can logout
 The logout.php file is used for user sign out page.This file contains simple php session clear code.
 
-##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDb
-DynamoDb is the first non relational database which is developed by Amazon.
+##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDB
+DynamoDB is the first non relational database which is developed at Amazon.Amazon DynamoDb data are stored in solid state drivers(SSD) and replicate it synchronously across multiple availability zones.DynamoDb is fully managed NOSQL database with high performance and scalability.Amazon DynamoDB offeres high availability,reliability, and incremental scalability, with no limits on dataset. 
 ##<a name="It-provides-basic-concept-of-S3"></a>It provides basic concept of S3
 ##<a name="Conclusion"></a>Conclusion
 
