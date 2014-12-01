@@ -117,6 +117,7 @@ In the above code $client->getItem() is used to fetch user details from database
 The logout.php file is used for user sign out page.This file contains simple php session clear code.
 
 ##<a name="It-provides-basic-concept-of-DynamoDb"></a>It provides basic concept of DynamoDb
+DynamoDb is the first non relational database which is developed by Amazon.
 ##<a name="It-provides-basic-concept-of-S3"></a>It provides basic concept of S3
 ##<a name="Conclusion"></a>Conclusion
 
