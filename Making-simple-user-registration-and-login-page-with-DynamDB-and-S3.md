@@ -139,6 +139,10 @@ String,Binary and Number.<br>
 * Multi Values Data types:<br>
 String set,Binary set and Number set.<br>
 
+#####Primary Key
+* Hash Key
+* Hash + Range Key
+
 ##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
 ##<a name="Conclusion"></a>Conclusion
 
