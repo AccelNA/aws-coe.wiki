@@ -143,6 +143,7 @@ String set,Binary set and Number set.<br>
 * Hash Key
 * Hash + Range Key
 
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DynamoDb%20where%20and%20not.png)<br>.
 ##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
 ##<a name="Conclusion"></a>Conclusion
 
