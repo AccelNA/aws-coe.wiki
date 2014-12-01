@@ -123,8 +123,11 @@ DynamoDB is the first non relational database which is developed at Amazon.Amazo
 * Serve any level of traffic.<br>
 * Store and retrieve any amount of data.<br>
 * Pay a low price for what you use.<br>
+
 ####Data Model
+
 #####Table,Items and Attributes
+
 * Table is collection of items.
 * Items is collection of attributes(name-value pairs).
 * Primary Key(Hash Key) required.
