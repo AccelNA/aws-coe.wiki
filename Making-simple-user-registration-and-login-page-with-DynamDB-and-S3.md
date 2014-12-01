@@ -138,6 +138,7 @@ DynamoDB is the first non relational database which is developed at Amazon.Amazo
 String,Binary and Number.<br>
 * Multi Values Data types:<br>
 String set,Binary set and Number set.<br>
+
 ##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
 ##<a name="Conclusion"></a>Conclusion
 
