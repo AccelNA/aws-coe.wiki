@@ -133,7 +133,7 @@ DynamoDB is the first non relational database which is developed at Amazon.Amazo
 * Primary Key(Hash Key) required.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/NOSQL%20Table.png)<br>.
   
-##<a name="It-provides-basic-concept-of-S3"></a>It provides basic concept of S3
+##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
 ##<a name="Conclusion"></a>Conclusion
 
 
@@ -143,7 +143,7 @@ DynamoDB is the first non relational database which is developed at Amazon.Amazo
 [Basic concept of DynamoDb]: #It-provides-basic-concept-of-DynamoDb
 [DynamoDB]: #It-provides-basic-concept-of-DynamoDb
 [jump here]: #It-provides-basic-concept-of-DynamoDb
-[It provides basic concept of S3]: #It-provides-basic-concept-of-S3
+[Basic concept of S3]: #It-provides-basic-concept-of-S3
 [S3]: #It-provides-basic-concept-of-S3
 [Conclusion]: #conclusion
 [visit here]:http://docs.aws.amazon.com/aws-sdk-php/guide/latest/installation.html
