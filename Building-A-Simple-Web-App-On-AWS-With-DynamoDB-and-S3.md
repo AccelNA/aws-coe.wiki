@@ -7,7 +7,6 @@ The goal of the application are simple:<br>
 * [Basic concept of DynamoDb][]
 * [Basic concept of S3][]
 
-
 <br>
 **At the end of this tutorial series the application should look like these:**
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Final%20page.JPG)
