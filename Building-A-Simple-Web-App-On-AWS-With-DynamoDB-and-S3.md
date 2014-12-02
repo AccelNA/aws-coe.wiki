@@ -18,7 +18,7 @@ We assume that you are familiar with PHP code, to know how to setup PHP SDK and 
 The diagram below shows the folder structure of the application. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br><br>
 You can download the source code of this application from [here](https://github.com/AccelNA/aws-coe/tree/master/demos/user-registration). Just put all these code into your PHP SDK installed directory. Normally it is **/www/your application folder name/**. You need some more configuration for running this application.<br>
-Create a file _**config.php**_. This file should be placed in root directory which is _**/www/you application folder name/**_. The content of **_config.php_** file as shown below.<br>
+Create a file _**config.php**_. This file should be placed in root directory which is _**/www/your application folder name/**_. The content of **_config.php_** file as shown below.<br>
 
 		<?php
                      require 'vendor\autoload.php';
@@ -35,13 +35,13 @@ Create a file _**config.php**_. This file should be placed in root directory whi
                                    );
                   ?>
 <br>
-Your files and folder are ready for running. But we need to create some more items like S3 bucket and Database.
- So let's move to create a S3 bucket. The purpose this bucket is to store the uploaded images for future purpose.
+Now your files and folder are ready to run. But we need to create some more items like S3 bucket and Database.
+ So let's move to create a S3 bucket. The purpose of this bucket is to store the uploaded images for future purpose.
 
 ####How to create a S3 bucket.<br>
 **Step 1: After login amazon account,select S3 service from amazon services**.<br>
 **Step 2: Click _Create Button_,It will generate a popup window and fill bucket name and region.**<br>
-Now your bucket is ready for use.<br>
+Now your bucket is ready to use.<br>
  
 ####How to create database in DynamoDb.<br>
 Assume you logged in to amazon account. <br>
@@ -52,10 +52,10 @@ Assume you logged in to amazon account. <br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)<br>
 **Step 4: Make sure table read and write throuhput**.<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG)<br>
-**Step 5: Next set is optional. This step is used for setting alarm.**<br> 
-**Step 6: Now your table is one click away. Just click _Create_ button. Table Created.**<br>
+**Step 5: Next step is optional. This step is used for setting alarm.**<br> 
+**Step 6: Now your table is just one click away. Just click _Create_ button. Table Created.**<br>
 <br>
-Now you can run your application. But you should understand the code as in detail.
+Now you can run your application. But you should understand the code in detail.
 
 ##<a name="It-should-allow-any-user-to-register"></a>Allow any user to register
 In this page user can register their details. **index.php** is used for this pupose. You will get [entire code from here][]. We are trying to explain small part of this code.
@@ -119,10 +119,10 @@ The logout.php file is used for user sign out page. This file contains simple ph
 ##<a name="It-provides-basic-concept-of-DynamoDb"></a>Basic concept of DynamoDB
 DynamoDB is the first non relational database which is developed at Amazon. Amazon DynamoDB data are stored in solid state drivers(SSD) and replicate it synchronously across multiple availability zones. DynamoDB is fully managed NOSQL database with high performance and scalability. Amazon DynamoDB offeres high availability,reliability, and incremental scalability, with no limits on dataset. <br>
 ####Features of DynamoDB
-* DynamoDB accessible via simple web service APIs.<br>
+* DynamoDB is accessible via simple web service APIs.<br>
 * Serve any level of traffic.<br>
 * Store and retrieve any amount of data.<br>
-* Pay a low price for what you use.<br>
+* Pay for what you use.<br>
 
 ####Data Model
 
