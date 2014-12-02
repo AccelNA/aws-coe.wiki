@@ -2,8 +2,8 @@ In this tutorial we will build a user registration and login page with Amazon Dy
 ###Goals 
 The goal of the application are simple:<br>
 * [Allow any user to register][]
-* [Allow registered user can signIn]
-* [Allow logged user can logout][]
+* [Allow all registered users to signIn]
+* [Allow logged user to logout][]
 * [Basic concept of DynamoDb][]
 * [Basic concept of S3][]
 
