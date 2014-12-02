@@ -13,7 +13,7 @@ The goal of the application are simple:<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Final%20page.JPG)
 <br><br>
 ##Requirements<br>
-This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal. For more detail to setup Amazon PHP SDK [visit here][]. Here all the data are stored in DynamoDB and images are uploaded in S3 buckets. The basic concept of [DynamoDB][] and [S3][] bucket explained here.
+This tutorial assume that you are familiar with PHP code, to know how to setup PHP SDK and familiar with windows terminal. For more detail to setup Amazon PHP SDK [visit here][]. Here all the data are stored in DynamoDB and images are uploaded in S3 buckets. The basic concept of [DynamoDB][] and [S3][] bucket explained here.
 ##Folder Stracture<br>
 The below diagram shows the folder structure of the application. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br><br>
@@ -48,11 +48,11 @@ Assume you logged in to amazon account. <br>
 **Step 1: Select Amazon service DynamoDb and make sure about your region.**<br>
 **Step 2: Click _Create Table_ button.**<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/dynamodb.PNG)
-**Step 3: Specify your table name,Hash key and range key. If you need to know more about Hash and Range keys. [jump here][]**<br>
+**Step 3: Specify your table name, hash key and range key. If you need to know more about Hash and Range keys. [jump here][]**<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)<br>
 **Step 4: Make sure table read and write throuhput**.<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG)<br>
-**Step 5: Next set is optional.This step is used for setting alarm.**<br> 
+**Step 5: Next set is optional. This step is used for setting alarm.**<br> 
 **Step 6: Now your table is one click away. Just click _Create_ button. Table Created.**<br>
 <br>
 Now you can run your application. But you should understand the code as in detail.
@@ -91,7 +91,7 @@ In this page user can register their details. **index.php** is used for this pup
               ));
               ?>
  
-Some essential files are included.For creating new item in table DynamoDb using _$client->putItem()_ method._$client_ is DynamoDb object. Parameter inside these function is table name and key-value pair for items that are insert into these. After successful registration the page will redirect to login page. 
+Some essential files are included. For creating new item in table DynamoDb using _$client->putItem()_ method. _$client_ is DynamoDb object. Parameter inside these function is table name and key-value pair for items that are insert into these. After successful registration the page will redirect to login page. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DyanamoDb%20data.JPG)<br>
 User registration interface is:
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
@@ -135,9 +135,9 @@ DynamoDB is the first non relational database which is developed at Amazon. Amaz
   
 #####Data Types
 * Scalar Data types:<br>
-String,Binary and Number.<br>
+String, Binary and Number.<br>
 * Multi Values Data types:<br>
-String set,Binary set and Number set.<br>
+String set, Binary set and Number set.<br>
 
 #####Primary Key
 * Hash Key
@@ -145,7 +145,7 @@ String set,Binary set and Number set.<br>
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DynamoDb%20where%20and%20not.png)<br>.
 ##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
-Managing, distributing and storing data is very big challenge. We should need more storage space in every day.Building and maintaining more server need high cost and man power. What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files. All data are kept unauthorized access through authentication mechanism. All the objects are stored in buckets.Buckets are simply a container for files or objects. A key is avalibale for each object in bucket. A bucket and key together uniquely identify each object in S3.  
+Managing, distributing and storing data is very big challenge. We should need more storage space in every day. Building and maintaining more server need high cost and man power. What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files. All data are kept unauthorized access through authentication mechanism. All the objects are stored in buckets. Buckets are simply a container for files or objects. A key is avalibale for each object in bucket. A bucket and key together uniquely identify each object in S3.  
 
 ##<a name="Conclusion"></a>Conclusion
 So, in this way we have to create a simple user registration and login page. This article also covered creation of S3 bucket and DynamoDB. 
