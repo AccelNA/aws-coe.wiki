@@ -35,7 +35,7 @@ Create a file _**config.php**_. This file should be placed in root directory whi
                                    );
                   ?>
 <br>
-Your files and folder are ready for running.But we need to create some more items like S3 bucket and Database.
+Your files and folder are ready for running. But we need to create some more items like S3 bucket and Database.
  So let's move to create a S3 bucket. The purpose this bucket is to store the uploaded images for future purpose.
 
 ####How to create a S3 bucket.<br>
