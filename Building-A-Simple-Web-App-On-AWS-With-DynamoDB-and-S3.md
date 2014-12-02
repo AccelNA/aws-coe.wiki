@@ -97,7 +97,7 @@ User registration interface is:
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
 
 ##<a name="It-should-allow-registered-user-can-signIn"></a>Allow registered user can signIn
-Email address and password is used for login purpose.The user interface of login page as follows.
+Email address and password is used for login purpose. The user interface of login page as follows.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20login.PNG)<br>
 The use login page also have some PHP code for handling DynamoDb operation.<br><br>
 
@@ -111,7 +111,7 @@ The use login page also have some PHP code for handling DynamoDb operation.<br><
                                             ));
           ?>
 
-In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**. Both are set as Hash and Range key, When we are creating table. The entire code can check from [login.php][] file. After successful login,the user can see their details with profile image!    
+In the above code $client->getItem() is used to fetch user details from database. Here key values are **useremail** and **password**. Both are set as Hash and Range key, When we are creating table. The entire code can check from [login.php][] file. After successful login,the user can see their details with profile image!    
 
 ##<a name="It-should-allow-logged-user-can-logout"></a>Allow logged user can logout
 The logout.php file is used for user sign out page. This file contains simple php session clear code.
@@ -145,10 +145,10 @@ String set,Binary set and Number set.<br>
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DynamoDb%20where%20and%20not.png)<br>.
 ##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
-Managing, distributing and storing data is very big challenge. We should need more storage space in every day.Building and maintaining more server need high cost and man power. What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files.All data are kept unauthorized access through authentication mechanism. All the objects are stored in buckets.Buckets are simply a container for files or objects.A key is avalibale for each object in bucket. A bucket and key together uniquely identify each object in S3.  
+Managing, distributing and storing data is very big challenge. We should need more storage space in every day.Building and maintaining more server need high cost and man power. What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files. All data are kept unauthorized access through authentication mechanism. All the objects are stored in buckets.Buckets are simply a container for files or objects. A key is avalibale for each object in bucket. A bucket and key together uniquely identify each object in S3.  
 
 ##<a name="Conclusion"></a>Conclusion
-So, in this way we have to create a simple user registration and login page.This article also covered creation of S3 bucket and DynamoDB. 
+So, in this way we have to create a simple user registration and login page. This article also covered creation of S3 bucket and DynamoDB. 
 
 [Allow any user to register]: #It-should-allow-any-user-to-register
 [Allow registered user can signIn]: #It-should-allow-registered-user-can-signIn
