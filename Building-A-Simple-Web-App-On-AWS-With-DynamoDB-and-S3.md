@@ -9,7 +9,7 @@ The goal of the application are simple:<br>
 
 
 <br>
-**At the end of the tutorial series application is look like these:**
+**At the end of this tutorial series the application should look like these:**
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Final%20page.JPG)
 <br><br>
 ##Requirements<br>
