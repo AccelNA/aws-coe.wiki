@@ -35,7 +35,7 @@ A scalable web application bring additional resources automatically rather than 
 #####(1)<a name="Elastic-Beanstalk-simple-to-use"> </a>Elastic Beanstalk simple to use
 Elastic beanstalk is pretty straight forward. Amazon provides Management console, Command line interface (CLI) or IDE such as Visual studio and Eclipse to upload your application. Elastic beanstalk is the fastest and simplest way to deploy your application.
 #####(2)Auto scaling facility
-According to your needs Elastic Beanstalks scale your application up and down instead of manual configuration as normal.
+According to your needs, Elastic Beanstalks scale your application up and down instead of manual configuration.
 #####(3)Fastest productivity
 You can concentrate only to your writing code not for configuration because Elastic Beanstalk will manage all these things .So time spending for configuration will reduce.
 #####(4)Full control over resources
@@ -53,7 +53,7 @@ Let’s Move detail view in each deploying method.
 ####<a name="Use-Amazon-management-console"></a>Use Amazon management console
 Before doing anything in amazon you need amazon account. If you already have amazon account skip this link.[ Sign up here](https://www.amazon.com/ap/register?openid.pape.max_auth_age=0&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&prevRID=07ZVRA23C57NEPK8VEK9&pageId=usflex&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.assoc_handle=usflex&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dnav_ya_signin)<br><br>
 Now we have amazon account .Let’s move to management console page.<br><br>
-**Step 1:** This is the entry point of your Elastic Beanstalk. Here the list showing different services provided by amazon. Click on Elastic beanstalk from the below list.
+**Step 1:** This is the entry point of your Elastic Beanstalk. Here the list showing different services provided by amazon. Click the Elastic beanstalk from the below list.
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb1.png)
 <br>
@@ -62,8 +62,8 @@ Then it will redirect to next page as showing on step2.<br><br>
 ![Region ](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb2.png)
 <br>
 If any AWS Elastic Beanstalk applications already exist in the region in which you want to create and deploy an application, then jump to [here][]. Else you can follow these steps.<br><br>
-Your application code in PHP then select PHP platform or whatever you wish according to you application code. The screenshot as follows.<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)
-When we are selecting platform as PHP then default running environment will display just under dropdown box. We can easy to change this environment by click default link. When we click on change default link two more dropdown box will display with version and loading balancing or single instance technology. Image as shown below.<br>
+If your application code is in PHP, then choose PHP platform or whatever you wish according to you application code. The screenshot is as follows.<br>![Environment configuring](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb3.png)
+When we are selecting platform as PHP then default running environment will display just under dropdown box. We can easy to change this environment by click default link. When we click on change default link two more dropdown box will display with version and loading balancing or single instance technology. Image is as shown below.<br>
 ![Environment setup](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb4.png)<br><br>
 Now ready to click on **Launch Now** button. But before click on this button you need some idea about two parameter **Select version** and **Environment Type**<br>.<br>
 The **Select version** drop down box contains the version of your programming language and which platform you need.<br>
@@ -77,7 +77,7 @@ After several minute environment will ready for use. Here some important action 
 
 Then we will get a window as shown below <br>![Launching first application](https://github.com/AccelNA/aws-coe/blob/master/contents/images/eb5.png)<br><br>
 
-In Left side of screen showing some menu list.<br><br>
+In Left side screen, show some menu list.<br><br>
 The **configuration** provides all setting like **Scaling, Instances, Notifications, Software Configuration, Updates and Deployments and Network tier** etc. We can change all these configuration according to your needs. <br>
 The **Log** provides all information about instance as log file. We can down last 100 line log information.<br>
 The **Monitoring** provides the details about CPU utilization network usage etc. We create Alarm according to that usage.<br>
