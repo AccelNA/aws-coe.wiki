@@ -113,7 +113,7 @@ The use login page also have some PHP code for handling DynamoDb operation.<br><
 
 In the above code $client->getItem() is used to fetch user details from database. Here key values are **useremail** and **password**. Both are set as Hash and Range key, When we are creating table. The entire code can check from [login.php][] file. After successful login,the user can see their details with profile image!    
 
-##<a name="It-should-allow-logged-user-can-logout"></a>Allow logged user can logout
+##<a name="It-should-allow-logged-user-can-logout"></a>Allow logged user to logout
 The logout.php file is used for user sign out page. This file contains simple php session clear code.
 
 ##<a name="It-provides-basic-concept-of-DynamoDb"></a>Basic concept of DynamoDB
