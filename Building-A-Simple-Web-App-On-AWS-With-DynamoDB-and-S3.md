@@ -13,11 +13,11 @@ The goal of the application are simple:<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Final%20page.JPG)
 <br><br>
 ##Requirements<br>
-This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal.For more detail to setup Amazon PHP SDK [visit here][].Here all the data are stored in DynamoDB and images are uploaded in S3 buckets.The basic concept of [DynamoDB][] and [S3][] bucket explained here.
+This tutorial assume that you are familiar with PHP code,to know how to setup PHP SDK and familiar with windows terminal. For more detail to setup Amazon PHP SDK [visit here][]. Here all the data are stored in DynamoDB and images are uploaded in S3 buckets. The basic concept of [DynamoDB][] and [S3][] bucket explained here.
 ##Folder Stracture<br>
 The below diagram shows the folder structure of the application. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br><br>
-The source code of this application can download from [here](https://github.com/AccelNA/aws-coe/tree/master/demos/user-registration).Just put all these code into your PHP SDK installed directory .Normally it is **/www/your application folder name/awssample/** .You need some more configuration for running this application.<br>
+The source code of this application can download from [here](https://github.com/AccelNA/aws-coe/tree/master/demos/user-registration). Just put all these code into your PHP SDK installed directory. Normally it is **/www/your application folder name/awssample/**. You need some more configuration for running this application.<br>
 Create a file _**config.php**_.This file should be placed in root directory which is _**/www/you application folder name/awssample/**_.The content of **_config.php_** file as shown below.<br>
 
 		<?php
@@ -36,7 +36,7 @@ Create a file _**config.php**_.This file should be placed in root directory whic
                   ?>
 <br>
 Your files and folder are ready for running.But we need to create some more items like S3 bucket and Database.
-So let's move to create a S3 bucket.The purpose this bucket is to store the uploaded images for future purpose.
+ So let's move to create a S3 bucket. The purpose this bucket is to store the uploaded images for future purpose.
 
 ####How to create a S3 bucket.<br>
 **Step 1: After login amazon account,select S3 service from amazon services**.<br>
@@ -48,17 +48,17 @@ Assume you logged in to amazon account. <br>
 **Step 1: Select Amazon service DynamoDb and make sure about your region.**<br>
 **Step 2: Click _Create Table_ button.**<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/dynamodb.PNG)
-**Step 3: Specify your table name,Hash key and range key.If you need to know more about Hash and Range keys.[jump here][]**<br>
+**Step 3: Specify your table name,Hash key and range key. If you need to know more about Hash and Range keys. [jump here][]**<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/create%20table.PNG)<br>
 **Step 4: Make sure table read and write throuhput**.<br>
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/table%20%20throughput.PNG)<br>
 **Step 5: Next set is optional.This step is used for setting alarm.**<br> 
-**Step 6: Now your table is one click away.Just click _Create_ button.Table Created.**<br>
+**Step 6: Now your table is one click away.Just click _Create_ button. Table Created.**<br>
 <br>
-Now you can run your application.But you should understand the code as in detail.
+Now you can run your application. But you should understand the code as in detail.
 
 ##<a name="It-should-allow-any-user-to-register"></a>Allow any user to register
-In this page user can register their details.**index.php** is used for this pupose.You will get [entire code from here][].We are trying to explain small part of this code.
+In this page user can register their details. **index.php** is used for this pupose. You will get [entire code from here][]. We are trying to explain small part of this code.
 
          <?php
 
@@ -91,7 +91,7 @@ In this page user can register their details.**index.php** is used for this pupo
               ));
               ?>
  
-Some essential files are included.For creating new item in table DynamoDb using _$client->putItem()_ method._$client_ is DynamoDb object.Parameter inside these function is table name and key-value pair for items that are insert into these.After successful registration the page will redirect to login page. 
+Some essential files are included.For creating new item in table DynamoDb using _$client->putItem()_ method._$client_ is DynamoDb object. Parameter inside these function is table name and key-value pair for items that are insert into these. After successful registration the page will redirect to login page. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DyanamoDb%20data.JPG)<br>
 User registration interface is:
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
@@ -111,13 +111,13 @@ The use login page also have some PHP code for handling DynamoDb operation.<br><
                                             ));
           ?>
 
-In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**.Both are set as Hash and Range key, When we are creating table.The entire code can check from [login.php][] file.After successful login,the user can see their details with profile image!    
+In the above code $client->getItem() is used to fetch user details from database.Here key values are **useremail** and **password**. Both are set as Hash and Range key, When we are creating table. The entire code can check from [login.php][] file. After successful login,the user can see their details with profile image!    
 
 ##<a name="It-should-allow-logged-user-can-logout"></a>Allow logged user can logout
-The logout.php file is used for user sign out page.This file contains simple php session clear code.
+The logout.php file is used for user sign out page. This file contains simple php session clear code.
 
 ##<a name="It-provides-basic-concept-of-DynamoDb"></a>Basic concept of DynamoDB
-DynamoDB is the first non relational database which is developed at Amazon.Amazon DynamoDB data are stored in solid state drivers(SSD) and replicate it synchronously across multiple availability zones.DynamoDB is fully managed NOSQL database with high performance and scalability.Amazon DynamoDB offeres high availability,reliability, and incremental scalability, with no limits on dataset. <br>
+DynamoDB is the first non relational database which is developed at Amazon. Amazon DynamoDB data are stored in solid state drivers(SSD) and replicate it synchronously across multiple availability zones. DynamoDB is fully managed NOSQL database with high performance and scalability. Amazon DynamoDB offeres high availability,reliability, and incremental scalability, with no limits on dataset. <br>
 ####Features of DynamoDB
 * DynamoDB accessible via simple web service APIs.<br>
 * Serve any level of traffic.<br>
@@ -145,7 +145,7 @@ String set,Binary set and Number set.<br>
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DynamoDb%20where%20and%20not.png)<br>.
 ##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
-Managing, distributing and storing data is very big challenge.We should need more storage space in every day.Building and maintaining more server need high cost and man power.What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files.All data are kept unauthorized access through authentication mechanism.All the objects are stored in buckets.Buckets are simply a container for files or objects.A key is avalibale for each object in bucket.A bucket and key together uniquely identify each object in S3.  
+Managing, distributing and storing data is very big challenge. We should need more storage space in every day.Building and maintaining more server need high cost and man power. What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files.All data are kept unauthorized access through authentication mechanism. All the objects are stored in buckets.Buckets are simply a container for files or objects.A key is avalibale for each object in bucket. A bucket and key together uniquely identify each object in S3.  
 
 ##<a name="Conclusion"></a>Conclusion
 So, in this way we have to create a simple user registration and login page.This article also covered creation of S3 bucket and DynamoDB. 
