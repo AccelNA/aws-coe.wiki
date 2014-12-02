@@ -1,4 +1,4 @@
-In this tutorial we will build a user registration and login page with AWS DynamoDB and S3.
+In this tutorial we will build a user registration and login page with Amazon DynamoDB and Amazon S3.
 ###Goals 
 The goal of the application are simple:<br>
 * [Allow any user to register][]
