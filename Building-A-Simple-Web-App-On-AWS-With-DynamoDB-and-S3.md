@@ -152,7 +152,7 @@ So, in this way we have to create a simple user registration and login page. Thi
 
 [Allow any user to register]: #It-should-allow-any-user-to-register
 [Allow all registered users to signIn]: #It-should-allow-registered-user-can-signIn
-[Allow logged user can logout]: #It-should-allow-logged-user-can-logout
+[Allow logged user to logout]: #It-should-allow-logged-user-can-logout
 [Basic concept of DynamoDb]: #It-provides-basic-concept-of-DynamoDb
 [DynamoDB]: #It-provides-basic-concept-of-DynamoDb
 [jump here]: #It-provides-basic-concept-of-DynamoDb
