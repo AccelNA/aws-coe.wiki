@@ -1,3 +1,7 @@
+<properties pageTitle="Building A Simple Web App On AWS With DynamoDB and S3" metaKeywords="S3,DynamoDB" description="Building A Simple Web App On AWS With DynamoDB and S3" metaCanonical="" services="AWS-management" documentationCenter="DynamoDB and S3" title="Building A Simple Web App On AWS With DynamoDB and S3" authors="AccelFrontline" solutions="" manager="AccelFrontline" editor="" />
+
+<tags ms.service="Building A Simple Web App On AWS With DynamoDB and S3" ms.workload="mobile" ms.tgt_pltfrm="na" ms.devlang="na" ms.topic="article" ms.date="12/02/2014" ms.author="AccelFrontline" />
+
 In this tutorial we will build a user registration and login page with Amazon DynamoDB and Amazon S3.
 ###Goals 
 The goal of the application are simple:<br>
