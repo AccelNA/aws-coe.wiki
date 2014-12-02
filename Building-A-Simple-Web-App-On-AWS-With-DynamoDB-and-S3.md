@@ -18,7 +18,7 @@ This tutorial assume that you are familiar with PHP code,to know how to setup PH
 The below diagram shows the folder structure of the application. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br><br>
 The source code of this application can download from [here](https://github.com/AccelNA/aws-coe/tree/master/demos/user-registration). Just put all these code into your PHP SDK installed directory. Normally it is **/www/your application folder name/awssample/**. You need some more configuration for running this application.<br>
-Create a file _**config.php**_.This file should be placed in root directory which is _**/www/you application folder name/awssample/**_.The content of **_config.php_** file as shown below.<br>
+Create a file _**config.php**_. This file should be placed in root directory which is _**/www/you application folder name/awssample/**_.The content of **_config.php_** file as shown below.<br>
 
 		<?php
                      require 'vendor\autoload.php';
