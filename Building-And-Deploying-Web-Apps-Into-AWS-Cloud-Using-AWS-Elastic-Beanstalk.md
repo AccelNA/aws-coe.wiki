@@ -41,7 +41,6 @@ You can concentrate only to your writing code not for configuration because Elas
 #####(4)Full control over resources
 You can easily implement Amazon provides resources and your own resources without any barrier.
 
-
 ##<a name="How-we-can-use-Elastic-Beanstalk"></a>Deploy web Apps in Elastic Beanstalk
 Amazon provides different method to deploy your application. These are 
 #####(1) [Use Amazon management console][]
