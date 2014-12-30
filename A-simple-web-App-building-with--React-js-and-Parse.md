@@ -19,9 +19,9 @@ Then also we need to
 * Improve quality.
 * Handle security.
 * Handle App growth.<br>
-##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse
-##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS
-##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task
+##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse<br>
+##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS<br>
+##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
 
 [Basic concept of MBaaS]: #Basic-concept-of-MBaaS
