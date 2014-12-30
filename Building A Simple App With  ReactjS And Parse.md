@@ -36,7 +36,7 @@ Parse is MBaaS provider, Which allow mobile App developer to forget server maint
 * Push notification
 * User management
 * Geo location support
-* Social integration(Facebook and Twitter). 
+* Social integration(Facebook and Twitter). <br>
 ### How Parse?
 Parse provide rich set of SDKs and well written document available. Developer can easy to download and integrate with application.  
 
