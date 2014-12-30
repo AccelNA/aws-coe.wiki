@@ -16,3 +16,4 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 [Basic concept of Parse]: #Basic-concept-of-Parse
 [Basic concept of React JS]: #Basic-concept-of-React-JS
 [Allow user to create new Task]: #Allow-user-to-create-new-Task
+[Conclusion]: #Conclusion
