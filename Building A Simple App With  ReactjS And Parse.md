@@ -31,7 +31,7 @@ There is no single provider meet all of you requirement but some common features
 ##<a name="Basic-concept-of-Parse"></a>Introduction to Parse<br>
 Parse is the one of the MBaaS provider, Which was launched in 2011. Parse is a platform for developer build on Amazon Web Services(AWS).   
 ### What is Parse?
-Parse is MBaaS provider, Which allow mobile App developer to forget server maintenance, Push notification, Analytics, Data storage and social integration. Parse offers MBaaS for Android/IOS.Parse provides different functionality for developer. These functions are:
+Parse is MBaaS provider, Which allow mobile App developer to forget server maintenance, Push notification, Analytics, Data storage and social integration. Parse offers MBaaS for Android, IOS, Windows phone and Web application. Parse provides different functionality for developer. These functions are:
 * Data storage/File Storage
 * Push notification
 * User management
