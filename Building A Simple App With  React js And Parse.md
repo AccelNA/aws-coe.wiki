@@ -1,12 +1,12 @@
 In this tutorial we will build simple web APP and it's name is **Task Manager** with React JS and Parse. The purpose of this application is to create new task and add multiple notes to these particular task.
 ###Table of Contents  
-* [Basic concept of MBaaS][]
-* [Basic concept of Parse][]
-* [Basic concept of React JS][]
+* [Introduction to MBaaS][]
+* [Introduction to Parse][]
+* [Introduction to React JS][]
 * [Allow user to create new Task][]
 * [Conclusion][]
 
-##<a name="Basic-concept-of-MBaaS"></a>Basic concept of MBaaS
+##<a name="Basic-concept-of-MBaaS"></a>Introduction to MBaaS
 ### What is MBaas?
 **_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging_ and _crash reporting_ also consider as a service in MBaaS.
 ### Why MBaaS?
@@ -28,18 +28,18 @@ Then also App development team need to
 ### How MBaaS?
 There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like <a name='parse'></a>_**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. MBaaS Providers providing SDKs and APIs that work for App development on multiple platform. 
 
-##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse<br>
+##<a name="Basic-concept-of-Parse"></a>Introduction to Parse<br>
 Parse is the one of the MBaaS provider, Which was launched in 2011. Parse is a platform for developer build on Amazon Web Services(AWS).   
 ### What is Parse?
 Parse is MBaaS provider, Which allow mobile App developer to forget server maintenance, Push notification, Analytics, Data storage and social integration.
 
-##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS<br>
+##<a name="Basic-concept-of-React-JS"></a>Introduction to React JS<br>
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
 
-[Basic concept of MBaaS]: #Basic-concept-of-MBaaS
-[Basic concept of Parse]: #Basic-concept-of-Parse
+[Introduction to MBaaS]: #Basic-concept-of-MBaaS
+[Introduction to Parse]: #Basic-concept-of-Parse
 [Parse]: #Basic-concept-of-Parse
-[Basic concept of React JS]: #Basic-concept-of-React-JS
+[Introduction to React JS]: #Basic-concept-of-React-JS
 [Allow user to create new Task]: #Allow-user-to-create-new-Task
 [Conclusion]: #Conclusion
