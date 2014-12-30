@@ -8,7 +8,7 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 
 ##<a name="Basic-concept-of-MBaaS"></a>Basic concept of MBaaS
 ### What is MBaas?
-**_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging _ and  _crash reporting_ also consider as a service in MBaaS.
+**_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging_ and _crash reporting_ also consider as a service in MBaaS.
 ### Why MBaaS?
   
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse
