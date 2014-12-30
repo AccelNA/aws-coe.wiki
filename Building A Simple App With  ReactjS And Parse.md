@@ -33,7 +33,7 @@ Parse is the one of the MBaaS provider, Which was launched in 2011. Parse is a p
 ### What is Parse?
 Parse is MBaaS provider, Which allow mobile App developer to forget server maintenance, Push notification, Analytics, Data storage and social integration.
 
-##<a name="Basic-concept-of-React-JS"></a>Introduction to React JS<br>
+##<a name="Basic-concept-of-React-JS"></a>Introduction to ReactJS<br>
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
 
