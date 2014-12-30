@@ -3,11 +3,14 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 * [Basic concept of MBaaS][]
 * [Basic concept of Parse][]
 * [Basic concept of React JS][]
+* [Allow user to create new Task][]
 
 ##<a name="Basic-concept-of-MBaaS"></a>Basic concept of MBaaS
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS
+##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task
 
 [Basic concept of MBaaS]: #Basic-concept-of-MBaaS
 [Basic concept of Parse]: #Basic-concept-of-Parse
 [Basic concept of React JS]: #Basic-concept-of-React-JS
+[Allow user to create new Task]: #Allow-user-to-create-new-Task
