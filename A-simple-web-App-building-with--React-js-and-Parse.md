@@ -10,9 +10,15 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 ### What is MBaas?
 **_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging_ and _crash reporting_ also consider as a service in MBaaS.
 ### Why MBaaS?
-  Web and mobile App require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer is begin to developing an App should need to redevelop each of these operation one by one.So we need o 
+  Web and mobile App require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer is begin to developing an App should need to redevelop each of these operation one by one. Avoid all these repeat operation by MBaaS.
+Then also we need to  
 * Reduce the development cost.
 * Reduce the development time. 
+* Reduce maintenance cost.
+* Reduce Time To Market(TTM).
+* Improve quality.
+* Handle security.
+* Handle App growth.<br>
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task
