@@ -20,7 +20,7 @@ Then also App development team need to
 * Handle security.
 * Handle App growth.<br>
 
-MBaaS assure lot of business benefits.<br>
+**MBaaS assure lot of business benefits.<br>**
 1. Backend infrastructure and integration layer are pre-build. So developer can quickly build their App.<br>
 2. Due to cloud storage MBaaS provides high Scalability.<br>
 3. Better App with performance.<br>
