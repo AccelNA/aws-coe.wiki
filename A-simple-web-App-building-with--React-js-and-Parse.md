@@ -29,7 +29,7 @@ Then also App development team need to
 There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like <a name='parse'></a>_**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. MBaaS Providers providing SDKs and APIs that work for App development on multiple platform. 
 
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse<br>
-Parse is the one of the MBaaS provider. 
+Parse is the one of the MBaaS provider, Which was launched in 2011. Parse is a platform for developer.  
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS<br>
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
