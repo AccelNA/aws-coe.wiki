@@ -20,8 +20,13 @@ Then also App development team need to
 * Handle security.
 * Handle App growth.<br>
 
+MBaaS assure lot of business benefits.<br>
+1. Backend infrastructure and integration layer are pre-build. So developer can quickly build their App.<br>
+2. Due to cloud storage MBaaS provides high Scalability.<br>
+3. Better App with performance.<br>
+4. More margin and Profit.<b>
 ### How MBaaS?
-There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like _**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc
+There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like _**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. Each service provider 
 
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse<br>
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS<br>
