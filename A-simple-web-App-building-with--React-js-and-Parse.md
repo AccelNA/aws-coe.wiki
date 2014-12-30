@@ -26,7 +26,7 @@ MBaaS assure lot of business benefits.<br>
 3. Better App with performance.<br>
 4. More margin and Profit.<b>
 ### How MBaaS?
-There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like <a name='parse'>_**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. MBaaS Providers providing SDKs and APIs that work for App development on multiple platform. 
+There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like <a name='parse'></a>_**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. MBaaS Providers providing SDKs and APIs that work for App development on multiple platform. 
 
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse<br>
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS<br>
