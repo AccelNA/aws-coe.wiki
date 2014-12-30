@@ -7,7 +7,7 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 * [Conclusion][]
 
 ##<a name="Basic-concept-of-MBaaS"></a>Basic concept of MBaaS
-**_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend services are cloud based data storage,user management,push notification and file management. All the these backend operations consider as service and provides full abstract layer on all these features.
+**_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend services are _cloud based data storage_,_user management_,_push notification_ and _file management_. All the these backend operations consider as service and provides full abstract layer on all these features.
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task
