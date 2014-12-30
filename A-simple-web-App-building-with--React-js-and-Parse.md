@@ -1,1 +1,1 @@
-A simple web App building with  React js and Parse
+In this tutorial we will build **Task Manager** with React JS and Parse. The purpose of this application is to create new task and add multiple notes to this task.  
