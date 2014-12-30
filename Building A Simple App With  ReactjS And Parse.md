@@ -2,7 +2,7 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 ###Table of Contents  
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
-* [Introduction to React JS][]
+* [Introduction to ReactJS][]
 * [Allow user to create new Task][]
 * [Conclusion][]
 
@@ -40,6 +40,6 @@ Parse is MBaaS provider, Which allow mobile App developer to forget server maint
 [Introduction to MBaaS]: #Basic-concept-of-MBaaS
 [Introduction to Parse]: #Basic-concept-of-Parse
 [Parse]: #Basic-concept-of-Parse
-[Introduction to React JS]: #Basic-concept-of-React-JS
+[Introduction to ReactJS]: #Basic-concept-of-React-JS
 [Allow user to create new Task]: #Allow-user-to-create-new-Task
 [Conclusion]: #Conclusion
