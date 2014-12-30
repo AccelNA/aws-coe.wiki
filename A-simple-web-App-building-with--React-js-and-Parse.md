@@ -30,6 +30,9 @@ There is no single provider meet all of you requirement but some common features
 
 ##<a name="Basic-concept-of-Parse"></a>Basic concept of Parse<br>
 Parse is the one of the MBaaS provider, Which was launched in 2011. Parse is a platform for developer build on Amazon Web Services(AWS).   
+### What is Parse?
+Parse is MBaaS provider, Which allow mobile App developer to forget server maintenance, Push notification, Analytics, Data storage and social integration.
+
 ##<a name="Basic-concept-of-React-JS"></a>Basic concept of React JS<br>
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
