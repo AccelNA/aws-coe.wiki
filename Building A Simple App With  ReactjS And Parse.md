@@ -42,7 +42,7 @@ Parse is MBaaS provider, Which allow mobile App developer to forget server maint
 Parse provide rich set of SDKs and well written document available. Developer can easy to download and integrate with application. First, You need to register on free or paid plane (https://www.parse.com) based on your needs. Download and install Parse provided SDKs. In this tutorial will guide you through todo application based on Javascript SDK. You will note that the entire application is simple static file.This is the beauty of Parse application. No need to bother about backend services.  
 
 ### Why Parse?
-If you want to your data accessible outside of single device. Parse assure your push notification operation easily.
+If you want to your data accessible outside of single device then you can use parse as backend service. Parse also  assure your push notification operation easily.
 ##<a name="Basic-concept-of-React-JS"></a>Introduction to ReactJS<br>
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
