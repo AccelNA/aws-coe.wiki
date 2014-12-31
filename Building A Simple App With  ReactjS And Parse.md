@@ -43,6 +43,12 @@ Parse provide rich set of SDKs and well written document available. Developer ca
 
 ### Why Parse?
 Parse is the most popular MBaaS vendor than all other service providers. Parse Development makes creation of mobile apps easier because the developer is not hampered by concerns about complicated infrastructure and server maintenance. If you want to your data accessible outside of single device then you can use parse as backend service. Parse also  assure your push notification operation easily.
+
+####The main benefits of using parse is:
+* It’s easy to use, quick to set up, and is scalable.
+* It saved us on development time as well as costs.
+* The Parse system is a super-convenient and easy way to fuel our mobile apps and avoid data and social networks management hassles.
+
 ##<a name="Basic-concept-of-React-JS"></a>Introduction to ReactJS<br>
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 ##<a name="Conclusion"></a>Conclusion
