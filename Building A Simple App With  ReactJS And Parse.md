@@ -1,4 +1,4 @@
-n this tutorial we will build simple web APP and it's name is **Task Manager** with React JS and Parse. The purpose of this application is to create new task and add multiple notes to these particular task.
+In this tutorial we will build simple web APP and it's name is **Task Manager** with React JS and Parse. The purpose of this application is to create new task and add multiple notes to these particular task.
 ###Table of Contents  
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
