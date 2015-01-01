@@ -116,6 +116,12 @@ The source code of error.html is as follows <br>
   `</body>`<br/>
 `</html>`<br/>
 
+Then **Upload your files in Bucket,**
+
+* Select Root Domain Bucket.
+* Click **Upload** button and **Select Files**.
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/upload%20file.png).
+
 
 ##<a name="Conclusion"></a>Conclusion
 
