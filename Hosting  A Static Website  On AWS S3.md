@@ -61,8 +61,10 @@ Next step is to improve the performance of website. The website should be distri
 The Amazon S3 _bucket_ is used to store entire static website content like Javascript, HTML and CSS etc. Each files treated as object. So first we need to configure the buckets.
 
 * Amazon S3 bucket requires that your _Bucket _name same as your _Domain _name.
-* Create three buckets for each _Domain_. For example, You domain is _example.com_ then you need three buckets.
-* * f 
+* Create three buckets for each _Domain_ in the same region. For example, You domain is _example.com_ then you need three buckets.
+1. The root Domain is _example.com_
+2. Amazon S3 store the log information about traffic to your website in _logs.example.com_
+3. You need to setup _www.example.com_ bucket also. Because some user specify prefix _www_ in the domain. So it will automatically redirect to _example.com_
 
 #### Specification of Bucket
 
