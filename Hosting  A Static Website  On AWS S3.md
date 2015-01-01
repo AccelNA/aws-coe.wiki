@@ -148,7 +148,7 @@ The default URL assigned by AWS is the Endpoint.You can click on that URL and ch
 The Amazon Route 53 is a highly available and cost effective Domain Name System(DNS) web service. Each Domain should be in memorable.So we need to change Amazon generated URL to our Domain name.For this purpose Amazon Route 53 is using. For more about domain name change you refer [here].
 
 ##<a name="Conclusion"></a>Conclusion
-At the you deployed a website with Amazon S3. The deploying of files may take few minutes and providing highly scalable, high performance, high security and cost effective static website. 
+At end the you deployed a static website with Amazon S3. The deploying of files may take few minutes. Amazon S3 assure high scalable, high performance, high security and cost effective services for deploying the websites. If you are running small website it can run free tier that means you hosting charge is reduce to zero.
 
 [Introduction to Amazon S3]:#Introduction-to-Amazon-S3
 [Static website hosting architecture]:#Static-website-hosting-architecture
