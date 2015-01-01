@@ -43,7 +43,7 @@ You can host a static website by following steps:
 * The final step is configure bucket act as a website. 
 
 Your website is ready for use. You can access the website with A URL
-> _ http://example.com.s3-website-us-east-1.amazonaws.com or http://wwwexample.com.s3-website-us-east-1.amazonaws.com_
+>http://example.com.s3-website-us-east-1.amazonaws.com or http://wwwexample.com.s3-website-us-east-1.amazonaws.com
 
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
 ##<a name="Deploy-your-website"></a>Deploy your website
