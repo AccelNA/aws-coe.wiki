@@ -141,6 +141,8 @@ Before you can associate your domain with your website, you must configure redir
 * **Step 4**: In the _**Redirect all requests to box**_, enter the name of your root domain.
 * **Step 5**: Click _**Save**_.
 
+The default URL assigned by AWS is the Endpoint.You can click on that URL and check the website correcltly deployed.
+
 ##<a name="Conclusion"></a>Conclusion
 
 [Introduction to Amazon S3]:#Introduction-to-Amazon-S3
