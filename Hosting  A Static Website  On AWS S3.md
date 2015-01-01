@@ -34,7 +34,7 @@ Amazon S3 can integrate with Amazon Cloudfront, a content delivery web service t
 
 You can host a static website by following steps:
 
-* First we need to store static files, which contain HTML, CSS and JavaScript.For this purpose we need to create a location that is called _**S3 Buckets**_.
+* First we need to store static files, which contains HTML, CSS and JavaScript. For this purpose we need to create a location that is called _**S3 Buckets**_.
 
 
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
