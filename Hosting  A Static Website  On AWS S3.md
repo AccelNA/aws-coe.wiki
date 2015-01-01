@@ -58,6 +58,8 @@ Next step is to improve the performance of website. The website should be distri
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/AWS_StaticWebsiteHosting_Architecture_4b.png)
 
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
+
+
 ##<a name="Deploy-your-website"></a>Deploy your website
 ##<a name="Conclusion"></a>Conclusion
 
