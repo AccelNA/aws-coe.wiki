@@ -42,8 +42,7 @@ You can host a static website by following steps:
 
 * The final step is configure bucket act as a website. 
 
-Your website is ready for use. You can access the website with A URL
->http://example.com.s3-website-us-east-1.amazonaws.com or http://wwwexample.com.s3-website-us-east-1.amazonaws.com
+Your website is ready for use. You can access the website.
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/AWS_StaticWebsiteHosting_Architecture_2d.png)
 
