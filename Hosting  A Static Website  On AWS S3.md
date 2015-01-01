@@ -74,7 +74,7 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 * Open Amazon S3 management console.
 * Click _**Create Bucket**_ button.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Createbucket_1.png)
-* In the Create Bucket dialog box, Specify _Bucket name_ and it's _region_. 
+* In the Create Bucket dialog box, Specify _Bucket name_ and it's _region_. The bucket name should be lowercase letter. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Creating%20bucket.png)
 
 
