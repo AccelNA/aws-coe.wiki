@@ -7,7 +7,7 @@ This tutorial walk you through the process of hosting a static website with Amaz
 * [Conclusion][]
 
 ##<a name="Introduction-to-Amazon-S3"></a>Introduction to Amazon S3
-Amazon S3(Simple storage service) is a online file storage service offered by Amazon. In 2006, The first version of amazon S3 released. Amazon S3 can use alone or with other AWS services like [EC2][], [EBS][] and  and Amazon Glacier.
+Amazon S3(Simple storage service) is a online file storage service offered by Amazon. In 2006, The first version of amazon S3 released. Amazon S3 can use alone or with other AWS services like [EC2][], [EBS][] and  and [Amazon Glacier][].
 ##<a name="Static-website-hosting-architecture"></a>Static website hosting architecture
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
 ##<a name="Deploy-your-website"></a>Deploy your website
@@ -20,3 +20,4 @@ Amazon S3(Simple storage service) is a online file storage service offered by Am
 [Conclusion]:#Conclusion
 [EC2]:http://aws.amazon.com/ec2/
 [EBS]:http://aws.amazon.com/ebs/
+[Amazon Glacier]:http://aws.amazon.com/glacier/
