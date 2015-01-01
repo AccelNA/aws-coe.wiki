@@ -36,6 +36,12 @@ You can host a static website by following steps:
 
 * First we need to store static files, which contains HTML, CSS and JavaScript. For this purpose we need to create a location that is called _**S3 Buckets**_.
 
+* Storage location is ready for use,Then we need to upload files into this bucket.
+
+* Next we need to change files are publicly accessible. 
+
+* The final step is configure bucket act as a website. 
+
 
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
 ##<a name="Deploy-your-website"></a>Deploy your website
