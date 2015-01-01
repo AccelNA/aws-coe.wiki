@@ -123,7 +123,7 @@ Then **Upload your files in Bucket,**
  Then after Click **Add Files** and **Select files** and then finally you have to click **Start Upload** Button.
 
 #### Configure your bucket as website
-For configure your files as website, First we need to configure root domain bucket as website.
+For configure your bucket as website, First we need to configure root domain bucket as website.
 
 **Step 1:** Select Amazon S3 management console.
 **Step 2:** Select your root domain Bucket, click properties and click **Static Website Hosting**.<br/>
@@ -131,6 +131,15 @@ For configure your files as website, First we need to configure root domain buck
 2. In the **Index Document box**, enter _index.html_.<br/>
 3. In the **Error Document box**, enter _error.html_.<br/>
 4. Click **Save.**<br/>     
+
+####Set Up Redirect
+Before you can associate your domain with your website, you must configure redirect operation. Because some visitors may use _www_ before domain name. So we need to redirect www subdomain bucket to root domain bucket.For this purpose you can follow the these steps:
+
+* Step 1: Select sub domain Bucket you created.Here the example is www.example.com.
+* Step 2: Click _**Properties**_ and then click _**Static website Hosting**_.
+* Step 3: click _**Redirect all requests to another host name**_.
+* Step 4: In the _**Redirect all requests to box**_, enter the name of your root domain.
+* Step 5: Click _**Save**_.
 
 ##<a name="Conclusion"></a>Conclusion
 
