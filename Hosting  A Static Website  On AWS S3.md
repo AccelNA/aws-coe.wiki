@@ -126,11 +126,11 @@ Then **Upload your files in Bucket,**
 For configure your files as website, First we need to configure root domain bucket as website.
 
 **Step 1:** Select Amazon S3 management console.
-**Step 2:** Select your root domain Bucket, click properties and click **Static Website Hosting**.
-1. Click _**Enable Website Hosting**_.
-2. In the **Index Document box**, enter _index.html_.
-3. In the **Error Document box**, enter _error.html_.
-4. Click **Save.**     
+**Step 2:** Select your root domain Bucket, click properties and click **Static Website Hosting**.<br/>
+1. Click _**Enable Website Hosting**_.<br/>
+2. In the **Index Document box**, enter _index.html_.<br/>
+3. In the **Error Document box**, enter _error.html_.<br/>
+4. Click **Save.**<br/>     
 
 ##<a name="Conclusion"></a>Conclusion
 
