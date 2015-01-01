@@ -82,7 +82,7 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 Before uploading you files into the buckets, You need to add permission to bucket.
 ##### Add Permission
 * Select your root domain bucket, then click _**permission**_ and then click _**Permissions**_ .
-* click _**Add bucket policy**_ , then copy the policy code and paste into dialog window.Policy code should like as below.
+* click _**Add bucket policy**_ , then copy the policy code and paste into dialog window. Policy code should like as below. Replace example.com by your root bucket name.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Policy%20code.png)
 
 
