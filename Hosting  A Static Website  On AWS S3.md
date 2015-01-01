@@ -18,6 +18,10 @@ Amazon provides high durable architecture for data and all data should be store 
 
 Amazon S3 allow you to store data with very low cost. Some free tier storage offers are available in Amazon S3.You can pay fee what you use. 
 
+* **Secure**
+
+Amazon S3 have high level security by providing access control over the object.
+
 ##<a name="Static-website-hosting-architecture"></a>Static website hosting architecture
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
 ##<a name="Deploy-your-website"></a>Deploy your website
