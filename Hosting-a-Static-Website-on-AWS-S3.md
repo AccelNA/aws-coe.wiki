@@ -1,11 +1,19 @@
 This tutorial walk you through the process of hosting a static website with Amazon S3 service.
 ###Table of Contents
 * [Introduction to Amazon S3][]
-* [static website hosting architecture][]
+* [Static website hosting architecture][]
 * [Configuration of buckets for website][]
 * [Deploy your website][]
-* [conclusion][]
+* [Conclusion][]
 
 ##<a name="Introduction-to-Amazon-S3"></a>Introduction to Amazon S3
+##<a name="Static-website-hosting-architecture"></a>Static website hosting architecture
+##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
+##<a name="Deploy-your-website"></a>Deploy your website
+##<a name="Conclusion"></a>Conclusion
 
 [Introduction to Amazon S3]:#Introduction-to-Amazon-S3
+[Static website hosting architecture]:#Static-website-hosting-architecture
+[Configuration of buckets for website]:#Configuration-of-buckets-for-website
+[Deploy your website]:#Deploy-your-website
+[Conclusion]:#Conclusion
