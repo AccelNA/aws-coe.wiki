@@ -62,7 +62,7 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 
 #### Specification of Bucket
 
-* Amazon S3 bucket requires that your _Bucket _name same as your _Domain _name.
+* Amazon S3 bucket requires that your _Bucket_ name same as your _Domain_ name.
 * Create three buckets for each _Domain_ in the same region. For example, You domain is _example.com_ then you need three buckets.<br>
 
 1. The root Domain is _example.com_ .<br>
@@ -70,9 +70,6 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 3. You need to setup _www.example.com_ bucket also. Because some user specify prefix _www_ on the domain. So it will automatically redirect to _example.com_ .<br>
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/AWS_StaticWebsiteHosting_Architecture_1.png)
-
-
-
 
 
 ##<a name="Deploy-your-website"></a>Deploy your website
