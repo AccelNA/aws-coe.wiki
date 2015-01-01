@@ -121,7 +121,7 @@ Then **Upload your files in Bucket,**
 * Select Root Domain Bucket.
 * Click **Upload** button and **Select Files**.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/upload%20file.png).
-
+ Then after Click **Add Files** and **Select files** and then finally you have to click **Start Upload** Button.
 
 ##<a name="Conclusion"></a>Conclusion
 
