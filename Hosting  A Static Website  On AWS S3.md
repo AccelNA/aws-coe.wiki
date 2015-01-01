@@ -4,6 +4,7 @@ This tutorial walk you through the process of hosting a static website with Amaz
 * [Static website hosting architecture][]
 * [Configuration of buckets for website][]
 * [Deploy your website][]
+* [Associate a Domain name with your website][]
 * [Conclusion][]
 
 ##<a name="Introduction-to-Amazon-S3"></a>Introduction to Amazon S3
@@ -141,7 +142,10 @@ Before you can associate your domain with your website, you must configure redir
 * **Step 4**: In the _**Redirect all requests to box**_, enter the name of your root domain.
 * **Step 5**: Click _**Save**_.
 
-The default URL assigned by AWS is the Endpoint.You can click on that URL and check the website correcltly deployed.
+The default URL assigned by AWS is the Endpoint.You can click on that URL and check the website correctly deployed.
+
+##<a name="Associate-a-Domain-name-with-your-website"></a>Associate a Domain name with your website
+The Amazon Route 53 is a highly available and cost effective Domain Name System(DNS) web service. Each Domain should be in memorable.So we need to change Amazon generated URL to our Domain name.For this purpose Amazon Route 53 is using. For more about domain name change you refer [here].
 
 ##<a name="Conclusion"></a>Conclusion
 
@@ -149,7 +153,9 @@ The default URL assigned by AWS is the Endpoint.You can click on that URL and ch
 [Static website hosting architecture]:#Static-website-hosting-architecture
 [Configuration of buckets for website]:#Configuration-of-buckets-for-website
 [Deploy your website]:#Deploy-your-website
+[Associate a Domain name with your website]:Associate-a-Domain-name-with-your-website
 [Conclusion]:#Conclusion
 [EC2]:http://aws.amazon.com/ec2/
 [EBS]:http://aws.amazon.com/ebs/
 [Amazon Glacier]:http://aws.amazon.com/glacier/
+[here]:http://docs.aws.amazon.com/gettingstarted/latest/swh/getting-started-configure-route53.html
