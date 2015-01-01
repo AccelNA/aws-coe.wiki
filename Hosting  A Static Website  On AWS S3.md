@@ -60,6 +60,8 @@ Next step is to improve the performance of website. The website should be distri
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
 The Amazon S3 _bucket_ is used to store entire static website content like Javascript, HTML and CSS etc. Each files treated as object. So first we need to configure the buckets.
 
+#### Specification of Bucket
+
 * Amazon S3 bucket requires that your _Bucket _name same as your _Domain _name.
 * Create three buckets for each _Domain_ in the same region. For example, You domain is _example.com_ then you need three buckets.<br>
 
@@ -69,7 +71,7 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/AWS_StaticWebsiteHosting_Architecture_1.png)
 
-#### Specification of Bucket
+
 
 
 
