@@ -84,8 +84,9 @@ Before uploading you files into the buckets, You need to add permission to bucke
 * Select your root domain bucket, then click _**permission**_ and then click _**Permissions**_ .
 * click _**Add bucket policy**_ , then copy the policy code and paste into dialog window. Policy code should like as below. Replace example.com by your root bucket name.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Policy%20code.png)
-* click _**Save**_ button under _**Permission**_. 
-
+* Click _**Save**_ button under _**Permission**_. 
+##### Enable logging
+Enabling logging is optional part. If you don't need to track your website, then just leave this portion. With logging enabled you can identified whoever try to access your bucket by their IP address and track the information such as data in and out of your bucket.   
 
 
 ##<a name="Deploy-your-website"></a>Deploy your website
