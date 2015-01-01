@@ -100,13 +100,21 @@ Enabling logging is optional part. If you don't need to track your website, then
 All the configuration operation finished and Let's move to deploy a small website in Amazon S3. 
 
 ##<a name="Deploy-your-website"></a>Deploy your website
-Here we are deploying a small website in Amazon S3. For this purpose we have to create two files index.html and error.html.
-The source code of index.html as follows
-`<html>`
-`<body>`
-`This is Accel Frontline Method!`
-`</body>`
-`</html> `
+Here we are deploying a small website in Amazon S3. For this purpose we have to create two files _**index.html**_ and _**error.html**_.
+The source code of _**index.html**_ is as follows<br>
+`<html>`<br/>
+  `<body>`<br/>
+     `This is Accel Frontline Method!`<br/>
+  `</body>`<br/>
+`</html> `<br/>
+
+The source code of error.html is as follows <br>
+
+`<html>`<br/>
+  `<body>`<br/>
+    `<p>This is an error page.</p>`<br/>
+  `</body>`<br/>
+`</html>`<br/>
 
 
 ##<a name="Conclusion"></a>Conclusion
