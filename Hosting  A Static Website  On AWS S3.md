@@ -83,17 +83,7 @@ Before uploading you files into the buckets, You need to add permission to bucke
 ##### Add Permission
 * Select your root domain bucket, then click _**permission**_ and then click _**Permissions**_ .
 * click _**Add bucket policy**_ , then copy the policy code and paste into dialog window.Policy code should like as below.
-`{`
-  `"Version":"2012-10-17",`
-  `"Statement": [{`
-    `"Sid": "Allow Public Access to All Objects",`
-    `"Effect": "Allow",`
-    `"Principal": "*",`
-    `"Action": "s3:GetObject",`
-    `"Resource": "arn:aws:s3:::example.com/*"`
-  `}`
- `]`
-`}`
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Policy%20code.png)
 
 
 
