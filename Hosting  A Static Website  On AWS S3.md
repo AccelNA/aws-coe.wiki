@@ -69,7 +69,12 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 2. Amazon S3 store the log information about traffic to your website in _logs.example.com_.<br>
 3. You need to setup _www.example.com_ bucket also. Because some user specify prefix _www_ on the domain. So it will automatically redirect to _example.com_ .<br>
 
-![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/AWS_StaticWebsiteHosting_Architecture_1.png)
+#### Creating the Bucket
+
+* Open Amazon S3 management console.
+* Click _**Create Bucket**_ button.
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Createbucket_1.png)
+
 
 
 ##<a name="Deploy-your-website"></a>Deploy your website
