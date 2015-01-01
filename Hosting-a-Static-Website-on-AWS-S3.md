@@ -1,1 +1,1 @@
-Hosting a Static Website on AWS S3
+This tutorial walk you through the process of hosting a static website with Amazon S3 service.
