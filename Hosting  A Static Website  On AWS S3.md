@@ -11,6 +11,7 @@ Amazon S3(Simple storage service) is a online file storage service offered by Am
 #### Why Amazon S3
 
 * Durable
+
 Amazon provides high durable architecture for data and all data should be store across on multiple facilities and multiple devices.
 ##<a name="Static-website-hosting-architecture"></a>Static website hosting architecture
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
