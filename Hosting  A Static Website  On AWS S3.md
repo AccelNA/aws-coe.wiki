@@ -81,7 +81,21 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 #### Add Permission and enable logging
 Before uploading you files into the buckets, You need to add permission to bucket.
 ##### Add Permission
-* Select your root domain bucket(In the above image it is accelbucket), then click _**permission**_ and then click _**Permissions**_ .
+* Select your root domain bucket, then click _**permission**_ and then click _**Permissions**_ .
+* click _**Add bucket policy**_ , then copy the policy code and paste into dialog window.Policy code should like as below.
+`{`
+  `"Version":"2012-10-17",`
+  `"Statement": [{`
+    `"Sid": "Allow Public Access to All Objects",`
+    `"Effect": "Allow",`
+    `"Principal": "*",`
+    `"Action": "s3:GetObject",`
+    `"Resource": "arn:aws:s3:::example.com/*"`
+  `}`
+ `]`
+`}`
+
+
 
 ##<a name="Deploy-your-website"></a>Deploy your website
 ##<a name="Conclusion"></a>Conclusion
