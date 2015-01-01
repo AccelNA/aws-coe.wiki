@@ -97,6 +97,8 @@ Enabling logging is optional part. If you don't need to track your website, then
  3. In the **Target Prefix**, enter _**root/**_   
 * Click **Save** button.
 
+All the configuration operation finished and Let's move to deploy a small website in Amazon S3. 
+
 ##<a name="Deploy-your-website"></a>Deploy your website
 ##<a name="Conclusion"></a>Conclusion
 
