@@ -22,6 +22,11 @@ Amazon S3 allow you to store data with very low cost. Some free tier storage off
 
 Amazon S3 have high level security by providing access control over the object.
 
+* **Scalable**
+
+You can store very high amount of data without required any configuration change. Scale up and down are possible as your needs.
+
+
 ##<a name="Static-website-hosting-architecture"></a>Static website hosting architecture
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
 ##<a name="Deploy-your-website"></a>Deploy your website
