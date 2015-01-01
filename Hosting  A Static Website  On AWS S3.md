@@ -1,4 +1,4 @@
-This tutorial walk you through the process of hosting a static website with Amazon S3 service.
+This tutorial walks you through the process of hosting a static website with Amazon S3 service.
 ###Table of Contents
 * [Introduction to Amazon S3][]
 * [Static website hosting architecture][]
@@ -8,7 +8,7 @@ This tutorial walk you through the process of hosting a static website with Amaz
 * [Conclusion][]
 
 ##<a name="Introduction-to-Amazon-S3"></a>Introduction to Amazon S3
-Amazon S3(Simple storage service) is a online file storage service offered by Amazon. In 2006, the first version of amazon S3 released. Amazon S3 can use alone or with other AWS services like [EC2][], [EBS][] and  and [Amazon Glacier][]. Amazon S3 follow object storage mechanism to store the files.
+Amazon S3 (Simple storage service) is a online file storage service offered by Amazon. In 2006, the first version of amazon S3 released. Amazon S3 can use alone or with other AWS services like [EC2][], [EBS][] and  and [Amazon Glacier][]. Amazon S3 follow object storage mechanism to store the files.
 #### Why Amazon S3
 
 * **Durable**
@@ -17,11 +17,11 @@ Amazon provides high durable architecture for data and all data should be store 
 
 * **Low Cost**
 
-Amazon S3 allow you to store data with very low cost. Some free tier storage offers are available in Amazon S3.You can pay fee what you use. 
+Amazon S3 allows you to store data with very low cost. Some free tier storage offers are available in Amazon S3.You can pay fee what you use. 
 
 * **Secure**
 
-Amazon S3 have high level security by providing access control over the object.
+Amazon S3 has high level security by providing access control over the object.
 
 * **Scalable**
 
@@ -35,13 +35,13 @@ Amazon S3 can integrate with Amazon Cloudfront, a content delivery web service t
 
 You can host a static website by following steps:
 
-* First we need to store static files, which contains HTML, CSS and JavaScript. For this purpose we need to create a location that is called _**S3 Buckets**_.
+* First we need to store static files, which contain HTML, CSS and JavaScript. For this purpose we need to create a location that is called _**S3 Buckets**_.
 
-* Storage location is ready for use,Then we need to upload files into this bucket.
+* Storage location is ready for use, and then we need to upload files into this bucket.
 
 * Next we need to change files are publicly accessible. 
 
-* The final step is configure bucket act as a website. 
+* The final step is configuring bucket act as a website. 
 
 Your website is ready for use. You can access the website.
 
@@ -58,7 +58,7 @@ Next step is to improve the performance of website. The website should be distri
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/AWS_StaticWebsiteHosting_Architecture_4b.png)
 
 ##<a name="Configuration-of-buckets-for-website"></a>Configuration of buckets for website
-The Amazon S3 _bucket_ is used to store entire static website content like Javascript, HTML and CSS etc. Each files treated as object. So first we need to configure the buckets.
+The Amazon S3 _bucket_ is used to store entire static website content like JavaScript, HTML and CSS etc. Each files treated as object. So first we need to configure the buckets.
 
 #### Specification of Bucket
 
@@ -74,12 +74,12 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 * Open Amazon S3 management console.
 * Click _**Create Bucket**_ button.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Createbucket_1.png)
-* In the Create Bucket dialog box, Specify _Bucket name_ and it's _region_. The bucket name should be lowercase letter. 
+* In the Create Bucket dialog box, Specify _Bucket name_ and its _region_. The bucket name should be lowercase letter. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Creating%20bucket.png)
 * Now your _Bucket_ is ready for use.
 
 #### Add Permission and enable logging
-Before uploading you files into the buckets, You need to add permission to bucket.
+Before uploading you files into the buckets, you need to add permission to bucket.
 ##### Add Permission
 * Select your root domain bucket, then click _**permission**_ and then click _**Permissions**_ .
 * click _**Add bucket policy**_ , then copy the policy code and paste into dialog window. Policy code should like as below. Replace example.com by your root bucket name.
@@ -97,7 +97,7 @@ Enabling logging is optional part. If you don't need to track your website, then
  3. In the **Target Prefix**, enter _**root/**_   
 * Click **Save** button.
 
-All the configuration operation finished and Let's move to deploy a small website in Amazon S3. 
+All the configuration operation finished and Lets move to deploy a small website in Amazon S3. 
 
 ##<a name="Deploy-your-website"></a>Deploy your website
 Here we are deploying a small website in Amazon S3. For this purpose we have to create two files _**index.html**_ and _**error.html**_.
@@ -124,7 +124,7 @@ Then **Upload your files in Bucket,**
  Then after Click **Add Files** and **Select files** and then finally you have to click **Start Upload** Button.
 
 #### Configure your bucket as website
-For configure your bucket as website, First we need to configure root domain bucket as website.
+For configure your bucket as website, first we need to configure root domain bucket as website.
 
 **Step 1:** Select Amazon S3 management console.<br>
 **Step 2:** Select your root domain Bucket, click properties and click **Static Website Hosting**.<br/>
@@ -134,9 +134,9 @@ For configure your bucket as website, First we need to configure root domain buc
 4. Click **Save.**<br/>     
 
 ####Set Up Redirect
-Before you can associate your domain with your website, you must configure redirect operation. Because some visitors may use _www_ before domain name. So we need to redirect www subdomain bucket to root domain bucket.For this purpose you can follow the these steps:
+Before you can associate your domain with your website, you must configure redirect operation. Because some visitors may use _www_ before domain name. So we need to redirect www subdomain bucket to root domain bucket. For this purpose you can follow the these steps:
 
-* **Step 1**: Select sub domain Bucket you created.Here the example is www.example.com.
+* **Step 1**: Select sub domain Bucket you created. Here the example is www.example.com.
 * **Step 2**: Click _**Properties**_ and then click _**Static website Hosting**_.
 * **Step 3**: click _**Redirect all requests to another host name**_.
 * **Step 4**: In the _**Redirect all requests to box**_, enter the name of your root domain.
@@ -145,10 +145,10 @@ Before you can associate your domain with your website, you must configure redir
 The default URL assigned by AWS is the Endpoint.You can click on that URL and check the website correctly deployed.
 
 ##<a name="Associate-a-Domain-name-with-your-website"></a>Associate a Domain name with your website
-The Amazon Route 53 is a highly available and cost effective Domain Name System(DNS) web service. Each Domain should be in memorable.So we need to change Amazon generated URL to our Domain name.For this purpose Amazon Route 53 is using. For more about domain name change you refer [here].
+The Amazon Route 53 is a highly available and cost effective Domain Name System (DNS) web service. Each Domain should be in memorable. So we need to change Amazon generated URL to our Domain name. For this purpose Amazon Route 53 is using. For more about domain name change you refer [here].
 
 ##<a name="Conclusion"></a>Conclusion
-At end the you deployed a static website with Amazon S3. The deploying of files may take few minutes. Amazon S3 assure high scalable, high performance, high security and cost effective services for deploying the websites. If you are running small website it can run free tier that means you hosting charge is reduce to zero.
+At the end you deployed a static website with Amazon S3. The deploying of files may take few minutes. Amazon S3 assures high scalable, high performance, high security and cost effective services for deploying the websites. If you are running small website it can run free tier that means you hosting charge is reduce to zero.
 
 [Introduction to Amazon S3]:#Introduction-to-Amazon-S3
 [Static website hosting architecture]:#Static-website-hosting-architecture
