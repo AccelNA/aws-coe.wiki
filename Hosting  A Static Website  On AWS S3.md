@@ -95,7 +95,7 @@ Enabling logging is optional part. If you don't need to track your website, then
  1. Select the **Enabled** checkbox.
  2. In **Target Bucket List**, select bucket that is used for log operation.
  3. In the **Target Prefix**, enter _**root/**_   
-
+* Click **Save** button.
 
 ##<a name="Deploy-your-website"></a>Deploy your website
 ##<a name="Conclusion"></a>Conclusion
