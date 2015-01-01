@@ -78,6 +78,11 @@ The Amazon S3 _bucket_ is used to store entire static website content like Javas
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Creating%20bucket.png)
 * Now your _Bucket_ is ready for use.
 
+#### Add Permission and enable logging
+Before uploading you files into the buckets, You need to add permission to bucket.
+##### Add Permission
+* Select your root domain bucket(In the above image it is accelbucket), then click _**permission**_ and then click _**Permissions**_ .
+
 ##<a name="Deploy-your-website"></a>Deploy your website
 ##<a name="Conclusion"></a>Conclusion
 
