@@ -85,8 +85,16 @@ Before uploading you files into the buckets, You need to add permission to bucke
 * click _**Add bucket policy**_ , then copy the policy code and paste into dialog window. Policy code should like as below. Replace example.com by your root bucket name.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Policy%20code.png)
 * Click _**Save**_ button under _**Permission**_. 
+
 ##### Enable logging
-Enabling logging is optional part. If you don't need to track your website, then just leave this portion. With logging enabled you can identified whoever try to access your bucket by their IP address and track the information such as data in and out of your bucket.   
+Enabling logging is optional part. If you don't need to track your website, then just leave this portion. With logging enabled you can identified whoever try to access your bucket by their IP address and track the information such as data in and out of your bucket. 
+
+* Open Amazon S3 management console.
+* Select your root domain Bucket.
+* Click _**logging**_ 
+ 1. Select the **Enabled** checkbox.
+ 2. In **Target Bucket List**, select bucket that is used for log operation.
+ 3. In the **Target Prefix**, enter _**root/**_   
 
 
 ##<a name="Deploy-your-website"></a>Deploy your website
