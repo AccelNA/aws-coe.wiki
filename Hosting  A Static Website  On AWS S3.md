@@ -123,6 +123,8 @@ Then **Upload your files in Bucket,**
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/upload%20file.png).<br>
  Then after Click **Add Files** and **Select files** and then finally you have to click **Start Upload** Button.
 
+#### Configure your bucket as website
+
 ##<a name="Conclusion"></a>Conclusion
 
 [Introduction to Amazon S3]:#Introduction-to-Amazon-S3
