@@ -56,15 +56,15 @@ React is a UI library developed by Facebook to create interactive & reusable UI 
 
 ### How ReactJS works?
 React JS works based on its virtual DOM concept and its basic building blocks are called components. The recommended way to write React apps is by using a language called JSX.
- #### Components
+#### Components
 A component is the smallest possible part of a group of DOM. We can break down our application into smaller components like header, menu, title, form, listing, footer etc. This helps to keep easily maintainable and reusable. We can use the _** createClass **_ method to create custom component classes.  After that we can render it to our document using the _** render **_ method. 
 #### Virtual DOM
 The virtual DOM concept is an internal implementation, which makes out it’s amazing rendering performance. When something changes, the suitable object in the tree is marked as dirty. Then when React is finished handling events, all dirty objects and their children get recreated.  It then finds the differences between the new tree and the old one using React’s diff algorithm, and updates the DOM.
 #### JSX
 JSX allows you to initialize React components by using an HTML-like syntax directly in your code. It is converted into JavaScript before being interpreted by the browser. JSX is completely optional ,we can also use regular JavaScript. We include /** @jsx React.DOM */ pragma at the beginning of your file! This tells JSX to process the file for React.
-##### PROPS
+#### PROPS
 We can use attributes in components is called props, short for properties. These are available in our component as this.props. They are passed from the parent and are owned by the parent. These are immutable.
-##### State
+#### State
 To implement interactions, we have a state to the component . State is set using the setState method, triggers UI updates.
 #### Component Specifications
 ##### render
@@ -80,7 +80,8 @@ To get the default props if the parent hasn't passed it. This invoked once and c
 *componentWillUnmount – Invoked before unmounting a component.
 ### Why ReactJS?
 Accessing the DOM is still the slowest part of a modern web application; here is the significance of ReactJS. Its virtual DOM concept powers amazing rendering performance. It offers you the ability to create your own components, it keep easily maintainability and reusability. We can use React JS along with other JS frameworks such as angular, backbone and jQuery. We can run react js both on client side and on server side.
- #### Who Uses React.js??
+
+#### Who Uses React.js??
 * Instagram.com  
 * Facebook.com
 * Khan Academy  
