@@ -110,13 +110,19 @@ Flux is an architecture pattern. We could implement the flux pattern in any prog
 **Actions** Actions contain no functionality, but instead describe an event in our application.
 
 ###Requirements
-You should install_** npm **_on your computer. 
-Run_** npm install **_from the root project directory using the command line. This will install all dependencies.
-To build the project, first run this command:_** npm start **_.
+You should install **npm**on your computer.
+
+Run**npm install**from the root project directory using the command line. This will install all dependencies.
+To build the project, first run this command: **npm start**.
+
 This performs an initial build and start a watcher process that will update bundle.js. This watcher is based on Browserify and Watchify, and it transforms React's JSX syntax into standard JavaScript with Reactify.
+
 To run the app, simply open the index.html file in a browser  or setup an HTTP server and visit http://localhost/app_name
+
 ###Folder structure
+
 [FLUXFOLDERSTRUCTURE]
+
 ###Start up
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
 var React = require('react');
@@ -126,12 +132,19 @@ React.render(
   document.getElementById('taskmanager')
 );
 Then you can check TaskManagerApp file from [here] to view React component hierarchy.
+
 ###[Form.react.js]
+
 This component is for creating our form; it includes input elements for Task name, description priority. In which we are adding another component ‘Notes ‘ for multiple notes.
+
 ###[TaskStore.js]
-The parse communication is happening here. For that we include ‘ConfigComp’ file.  You can check the function named _**create**_.
+
+The parse communication is happening here. For that we include ‘ConfigComp’ file.  You can check the function named **create**.
+
 This file manage the state of all objects. We are maintaining a private data structure called __tasks. This object contains all the individual task items.
+
 ###[TaskActions.js]
+
 The payload produced by the TaskAction is provided to the TaskStore through its registered callback. The TaskStore then broadcasts the 'change' event, and the TaskList responds by fetching the new collection of task items from the TaskStore and changing its state. This change in state causes the TaskApp component to call its own render() method, and the render() method of all of its descendants.
 
 ##<a name="Conclusion"></a>Conclusion
