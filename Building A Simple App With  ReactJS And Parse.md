@@ -93,19 +93,23 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
 The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
+
 [TASKMANAGER IMAGE]
+
 ###FLUX
 Flux is an architecture pattern. We could implement the flux pattern in any programming language or platform.  Flux breaks the  traditional MVC approaches in favor of a uni-directional data flow.  Flux applications have four major parts: Stores, Dispatchers, Views, and Actions. See below.
+
 [FLUXIMAGE]
-. _** Stores **_ Stores contain the application state and logic. They manage the state of many objects. Dispatcher propagates Actions to Stores, and the Stores registered to listen for those Actions will perform any logic needed to update our Views.
-. _** Dispatcher **_ The dispatcher is the central hub that manages all data flow in a Flux application. It is basically a registry of callbacks into the stores.
-. _** Views **_ Here React provides composable components is referred as view. 
-. _** Actions **_ Actions contain no functionality, but instead describe an event in our application.
+
+._** Stores **_Stores contain the application state and logic. They manage the state of many objects. Dispatcher propagates Actions to Stores, and the Stores registered to listen for those Actions will perform any logic needed to update our Views.
+._** Dispatcher **_The dispatcher is the central hub that manages all data flow in a Flux application. It is basically a registry of callbacks into the stores.
+._** Views **_Here React provides composable components is referred as view. 
+._** Actions **_Actions contain no functionality, but instead describe an event in our application.
 
 ###Requirements
-You should install  _** npm **_ on your computer. 
-Run _** npm install **_ from the root project directory using the command line. This will install all dependencies.
-To build the project, first run this command: _** npm start **_ 
+You should install_** npm **_on your computer. 
+Run_** npm install **_from the root project directory using the command line. This will install all dependencies.
+To build the project, first run this command:_** npm start **_.
 This performs an initial build and start a watcher process that will update bundle.js. This watcher is based on Browserify and Watchify, and it transforms React's JSX syntax into standard JavaScript with Reactify.
 To run the app, simply open the index.html file in a browser  or setup an HTTP server and visit http://localhost/app_name
 ###Folder structure
