@@ -80,7 +80,7 @@ To get the default props if the parent hasn't passed it. This invoked once and c
 * componentWillUnmount – Invoked before unmounting a component.
 
 ### Why ReactJS?
-Accessing the DOM is still the slowest part of a modern web application; here is the significance of ReactJS. Its virtual DOM concept powers amazing rendering performance. It offers you the ability to create your own components, it keep easily maintainability and reusability. We can use React JS along with other JS frameworks such as angular, backbone and jQuery. We can run react js both on client side and on server side.
+Accessing the DOM is still the slowest part of a modern web application; here is the significance of ReactJS. Its virtual DOM concept powers amazing rendering performance. It offers you the ability to create your own components, it keep maintainability and reusability. We can use React JS along with other JS frameworks such as angular, backbone and jQuery. We can run react js both on client side and on server side.
 
 #### Who Uses React.js?
 * Instagram.com  
