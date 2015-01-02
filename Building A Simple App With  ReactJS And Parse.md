@@ -91,6 +91,42 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
+
+The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
+[TASKMANAGER IMAGE]
+###FLUX
+Flux is an architecture pattern. We could implement the flux pattern in any programming language or platform.  Flux breaks the  traditional MVC approaches in favor of a uni-directional data flow.  Flux applications have four major parts: Stores, Dispatchers, Views, and Actions. See below.
+[FLUXIMAGE]
+. _** Stores **_ Stores contain the application state and logic. They manage the state of many objects. Dispatcher propagates Actions to Stores, and the Stores registered to listen for those Actions will perform any logic needed to update our Views.
+. _** Dispatcher **_ The dispatcher is the central hub that manages all data flow in a Flux application. It is basically a registry of callbacks into the stores.
+. _** Views **_ Here React provides composable components is referred as view. 
+. _** Actions **_ Actions contain no functionality, but instead describe an event in our application.
+
+###Requirements
+You should install  _** npm **_ on your computer. 
+Run _** npm install **_ from the root project directory using the command line. This will install all dependencies.
+To build the project, first run this command: _** npm start **_ 
+This performs an initial build and start a watcher process that will update bundle.js. This watcher is based on Browserify and Watchify, and it transforms React's JSX syntax into standard JavaScript with Reactify.
+To run the app, simply open the index.html file in a browser  or setup an HTTP server and visit http://localhost/app_name
+###Folder structure
+[FLUXFOLDERSTRUCTURE]
+###Start up
+The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
+var React = require('react');
+var TaskManagerApp = require('./components/TaskManagerApp.react');
+React.render(
+  <TaskManagerApp />,
+  document.getElementById('taskmanager')
+);
+Then you can check TaskManagerApp file from [here] to view React component hierarchy.
+###[Form.react.js]
+This component is for creating our form; it includes input elements for Task name, description priority. In which we are adding another component ‘Notes ‘ for multiple notes.
+###[TaskStore.js]
+The parse communication is happening here. For that we include ‘ConfigComp’ file.  You can check the function named _**create**_.
+This file manage the state of all objects. We are maintaining a private data structure called __tasks. This object contains all the individual task items.
+###[TaskActions.js]
+The payload produced by the TaskAction is provided to the TaskStore through its registered callback. The TaskStore then broadcasts the 'change' event, and the TaskList responds by fetching the new collection of task items from the TaskStore and changing its state. This change in state causes the TaskApp component to call its own render() method, and the render() method of all of its descendants.
+
 ##<a name="Conclusion"></a>Conclusion
 
 [Introduction to MBaaS]: #Basic-concept-of-MBaaS
