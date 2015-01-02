@@ -110,9 +110,10 @@ Flux is an architecture pattern. We could implement the flux pattern in any prog
 **Actions** Actions contain no functionality, but instead describe an event in our application.
 
 ###Requirements
-You should install **npm**on your computer.
+You should install **npm** on your computer.
 
-Run**npm install**from the root project directory using the command line. This will install all dependencies.
+Run **npm install** from the root project directory using the command line. This will install all dependencies.
+
 To build the project, first run this command: **npm start**.
 
 This performs an initial build and start a watcher process that will update bundle.js. This watcher is based on Browserify and Watchify, and it transforms React's JSX syntax into standard JavaScript with Reactify.
@@ -125,12 +126,14 @@ To run the app, simply open the index.html file in a browser  or setup an HTTP s
 
 ###Start up
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
-var React = require('react');
-var TaskManagerApp = require('./components/TaskManagerApp.react');
-React.render(
-  <TaskManagerApp />,
-  document.getElementById('taskmanager')
-);
+
+`> > var React = require('react');`
+`> > var TaskManagerApp = require('./components/TaskManagerApp.react');`
+`> > React.render(`
+`> >   <TaskManagerApp />,`
+`> >   document.getElementById('taskmanager')`
+`> > );`
+
 Then you can check TaskManagerApp file from [here] to view React component hierarchy.
 
 ###[Form.react.js]
