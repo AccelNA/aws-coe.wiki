@@ -101,9 +101,12 @@ Flux is an architecture pattern. We could implement the flux pattern in any prog
 
 [FLUXIMAGE]
 
-**Stores**Stores contain the application state and logic. They manage the state of many objects. Dispatcher propagates Actions to Stores, and the Stores registered to listen for those Actions will perform any logic needed to update our Views.
+* **Stores**Stores contain the application state and logic. They manage the state of many objects. Dispatcher propagates Actions to Stores, and the Stores registered to listen for those Actions will perform any logic needed to update our Views.
+
 **Dispatcher** The dispatcher is the central hub that manages all data flow in a Flux application. It is basically a registry of callbacks into the stores.
-**Views**_Here React provides composable components is referred as view. 
+
+**Views** Here React provides composable components is referred as view. 
+
 **Actions** Actions contain no functionality, but instead describe an event in our application.
 
 ###Requirements
