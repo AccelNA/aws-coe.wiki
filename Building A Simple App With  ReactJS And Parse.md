@@ -74,14 +74,14 @@ This executes once during the lifecycle of the component and sets up the initial
 ##### getDefaultProps
 To get the default props if the parent hasn't passed it. This invoked once and cached when the class is created.
 #### Lifecycle Methods
-*componentWillMount – Invoked once, on both client & server before rendering occurs.
-*componentDidMount – Invoked once, only on the client, after rendering occurs.
-*shouldComponentUpdate – Return value determines whether component should update.
-*componentWillUnmount – Invoked before unmounting a component.
+* componentWillMount – Invoked once, on both client & server before rendering occurs.
+* componentDidMount – Invoked once, only on the client, after rendering occurs.
+* shouldComponentUpdate – Return value determines whether component should update.
+* componentWillUnmount – Invoked before unmounting a component.
 ### Why ReactJS?
 Accessing the DOM is still the slowest part of a modern web application; here is the significance of ReactJS. Its virtual DOM concept powers amazing rendering performance. It offers you the ability to create your own components, it keep easily maintainability and reusability. We can use React JS along with other JS frameworks such as angular, backbone and jQuery. We can run react js both on client side and on server side.
 
-#### Who Uses React.js??
+#### Who Uses React.js?
 * Instagram.com  
 * Facebook.com
 * Khan Academy  
