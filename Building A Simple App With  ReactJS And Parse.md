@@ -128,7 +128,9 @@ To run the app, simply open the index.html file in a browser  or setup an HTTP s
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
 
 `var React = require('react');`
+
 `var TaskManagerApp = require('./components/TaskManagerApp.react');`
+
 `React.render(`
 `<TaskManagerApp />,`
 `document.getElementById('taskmanager')`
