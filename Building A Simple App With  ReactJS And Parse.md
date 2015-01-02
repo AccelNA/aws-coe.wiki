@@ -57,7 +57,7 @@ React is a UI library developed by Facebook to create interactive & reusable UI 
 ### How ReactJS works?
 React JS works based on its virtual DOM concept and its basic building blocks are called components. The recommended way to write React apps is by using a language called JSX.
 #### Components
-A component is the smallest possible part of a group of DOM. We can break down our application into smaller components like header, menu, title, form, listing, footer etc. This helps to keep easily maintainable and reusable. We can use the _** createClass **_ method to create custom component classes.  After that we can render it to our document using the _** render **_ method. 
+A component is the smallest possible part of a group of DOM. We can break down our application into smaller components like header, menu, title, form, listing, footer etc. This helps to keep easily maintainable and reusable. We can use the _**createClass**_ method to create custom component classes.  After that we can render it to our document using the _**render**_ method. 
 #### Virtual DOM
 The virtual DOM concept is an internal implementation, which makes out it’s amazing rendering performance. When something changes, the suitable object in the tree is marked as dirty. Then when React is finished handling events, all dirty objects and their children get recreated.  It then finds the differences between the new tree and the old one using React’s diff algorithm, and updates the DOM.
 #### JSX
