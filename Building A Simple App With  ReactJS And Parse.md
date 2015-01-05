@@ -158,10 +158,7 @@ Next line of code is to create object of the TASK table.
 
 `var taskObject      =   new Task(); ` 
 
-WIth the help of _taskObject_ we assign value in each field. For  this purpose we have used  _**taskObject.set();**_ .
-
-
-This file manage the state of all objects. We are maintaining a private data structure called __tasks. This object contains all the individual task items.
+WIth the help of _taskObject_ we assign value in each field. For  this purpose we have used  _**taskObject.set();**_ . After that Access Control List(ACL) is checking and with the help of `Note` object we have saved all value in data storage part of Parse.
 
 ###[TaskActions.js]
 
