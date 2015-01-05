@@ -146,10 +146,10 @@ This component is for creating our form; it includes input elements for Task nam
 
 The application is used backend operation as a service. For this purpose we have used Parse.
 Before going to coding section, we need some configuration. 
-Step 1: First, we create _**config**_ folder inside _**JS**_ folder. 
-Step 2: Create file, which name is _**ConfigComp.js**_ .
-The source code of ConfigComp.js is [available here][] .
-Step 3: We need to create another file with name _**TaskStore.js**_ inside _JS/Stores_ folder. 
+**Step 1**: First, we create _**config**_ folder inside _**JS**_ folder. <br>
+**Step 2**: Create file, which name is _**ConfigComp.js**_ .<br>
+The source code of ConfigComp.js is [available here][] .<br>
+**Step 3**: We need to create another file with name _**TaskStore.js**_ inside _JS/Stores_ folder. <br>
 The source code of _TaskStore.js_ is available here.
 In this file contains all Parse service code.
 
@@ -159,6 +159,11 @@ Next line of code is to create object of the TASK table.
 `var taskObject      =   new Task(); ` 
 
 WIth the help of _taskObject_ we assign value in each field. For  this purpose we have used  _**taskObject.set();**_ . After that Access Control List(ACL) is checking and with the help of `Note` object we have saved all value in data storage part of Parse.
+
+The same procedure is used for update operation. For _**update**_ operation, we have used _**update()**_ function. [The source code are available here][]. 
+
+The parse query function is using as shown below.
+`var query = new Parse.Query(Task)`
 
 ###[TaskActions.js]
 
@@ -174,3 +179,4 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [Conclusion]: #Conclusion
 [available here]:https://github.com/AccelNA/react-parse/blob/master/js/config/ConfigComp.js
 [is available here]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
+[The source code are available here]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
