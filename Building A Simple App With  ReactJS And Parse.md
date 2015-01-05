@@ -94,7 +94,7 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 
 The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
 
-[TASKMANAGER IMAGE]
+![Task Manager](https://github.com/AccelNA/aws-coe/blob/master/contents/images/taskmanager.JPG)
 
 ###FLUX
 Flux is an architecture pattern. We could implement the flux pattern in any programming language or platform.  Flux breaks the  traditional MVC approaches in favor of a uni-directional data flow.  Flux applications have four major parts: Stores, Dispatchers, Views, and Actions. See below.
