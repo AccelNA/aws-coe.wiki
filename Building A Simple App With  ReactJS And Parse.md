@@ -146,6 +146,7 @@ This component is for creating our form; it includes input elements for Task nam
 
 The application is used backend operation as a service. For this purpose we have used Parse.
 Before going to coding section, we need some configuration. 
+
 **Step 1**: First, we create _**config**_ folder inside _**JS**_ folder. <br>
 **Step 2**: Create file, which name is _**ConfigComp.js**_ .<br>
 The source code of ConfigComp.js is [available here][] .<br>
