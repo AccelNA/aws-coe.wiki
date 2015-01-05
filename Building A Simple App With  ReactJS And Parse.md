@@ -144,7 +144,11 @@ This component is for creating our form; it includes input elements for Task nam
 
 ###[TaskStore.js]
 
-The parse communication is happening here. For that we include ‘ConfigComp’ file.  You can check the function named **create**.
+The application is used backend operation as a service. For this purpose we have used Parse.
+Before going to coding section, we need some configuration. 
+Step 1: First, we create _**config**_ folder inside _**JS**_ folder. 
+Step 2: Create file, which name is _**ConfigComp.js**_ .
+The source code of ConfigComp.js is [available here][]    
 
 This file manage the state of all objects. We are maintaining a private data structure called __tasks. This object contains all the individual task items.
 
@@ -160,3 +164,4 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [Introduction to ReactJS]: #Basic-concept-of-React-JS
 [Allow user to create new Task]: #Allow-user-to-create-new-Task
 [Conclusion]: #Conclusion
+[available here]:#https://github.com/AccelNA/react-parse/blob/master/js/config/ConfigComp.js
