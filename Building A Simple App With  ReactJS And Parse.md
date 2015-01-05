@@ -142,7 +142,7 @@ Then you can check TaskManagerApp file from [here] to view React component hiera
 
 This component is for creating our form; it includes input elements for Task name, description priority. In which we are adding another component ‘Notes ‘ for multiple notes.
 
-###[TaskStore.js]
+###[TaskStore.js][]
 
 The application is used backend operation as a service. For this purpose we have used Parse.
 Before going to coding section, we need some configuration. 
@@ -181,3 +181,4 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [available here]:https://github.com/AccelNA/react-parse/blob/master/js/config/ConfigComp.js
 [is available here]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
 [The source code are available here]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
+[TaskStore.js]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
