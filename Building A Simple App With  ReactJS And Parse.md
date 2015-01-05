@@ -138,7 +138,7 @@ The bootstrap file of our application is app.js. It takes the TaskManagerApp com
 
 Then you can check TaskManagerApp file from [here] to view React component hierarchy.
 
-###[Form.react.js]
+###[Form.react.js][]
 
 This component is for creating our form; it includes input elements for Task name, description priority. In which we are adding another component ‘Notes ‘ for multiple notes.
 
@@ -166,7 +166,7 @@ The same procedure is used for update operation. For _**update**_ operation, we 
 The parse query function is using as shown below.
 `var query = new Parse.Query(Task)`
 
-###[TaskActions.js]
+###[TaskActions.js][]
 
 The payload produced by the TaskAction is provided to the TaskStore through its registered callback. The TaskStore then broadcasts the 'change' event, and the TaskList responds by fetching the new collection of task items from the TaskStore and changing its state. This change in state causes the TaskApp component to call its own render() method, and the render() method of all of its descendants.
 
@@ -182,3 +182,5 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [is available here]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
 [The source code are available here]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
 [TaskStore.js]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
+[Form.react.js]:https://github.com/AccelNA/react-parse/blob/master/js/components/Form.react.js
+[TaskActions.js]:https://github.com/AccelNA/react-parse/blob/master/js/components/TaskAction.react.js
