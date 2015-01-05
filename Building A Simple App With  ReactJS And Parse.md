@@ -99,7 +99,7 @@ The intend of this application is to create task with multiple notes. Here we ar
 ###FLUX
 Flux is an architecture pattern. We could implement the flux pattern in any programming language or platform.  Flux breaks the  traditional MVC approaches in favor of a uni-directional data flow.  Flux applications have four major parts: Stores, Dispatchers, Views, and Actions. See below.
 
-[FLUXIMAGE]
+![FLUX structure](https://github.com/AccelNA/aws-coe/blob/master/contents/images/flux.png)
 
 **Stores**Stores contain the application state and logic. They manage the state of many objects. Dispatcher propagates Actions to Stores, and the Stores registered to listen for those Actions will perform any logic needed to update our Views.
 
@@ -122,7 +122,7 @@ To run the app, simply open the index.html file in a browser  or setup an HTTP s
 
 ###Folder structure
 
-[FLUXFOLDERSTRUCTURE]
+![FLUX folfer structure](https://github.com/AccelNA/aws-coe/blob/master/contents/images/flux%20app%20folder%20structure.JPG)
 
 ###Start up
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
