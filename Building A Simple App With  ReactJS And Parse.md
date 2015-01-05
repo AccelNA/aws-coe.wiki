@@ -164,4 +164,4 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [Introduction to ReactJS]: #Basic-concept-of-React-JS
 [Allow user to create new Task]: #Allow-user-to-create-new-Task
 [Conclusion]: #Conclusion
-[available here]:#https://github.com/AccelNA/react-parse/blob/master/js/config/ConfigComp.js
+[available here]:https://github.com/AccelNA/react-parse/blob/master/js/config/ConfigComp.js
