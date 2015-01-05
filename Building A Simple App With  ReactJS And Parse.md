@@ -153,7 +153,13 @@ Step 3: We need to create another file with name _**TaskStore.js**_ inside _JS/S
 The source code of _TaskStore.js_ is available here.
 In this file contains all Parse service code.
 
-Here, We have functio name is _create()_. Inside function,First we create two tables names are _**TASK**_ and _**Note**_.  
+Here, We have functio name is _create()_. Inside function,First we create two tables names are _**TASK**_ and _**Note**_. 
+Next line of code is to create object of the TASK table. 
+
+`var taskObject      =   new Task(); ` 
+
+WIth the help of _taskObject_ we assign value in each field. For  this purpose we have used  _**taskObject.set();**_ .
+
 
 This file manage the state of all objects. We are maintaining a private data structure called __tasks. This object contains all the individual task items.
 
