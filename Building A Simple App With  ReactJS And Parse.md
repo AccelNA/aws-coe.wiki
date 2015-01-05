@@ -136,7 +136,7 @@ The bootstrap file of our application is app.js. It takes the TaskManagerApp com
 `document.getElementById('taskmanager')`
 `);`
 
-Then you can check TaskManagerApp file from [here] to view React component hierarchy.
+Then you can check [TaskManagerApp][] file to view React component hierarchy.
 
 ###[Form.react.js][]
 
@@ -184,3 +184,4 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [TaskStore.js]:https://github.com/AccelNA/react-parse/blob/master/js/stores/TaskStore.js
 [Form.react.js]:https://github.com/AccelNA/react-parse/blob/master/js/components/Form.react.js
 [TaskActions.js]:https://github.com/AccelNA/react-parse/blob/master/js/components/TaskAction.react.js
+[TaskManagerApp]:https://github.com/AccelNA/react-parse/blob/master/js/components/TaskManagerApp.react.js
