@@ -170,7 +170,7 @@ The parse query function is using as shown below.
 
 The payload produced by the TaskAction is provided to the TaskStore through its registered callback. The TaskStore then broadcasts the 'change' event, and the TaskList responds by fetching the new collection of task items from the TaskStore and changing its state. This change in state causes the TaskApp component to call its own render() method, and the render() method of all of its descendants.
 
-##<a name="Conclusion"></a>Conclusion
+##<a name="Conclusion"></a>Conclusion 
 
 [Introduction to MBaaS]: #Basic-concept-of-MBaaS
 [Introduction to Parse]: #Basic-concept-of-Parse
