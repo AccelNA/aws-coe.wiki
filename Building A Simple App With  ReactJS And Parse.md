@@ -131,9 +131,7 @@ To run the app, simply open the index.html file in a browser  or setup an HTTP s
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
     
     var React = require('react');
-
     var TaskManagerApp = require('./components/TaskManagerApp.react');
-
     React.render(
     <TaskManagerApp />,
     document.getElementById('taskmanager')
@@ -194,7 +192,9 @@ This component is for creating our form; it includes input elements for Task nam
 	      </div>
     );
 
-In which we are adding another component ‘Notes ‘ for multiple notes. `var Notes = require('./Notes.react');`
+Here you can see we use `className` instead of class.
+In which we are adding another component ‘Notes ‘ for multiple notes. 
+`var Notes = require('./Notes.react');`
 
 ###[TaskStore.js][]
 
