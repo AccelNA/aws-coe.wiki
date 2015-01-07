@@ -192,7 +192,7 @@ This component is for creating our form; it includes input elements for Task nam
 	      </div>
     );
 
-Here you can see we use `className` instead of class.
+Here you can see we use `className` instead of `class`.
 In which we are adding another component ‘Notes ‘ for multiple notes. 
 `var Notes = require('./Notes.react');`
 
