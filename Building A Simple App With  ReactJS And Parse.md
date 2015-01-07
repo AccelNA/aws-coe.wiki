@@ -1,4 +1,4 @@
-In this tutorial we will build simple web APP and it's name is **Task Manager** with React JS and Parse. The purpose of this application is to create new task and add multiple notes to these particular task.
+In this tutorial we will build simple web app, **Task Manager** with React JS and Parse. The purpose of this application is to create new task and add multiple notes to these particular task.
 ###Table of Contents  
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
@@ -10,28 +10,28 @@ In this tutorial we will build simple web APP and it's name is **Task Manager** 
 ### What is MBaas?
 **_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging_ and _crash reporting_ also consider as a service in MBaaS.
 ### Why MBaaS?
-  Web and mobile App require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer is begin to developing an App should need to redevelop each of these operation one by one. Developer can avoid all these repeat operation by MBaaS.
-Then also App development team need to  
+  Web and mobile app require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer is begin to developing an app should need to redevelop each of these operation one by one. Developer can avoid all these repeat operation by MBaaS.
+Then also app development team need to  
 * Reduce the development cost.
 * Reduce the development time. 
 * Reduce maintenance cost.
 * Reduce Time To Market(TTM).
 * Improve quality.
 * Handle security.
-* Handle App growth.<br>
+* Handle app growth.<br>
 
 **MBaaS assure lot of business benefits.<br>**
-1. Backend infrastructure and integration layer are pre-build. So developer can quickly build their App.<br>
+1. Backend infrastructure and integration layer are pre-build. So developer can quickly build their app.<br>
 2. Due to cloud storage MBaaS provides high Scalability.<br>
-3. Better App with performance.<br>
+3. Better app with performance.<br>
 4. More margin and Profit.<b>
 ### How MBaaS?
-There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like <a name='parse'></a>_**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. MBaaS Providers providing SDKs and APIs that work for App development on multiple platform. 
+There is no single provider meet all of you requirement but some common features are available most of MBaaS provider. We have lot of MBaas providers available in market like <a name='parse'></a>_**Parse**_, _**Kinvey**_, _**Cloud Mine**_ and _**BAASBox**_ etc. MBaaS Providers providing SDKs and APIs that work for app development on multiple platform. 
 
 ##<a name="Basic-concept-of-Parse"></a>Introduction to Parse<br>
 Parse is the one of the MBaaS provider, Which was launched in 2011. Parse is a platform for developer build on Amazon Web Services(AWS).   
 ### What is Parse?
-Parse is MBaaS provider, Which allow mobile App developer to forget server maintenance, Push notification, Analytics, Data storage and social integration. Parse offers MBaaS for Android, IOS, Windows phone and Web application. Different functionality offer by Parse are:
+Parse is MBaaS provider, Which allow mobile app developer to forget server maintenance, Push notification, Analytics, Data storage and social integration. Parse offers MBaaS for Android, IOS, Windows phone and Web application. Different functionality offer by Parse are:
 * Data storage/File Storage
 * Push notification
 * User management
@@ -110,6 +110,9 @@ Flux is an architecture pattern. We could implement the flux pattern in any prog
 **Actions** Actions contain no functionality, but instead describe an event in our application.
 
 ###Requirements
+
+You can download [entire source code from here][].
+
 You should install **npm** on your computer.
 
 Run **npm install** from the root project directory using the command line. This will install all dependencies.
@@ -126,21 +129,72 @@ To run the app, simply open the index.html file in a browser  or setup an HTTP s
 
 ###Start up
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
+    
+    var React = require('react');
 
-`var React = require('react');`
+    var TaskManagerApp = require('./components/TaskManagerApp.react');
 
-`var TaskManagerApp = require('./components/TaskManagerApp.react');`
-
-`React.render(`
-`<TaskManagerApp />,`
-`document.getElementById('taskmanager')`
-`);`
+    React.render(
+    <TaskManagerApp />,
+    document.getElementById('taskmanager')
+    );
 
 Then you can check [TaskManagerApp][] file to view React component hierarchy.
 
 ###[Form.react.js][]
 
-This component is for creating our form; it includes input elements for Task name, description priority. In which we are adding another component ‘Notes ‘ for multiple notes.
+This component is for creating our form; it includes input elements for Task name, description priority. 
+
+
+    return ( 
+	      <div className="pure-form pure-form-stacked" id="main">
+	       <fieldset>
+	        <legend><b>Add Task</b></legend>
+	        <label>Name</label>
+	        <input
+		        id="name"
+		        onChange={this._onChange}
+		        value={this.state.name}
+		        autoFocus={true}
+		        className="pure-input-1-3"
+		      />
+		      <label>Description</label>
+		     <textarea
+		        id="description"
+		        onChange={this._onChange}
+		        value={this.state.description}
+		         className="pure-input-1-3"
+		      />
+		      <label>Priority</label>
+	         <select id="priority" onChange={this._onChange} value={this.state.priority} >
+	         	{this.state.priority_opt}
+	         </select>	   
+	         <label>Notes</label>       
+	         <textarea
+		        id="note_desc"
+		        onChange={this._onChange}
+		        value={this.state.note_desc}
+		         className="pure-input-1-3"
+		      />
+		      <button
+	          id="save"
+	          className="button-secondary pure-button button-xsmall"
+	          onClick={this.addNotes}>
+	          Add Notes +
+	        </button>
+	         <Notes />
+	        <label className="br10"></label>
+	        <button
+	          id="save"
+	          className="pure-button pure-button-primary"
+	          onClick={this.onSave}>
+	          Save
+	        </button>
+	       </fieldset>
+	      </div>
+    );
+
+In which we are adding another component ‘Notes ‘ for multiple notes. `var Notes = require('./Notes.react');`
 
 ###[TaskStore.js][]
 
@@ -185,3 +239,4 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [Form.react.js]:https://github.com/AccelNA/react-parse/blob/master/js/components/Form.react.js
 [TaskActions.js]:https://github.com/AccelNA/react-parse/blob/master/js/components/TaskAction.react.js
 [TaskManagerApp]:https://github.com/AccelNA/react-parse/blob/master/js/components/TaskManagerApp.react.js
+[entire source code from here]:https://github.com/AccelNA/react-parse
