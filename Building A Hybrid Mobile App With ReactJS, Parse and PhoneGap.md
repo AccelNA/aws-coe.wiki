@@ -111,7 +111,7 @@ The PhoneGap is purchased by Adobe, so later the name change to _**Corodova**_.
 There are different methods are available to deploy your application into the PhoneGap. But here we are following Command Line Interface(CLI). 
 The article assume you are already installed node package manager in your system.Then you can follow the steps to build your first application with PhoneGap.
 
-_**Step 1:**_ 
+_**Step 1:**_ First we need to access [http://phonegap.com/](http://phonegap.com/), and choose menu _**Developer->Install**_ .
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
