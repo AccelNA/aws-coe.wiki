@@ -133,10 +133,16 @@ _**corodova create taskmanager com.example.taskmanager taskmanager**_ <br/>
 
 change to that new created directory. <br>
 
-_**Step 8:**_ Create android platform for running your application. The command _**corodova platform add android**_ is using. The platform is created.
+_**Step 8:**_ Create android platform for running your application. The command _**corodova platform add android**_ is using. The platform is created. For checking your installed platform, Just type _**corodova platform**_.
 
-_**Step 9:**_ Now you can build your application. Type _**corodova build**_ in your opened Nodejs package manager command prompt. 
+_**Step 9:**_ Now you can build your application. Type _**corodova build**_ in your opened Nodejs package manager command prompt. It may take few minutes.
 
+_**Step 10:**_ Open your IDE _**Eclispse**_. Select New project as shown below.<br/>
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EclipseIDE.png) <br>
+
+_**Step 11:**_ Select your builded project.
+ 
+_**Step 11:**_ Your HTML files under _**asset->www**_ folder. Sometime _**www**_ not showing in the list, Then you need additional configuration.
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
