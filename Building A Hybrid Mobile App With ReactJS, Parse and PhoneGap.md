@@ -142,7 +142,12 @@ _**Step 10:**_ Open your IDE _**Eclispse**_. Select New project as shown below.<
 
 _**Step 11:**_ Select your builded project.
  
-_**Step 11:**_ Your HTML files under _**asset->www**_ folder. Sometime _**www**_ not showing in the list, Then you need additional configuration.
+_**Step 12:**_ Your HTML files under _**asset->www**_ folder. Sometime _**www**_ not shows in the list, then you need additional configuration.
+
+_**Step 13:**_ Click right button your project and select _**properties**_. Choose menu as shown below and remove all values under _**Resource filter**_. <br>
+
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/ResourceRemove.png) <br>
+
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
