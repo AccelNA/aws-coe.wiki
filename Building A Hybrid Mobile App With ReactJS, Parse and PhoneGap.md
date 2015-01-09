@@ -116,7 +116,7 @@ _**Step 1:**_ First we need to access [http://phonegap.com/](http://phonegap.com
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/IntroPage.png)
 
 _**Step 2:**_ Select _**NodeJS **_command prompt, then exicute the command _**npm install -g cordova**_ . The -g represent the cordova node package is installing globally.<br/>
-_**Step 3:**_ After the successful installation of corodova package, the next step is to install JDK.For this purpose navigate to [Oracle official page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+_**Step 3:**_ After the successful installation of corodova package, the next step is to install JDK.For this purpose navigate to [Oracle official page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Download ans install _**JDK**_ package.
 
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/JDKFORPHONEGAP.png) 
 
