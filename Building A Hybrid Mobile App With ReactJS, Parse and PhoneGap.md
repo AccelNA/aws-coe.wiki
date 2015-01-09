@@ -91,6 +91,10 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 * The New York Times’s 2014 Red Carpet Project 
 
 ##<a name="Introduction-to-PhoneGap"></a>Introduction to PhoneGap
+#### What is PhoneGap?
+PhoneGap is mobile development framework introduced by Nitobi. PhoneGap is purchased by Adobe in 2011.  It is open source framework that allow user to build mobile app using standard HTML, CSS and Javascript.
+
+
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
 The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
