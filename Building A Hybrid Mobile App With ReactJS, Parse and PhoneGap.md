@@ -3,6 +3,7 @@ In this tutorial we will build simple web app, **Task Manager** with React JS an
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
 * [Introduction to ReactJS][]
+* [Introduction to PhoneGap][]
 * [Allow user to create new Task][]
 * [Conclusion][]
 
@@ -89,7 +90,7 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 * Sberbank
 * The New York Times’s 2014 Red Carpet Project 
 
-
+##<a name="Introduction-to-PhoneGap"></a>Introduction to PhoneGap
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
 The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
