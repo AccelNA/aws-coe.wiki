@@ -123,6 +123,10 @@ _**Step 3:**_ After the successful installation of corodova package, the next st
 _**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register the **_bin_** path of **_JDK_**.<br>
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/phonegapENVPath.png) 
 
+_**Step 5:**_ Install _**Eclipse**_ IDE. You need to configure ADT plugin, For this purpose you can follow this [link](http://developer.android.com/sdk/installing/installing-adt.html).
+
+ 
+
 _**Step 5:**_ Configure _**Eclipse**_ with _**android SDK**_.
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
