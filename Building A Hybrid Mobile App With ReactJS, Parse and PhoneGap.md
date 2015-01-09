@@ -125,8 +125,17 @@ _**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register
 
 _**Step 5:**_ Install _**Eclipse**_ IDE. You need to configure ADT plugin, For this purpose you can follow this [link](http://developer.android.com/sdk/installing/installing-adt.html).
 
-_**Step 5:**_ Next step is to install _**Winant**_.The winant is the windows installer for Apache ant. You can download Winant from [here](https://code.google.com/p/winant/downloads/detail?name=winant-install-v7.exe&can=2&q=).
+_**Step 6:**_ Next step is to install _**Winant**_.The winant is the windows installer for Apache ant. You can download Winant from [here](https://code.google.com/p/winant/downloads/detail?name=winant-install-v7.exe&can=2&q=).If you want to check your _**ant**_ is installed correctly, just type _**ant**_ in your command prompt.
 
+_**Step 7:**_ This step shows that to create app in _corodova_. Select node package command prompt. First point to your application directory, then type following command<br/>
+   
+_**corodova create taskmanager com.example.taskmanager taskmanager**_ <br/>
+
+change to that new created directory. <br>
+
+_**Step 8:**_ Create android platform for running your application. The command _**corodova platform add android**_ is using. The platform is created.
+
+_**Step 9:**_ Now you can build your application. Type _**corodova build**_ in your opened Nodejs package manager command prompt. 
 
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
