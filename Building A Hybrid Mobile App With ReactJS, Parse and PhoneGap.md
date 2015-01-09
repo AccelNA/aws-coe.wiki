@@ -231,6 +231,7 @@ The payload produced by the TaskAction is provided to the TaskStore through its 
 [Introduction to Parse]: #Basic-concept-of-Parse
 [Parse]: #Basic-concept-of-Parse
 [Introduction to ReactJS]: #Basic-concept-of-React-JS
+[Introduction to PhoneGap]: #Introduction-to-PhoneGap
 [Allow user to create new Task]: #Allow-user-to-create-new-Task
 [Conclusion]: #Conclusion
 [available here]:https://github.com/AccelNA/react-parse/blob/master/js/config/ConfigComp.js
