@@ -92,7 +92,17 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 
 ##<a name="Introduction-to-PhoneGap"></a>Introduction to PhoneGap
 #### What is PhoneGap?
-PhoneGap is mobile development framework introduced by Nitobi. PhoneGap is purchased by Adobe in 2011.  It is open source framework that allow user to build mobile app using standard HTML, CSS and Javascript.
+PhoneGap is mobile development framework introduced by Nitobi. PhoneGap is purchased by Adobe in 2011.  It is open source framework that allow user to build mobile app using standard HTML, CSS and Javascript. PhoneGap development  tool bundle Javascript, HTML and CSS files into platform specific deployment packages. 
+
+##### PhoneGap supports a wide variety of platforms:
+* iOS
+* Android
+* Windows 8
+* Windows Phone 7 and 8
+* BlackBerry 5.x+
+* WebOS
+* Symbian
+* Tizen
 
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
