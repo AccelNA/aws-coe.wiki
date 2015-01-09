@@ -156,6 +156,8 @@ _**Step 14:**_ Final step is RUN your application as android application as show
 
 _**Step 14:**_ Android Emulator will popup with your application.
 
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Final%20result.png) <br>
+
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
 The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
