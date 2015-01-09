@@ -113,14 +113,14 @@ The article assume you are already installed NodeJS in your system.Then you can 
 
 _**Step 1:**_ First we need to access [http://phonegap.com/](http://phonegap.com/), and choose menu   _**Developer->Install**_ . <br/>
 
-![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/IntroPage.png)
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/IntroPage.png)<br/>
 
-_**Step 2:**_ Select _**NodeJS **_command prompt, then exicute the command _**npm install -g cordova**_ . The -g represent the cordova node package is installing globally.<br/>
-_**Step 3:**_ After the successful installation of corodova package, the next step is to install JDK.For this purpose navigate to [Oracle official page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Download ans install _**JDK**_ package.
+_**Step 2:**_ Select _**NodeJS **_ command prompt, then exicute the command _**npm install -g cordova**_ . The -g represent the cordova node package is installing globally.<br/>
+_**Step 3:**_ After the successful installation of corodova package, the next step is to install JDK.For this purpose navigate to [Oracle official page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Download ans install _**JDK**_ package.<br>
 
-![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/JDKFORPHONEGAP.png) 
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/JDKFORPHONEGAP.png) <br>
 
-_**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register the **_bin_** path of **_JDK_**.
+_**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register the **_bin_** path of **_JDK_**.<br>
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/phonegapENVPath.png) 
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
