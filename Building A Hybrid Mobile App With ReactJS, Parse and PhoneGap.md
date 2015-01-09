@@ -125,9 +125,9 @@ _**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register
 
 _**Step 5:**_ Install _**Eclipse**_ IDE. You need to configure ADT plugin, For this purpose you can follow this [link](http://developer.android.com/sdk/installing/installing-adt.html).
 
- 
+_**Step 5:**_ Next step is to install _**Winant**_.The winant is the windows installer for Apache ant. You can download Winant from [here](https://code.google.com/p/winant/downloads/detail?name=winant-install-v7.exe&can=2&q=).
 
-_**Step 5:**_ Configure _**Eclipse**_ with _**android SDK**_.
+
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
