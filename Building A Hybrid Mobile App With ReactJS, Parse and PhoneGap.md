@@ -120,6 +120,9 @@ _**Step 3:**_ After the successful installation of corodova package, the next st
 
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/JDKFORPHONEGAP.png) 
 
+_**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register the **_bin_** path of **_JDK_**.
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/phonegapENVPath.png) 
+
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
 The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
