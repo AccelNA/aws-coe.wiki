@@ -148,6 +148,11 @@ _**Step 13:**_ Click right button your project and select _**properties**_. Choo
 
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/ResourceRemove.png) <br>
 
+_**Step 13:**_ Add HTML like index.html, CSS and Javascript files inside this _**www**_ folder.
+
+_**Step 14:**_ Final step is RUN your application as android application as shown below.<br>
+
+![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Runas%20%20Eclipse.png ) <br>
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
