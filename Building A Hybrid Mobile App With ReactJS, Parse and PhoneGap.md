@@ -1,4 +1,4 @@
-In this tutorial, we will build a simple web app, **Task Manager** with ReactJS and Parse, and finally package it as mobile app using PhoneGap. The purpose of this application is to create new task and add multiple notes to these particular task.
+In this tutorial, we will build a simple web app, **Task Manager** with ReactJS and Parse, and finally package it as mobile app using PhoneGap. The purpose of this application is to create new task and add multiple notes to these particular task. The source code of the app is available from [here](https://github.com/AccelNA/react-parse)
 ###Table of Contents  
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
