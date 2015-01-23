@@ -1,4 +1,4 @@
-In this tutorial, we build a simple web app, **Task Manager** with ReactJS and Parse, and finally package it as mobile app using PhoneGap. The purpose of this application is to create new task and add multiple notes to these particular task. The source code of the app is available from [here](https://github.com/AccelNA/react-parse).
+In this tutorial, we build a simple web app, **Task Manager** with ReactJS and Parse, and finally package it as mobile app using PhoneGap. The purpose of this application is to create new task and add multiple notes to these particular task.<br>The source code of the app is available from [here](https://github.com/AccelNA/react-parse).
 ###Table of Contents  
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
@@ -11,7 +11,7 @@ In this tutorial, we build a simple web app, **Task Manager** with ReactJS and P
 ### What is MBaaS? 
 **_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging_ and _crash reporting_ also consider as a service in MBaaS.
 ### Why MBaaS?
-  Web and mobile app require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer is begin to developing an app should need to redevelop each of these operation one by one. Developer can avoid all these repeat operation by MBaaS.
+  Web and mobile app require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer begins to develop an app should need to redevelop each of these operation one by one. Developer can avoid all these repeat operation by MBaaS.
 Then also app development team need to  
 * Reduce the development cost.
 * Reduce the development time. 
@@ -40,7 +40,7 @@ Parse is MBaaS provider, Which allow mobile app developer to forget server maint
 * Social integration(Facebook and Twitter). <br>
 
 ### How Parse?
-Parse provide rich set of SDKs and well written document available. Developer can easy to download and integrate with application. First, You need to register on free or paid plane (https://www.parse.com) based on your needs. Download and install Parse provided SDKs. In this tutorial will guide you through todo application based on Javascript SDK. You will note that the entire application is simple static file. This is the beauty of Parse application. No need to bother about backend services.  
+Parse provide rich set of SDKs and well written document available. Developer can easy to download and integrate with application. First, You need to register on free or paid plane (https://www.parse.com) based on your needs. Download and install Parse provided SDKs. In this tutorial will guide you through todo application based on Javascript SDK. You will note that the entire application is simple static file. This is the beauty of Parse application. No need to bother about back-end services.  
 
 ### Why Parse?
 Parse is the most popular MBaaS vendor than all other service providers. Parse Development makes creation of mobile apps easier because the developer is not hampered by concerns about complicated infrastructure and server maintenance. If you want to your data accessible outside of single device then you can use parse as backend service. Parse also  assure your push notification operation easily.
@@ -71,7 +71,7 @@ To implement interactions, we have a state to the component . State is set using
 ##### render
 The render method analyze _this.props_ and _this.state_ and return a single child component.
 ##### getInitialState
-This executes once during the lifecycle of the component and sets up the initial state of the component.
+This executes once during the life-cycle of the component and sets up the initial state of the component.
 ##### getDefaultProps
 To get the default props if the parent hasn't passed it. This invoked once and cached when the class is created.
 #### Lifecycle Methods
