@@ -1,4 +1,4 @@
-In this tutorial, we will build a simple web app, **Task Manager** with ReactJS and Parse, and finally package it as mobile app using PhoneGap. The purpose of this application is to create new task and add multiple notes to these particular task. The source code of the app is available from [here](https://github.com/AccelNA/react-parse).
+In this tutorial, we build a simple web app, **Task Manager** with ReactJS and Parse, and finally package it as mobile app using PhoneGap. The purpose of this application is to create new task and add multiple notes to these particular task. The source code of the app is available from [here](https://github.com/AccelNA/react-parse).
 ###Table of Contents  
 * [Introduction to MBaaS][]
 * [Introduction to Parse][]
@@ -8,7 +8,7 @@ In this tutorial, we will build a simple web app, **Task Manager** with ReactJS 
 * [Conclusion][]
 
 ##<a name="Basic-concept-of-MBaaS"></a>Introduction to MBaaS
-### What is MBaas? 
+### What is MBaaS? 
 **_Mobile Backend As A Service_**(MBaaS) is also known as **_Backend As A service_**. MBaaS is basically cloud computing category and which should be easy for developer setup backend operations. Some essential backend operations are _cloud based data storage_, _user management_, _push notification_ and _file management_. All these backend operations consider as service and provides full abstract layer on all these features. MBaaS is not a new idea. It is gradually grow up from Infrastructure As A Service(**IaaS**), Platform As A Service(**PaaS**). Some other backend service like _analytics_, _locations_, _messaging_ and _crash reporting_ also consider as a service in MBaaS.
 ### Why MBaaS?
   Web and mobile app require some similar set of operations on the backend like push notification, data storage, file management and user management. When a developer is begin to developing an app should need to redevelop each of these operation one by one. Developer can avoid all these repeat operation by MBaaS.
@@ -40,7 +40,7 @@ Parse is MBaaS provider, Which allow mobile app developer to forget server maint
 * Social integration(Facebook and Twitter). <br>
 
 ### How Parse?
-Parse provide rich set of SDKs and well written document available. Developer can easy to download and integrate with application. First, You need to register on free or paid plane (https://www.parse.com) based on your needs. Download and install Parse provided SDKs. In this tutorial will guide you through todo application based on Javascript SDK. You will note that the entire application is simple static file.This is the beauty of Parse application. No need to bother about backend services.  
+Parse provide rich set of SDKs and well written document available. Developer can easy to download and integrate with application. First, You need to register on free or paid plane (https://www.parse.com) based on your needs. Download and install Parse provided SDKs. In this tutorial will guide you through todo application based on Javascript SDK. You will note that the entire application is simple static file. This is the beauty of Parse application. No need to bother about backend services.  
 
 ### Why Parse?
 Parse is the most popular MBaaS vendor than all other service providers. Parse Development makes creation of mobile apps easier because the developer is not hampered by concerns about complicated infrastructure and server maintenance. If you want to your data accessible outside of single device then you can use parse as backend service. Parse also  assure your push notification operation easily.
@@ -64,12 +64,12 @@ The virtual DOM concept is an internal implementation, which makes out it’s am
 #### JSX
 JSX allows you to initialize React components by using an HTML-like syntax directly in your code. It is converted into JavaScript before being interpreted by the browser. JSX is completely optional ,we can also use regular JavaScript. We include /** @jsx React.DOM */ pragma at the beginning of your file! This tells JSX to process the file for React.
 #### PROPS
-We can use attributes in components is called props, short for properties. These are available in our component as this.props. They are passed from the parent and are owned by the parent. These are immutable.
+We can use attributes in components is called props, short for properties. These are available in our component as _this.props_. They are passed from the parent and are owned by the parent. These are immutable.
 #### State
-To implement interactions, we have a state to the component . State is set using the setState method, triggers UI updates.
+To implement interactions, we have a state to the component . State is set using the _setState_ method, triggers UI updates.
 #### Component Specifications
 ##### render
-The render method analyze this.props and this.state and return a single child component.
+The render method analyze _this.props_ and _this.state_ and return a single child component.
 ##### getInitialState
 This executes once during the lifecycle of the component and sets up the initial state of the component.
 ##### getDefaultProps
@@ -88,7 +88,7 @@ Accessing the DOM is still the slowest part of a modern web application; here is
 * Facebook.com
 * Khan Academy  
 * Sberbank
-* The New York Times’s 2014 Red Carpet Project 
+* The New York Times’ 2014 Red Carpet Project 
 
 ##<a name="Introduction-to-PhoneGap"></a>Introduction to PhoneGap
 #### What is PhoneGap?
@@ -109,7 +109,7 @@ The PhoneGap is purchased by Adobe, so later the name change to _**Corodova**_.
 
 #### How PhoneGap?
 There are different methods are available to deploy your application into the PhoneGap. But here we are following Command Line Interface(CLI). 
-The article assume you are already installed NodeJS in your system.Then you can follow the steps to build your first application with PhoneGap.
+The article assume you are already installed NodeJS in your system. Then you can follow the steps to build your first application with PhoneGap.
 
 _**Step 1:**_ First we need to access [http://phonegap.com/](http://phonegap.com/), and choose menu   _**Developer->Install**_ . <br/>
 
@@ -120,7 +120,7 @@ _**Step 3:**_ After the successful installation of corodova package, the next st
 
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/JDKFORPHONEGAP.png) <br>
 
-_**Step 4:**_ Now the _**JDK**_ is installed succefully. So you need to register the **_bin_** path of **_JDK_**.<br>
+_**Step 4:**_ Now the _**JDK**_ is installed successfully. So you need to register the **_bin_** path of **_JDK_**.<br>
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/phonegapENVPath.png) 
 
 _**Step 5:**_ Install _**Eclipse**_ IDE. You need to configure ADT plugin, For this purpose you can follow this [link](http://developer.android.com/sdk/installing/installing-adt.html).
@@ -140,7 +140,7 @@ _**Step 9:**_ Now you can build your application. Type _**corodova build**_ in y
 _**Step 10:**_ Open your IDE _**Eclispse**_. Select New project as shown below.<br/>
 ![PhoneGap](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EclipseIDE.png) <br>
 
-_**Step 11:**_ Select your builded project.
+_**Step 11:**_ Select your built project.
  
 _**Step 12:**_ Your HTML files under _**asset->www**_ folder. Sometime _**www**_ not shows in the list, then you need additional configuration.
 
@@ -160,7 +160,7 @@ _**Step 14:**_ Android Emulator will popup with your application.
 
 ##<a name="Allow-user-to-create-new-Task"></a>Allow user to create new Task<br>
 
-The intend of this application is to create task with multiple notes. Here we are using ReactJS as frontend and Parse is the backend service and we are following FLUX architectural pattern.  The UI of this application is given below. 
+The intend of this application is to create task with multiple notes. Here we are using ReactJS as front-end and Parse is the back-end service and we are following FLUX architectural pattern.  The UI of this application is given below. 
 
 ![Task Manager](https://github.com/AccelNA/aws-coe/blob/master/contents/images/taskmanager.JPG)
 
@@ -193,7 +193,7 @@ To run the app, simply open the index.html file in a browser  or setup an HTTP s
 
 ###Folder structure
 
-![FLUX folfer structure](https://github.com/AccelNA/aws-coe/blob/master/contents/images/flux%20app%20folder%20structure.JPG)
+![FLUX folder structure](https://github.com/AccelNA/aws-coe/blob/master/contents/images/flux%20app%20folder%20structure.JPG)
 
 ###Start up
 The bootstrap file of our application is app.js. It takes the TaskManagerApp component and renders it in the root element of the application.
@@ -266,7 +266,7 @@ In which we are adding another component ‘Notes ‘ for multiple notes.
 
 ###[TaskStore.js][]
 
-The application is used backend operation as a service. For this purpose we have used Parse.
+The application is used back-end operation as a service. For this purpose we have used Parse.
 Before going to coding section, we need some configuration. 
 
 **Step 1**: First, we create _**config**_ folder inside _**JS**_ folder. <br>
@@ -276,12 +276,12 @@ The source code of ConfigComp.js is [available here][] .<br>
 The source code of _TaskStore.js_ is available here.
 In this file contains all Parse service code.
 
-Here, We have functio name is _create()_. Inside function,First we create two tables names are _**TASK**_ and _**Note**_. 
+Here, We have function name is _create()_. Inside function,First we create two tables names are _**TASK**_ and _**Note**_. 
 Next line of code is to create object of the TASK table. 
 
 `var taskObject      =   new Task(); ` 
 
-WIth the help of _taskObject_ we assign value in each field. For  this purpose we have used  _**taskObject.set();**_ . After that Access Control List(ACL) is checking and with the help of `Note` object we have saved all value in data storage part of Parse.
+With the help of _taskObject_ we assign value in each field. For  this purpose we have used  _**taskObject.set();**_ . After that Access Control List(ACL) is checking and with the help of `Note` object we have saved all value in data storage part of Parse.
 
 The same procedure is used for update operation. For _**update**_ operation, we have used _**update()**_ function. [The source code are available here][]. 
 
@@ -293,7 +293,7 @@ The parse query function is using as shown below.
 The payload produced by the TaskAction is provided to the TaskStore through its registered callback. The TaskStore then broadcasts the 'change' event, and the TaskList responds by fetching the new collection of task items from the TaskStore and changing its state. This change in state causes the TaskApp component to call its own render() method, and the render() method of all of its descendants.
 
 ##<a name="Conclusion"></a>Conclusion 
-Here we have used three technologies. Parse,ReactJs and PhoneGap. The parse is completely takes the control over backend services,the react play magical role over frontend and PhoneGap bundle all HTML,CSS and Javascript files together and make to run in mobile devices.   
+Here we have used three technologies. Parse,ReactJs and PhoneGap. The parse is completely takes the control over back-end services,the react play magical role over front-end and PhoneGap bundle all HTML,CSS and Javascript files together and make to run in mobile devices.   
 
 
 [Introduction to MBaaS]: #Basic-concept-of-MBaaS
