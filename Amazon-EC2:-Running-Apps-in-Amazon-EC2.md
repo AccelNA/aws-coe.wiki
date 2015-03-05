@@ -3,6 +3,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
 ##Table of Contents
  * [EC2 Benefits][]
  * [Amazon EC2 Instance Types][]
+ * [Amazon EC2 Instance Families][]
 
 ###<a name="EC2-Benefits"></a>EC2 Benefits<br>
 ####Elastic
@@ -34,6 +35,9 @@ Amazon instances types means it is the various combination of memory, CPU and ne
 <tr><td>hs1.8xlarge</td>	<td>16</td>	<td>117</td>	 <td>24 x 2,000</td>	<td>10 Gigabit</td><td>Intel Xeon family</td></tr>
 </table>
 
+###<a name="Amazon-EC2-Instance-Families"></a>Amazon EC2 Instance Families<br>
+
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
+[Amazon EC2 Instance Families]: #Amazon-EC2-Instance-Families
