@@ -1,0 +1,1 @@
+Amazon EC2: how to launch your instance in minutes
