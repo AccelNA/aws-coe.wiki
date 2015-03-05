@@ -22,8 +22,14 @@ If you are running small application, then you can run your application at zero 
 
 ###<a name="Amazon-EC2-Instance-Types"></a>Amazon EC2 Instance Types<br>
 Amazon instances types means it is the various combination of memory, CPU and network capacity. 
-<table border="1"><tr><td>Instance Type</td>	<td>vCPU</td>	<td>Memory (GiB)</td>	 <td>Storage (GB)</td>	<td>Networking Performance</td>
-Physical Processor	Clock Speed (GHz)</tr></table>
+
+<table border="1">
+
+<tr><td>Instance Type</td>	<td>vCPU</td>	<td>Memory (GiB)</td>	 <td>Storage (GB)</td>	<td>Networking Performance</td><td>Physical Processor	Clock Speed (GHz)</td></tr>
+
+<tr><td>t2.micro</td>	<td>1</td>	<td>1</td>	 <td>EBS Only</td>	<td>Low to Moderate</td><td>Intel Xeon family</td></tr>
+
+</table>
 
 
 [EC2 Benefits]: #EC2-Benefits
