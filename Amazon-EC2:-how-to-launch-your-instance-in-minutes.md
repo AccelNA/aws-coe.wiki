@@ -8,6 +8,6 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
 Amazon EC2 enables you to increase or decrease capacity within a minutes. You can launch one to many instances at time.
 
 ####Complete controlled
-Amazon EC2 assure full control over the instanced which is created by you.
+Amazon EC2 assure full control over the instance which is created by you.
 
 [EC2 Benefits]: #EC2-Benefits
