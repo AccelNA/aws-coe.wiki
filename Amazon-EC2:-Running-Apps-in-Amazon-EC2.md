@@ -21,7 +21,7 @@ Amazon EC2 achieves different security level certification. It provides authenti
 If you are running small application, then you can run your application at zero cost. 
 
 ###<a name="Amazon-EC2-Instance-Types"></a>Amazon EC2 Instance Types<br>
-Amazon instances types means it is the various combination of memory, CPU and network capacity. 
+Amazon instances types means it is the various combination of memory, CPU and network capacity.Some Amazon EC2 Instance types are shown below. 
 
 <table border="1">
 
