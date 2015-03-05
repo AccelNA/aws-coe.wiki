@@ -36,7 +36,14 @@ Amazon instances types means it is the various combination of memory, CPU and ne
 </table>
 
 ###<a name="Amazon-EC2-Instance-Families"></a>Amazon EC2 Instance Families<br>
-
+Amazon Instance families is collection of Amazon instance types which satisfied common goals.There 6 types of EC2 families are available.
+####General Purpose
+####Compute optimized
+####Memory Optimized
+####Storage Optimized
+####Micro Instance
+####GPU
+ 
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
