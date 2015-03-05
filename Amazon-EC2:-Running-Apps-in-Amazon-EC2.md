@@ -13,4 +13,7 @@ Amazon EC2 assure full control over the instance which is created by you. You ca
 ####Reliable
 You can deploy varies application in Amazon EC2. The fundamental cloud feature like auto scaling and load balancing also providing with Amazon EC2. Amazon EC2 available in different zone across the world.
 
+####Security
+Amazon EC2 achieves different security level certification. It provides authentication and secure network data transactions.
+ 
 [EC2 Benefits]: #EC2-Benefits
