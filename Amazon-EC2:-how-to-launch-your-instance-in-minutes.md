@@ -1,1 +1,1 @@
-Amazon EC2: how to launch your instance in minutes
+Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is offered users can rent access to virtual computer.   
