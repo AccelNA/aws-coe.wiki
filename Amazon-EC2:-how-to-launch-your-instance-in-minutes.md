@@ -1,1 +1,1 @@
-Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is offered users can rent access to virtual computer.   
+Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is offered users can rent access to virtual computer. Each virtual computer is commonly known as _**instance**_.   
