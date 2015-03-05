@@ -17,6 +17,6 @@ You can deploy varies application in Amazon EC2. The fundamental cloud feature l
 Amazon EC2 achieves different security level certification. It provides authentication and secure network data transactions.
 
 ####Inexpensive
-If you are running small application, then you can run your application with zero cost. 
+If you are running small application, then you can run your application at zero cost. 
  
 [EC2 Benefits]: #EC2-Benefits
