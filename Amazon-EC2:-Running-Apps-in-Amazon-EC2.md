@@ -29,6 +29,7 @@ Amazon instances types means it is the various combination of memory, CPU and ne
 
 <tr><td>t2.micro</td>	<td>1</td>	<td>1</td>	 <td>EBS Only</td>	<td>Low to Moderate</td><td>Intel Xeon family</td></tr>
 
+<tr><td>t2.small</td>	<td>1</td>	<td>2</td>	 <td>EBS Only</td>	<td>Low to Moderate</td><td>Intel Xeon family</td></tr>
 </table>
 
 
