@@ -109,9 +109,13 @@ Here small demo application is building in PHP on Apache. Database is Mysql. So 
 
 Step 1: Hope you connected to remote server through Mobaxterm.
 
-Step 2: just enter a ubuntu command for updating all packages 
+Step 2: Enter a ubuntu command for updating all packages. All the necessary packages will update.  
 
-> sudo apt-get update
+`sudo apt-get update`
+
+Step 3:The next step is to install PHP, APACHE and MYSQL. The following command is using for this purpose.
+
+`sudo aptitude install apache2 php5-mysql libapache2-mod-php5 mysql-server ` 
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
