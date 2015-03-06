@@ -105,7 +105,13 @@ Final step is click _**OK**_ .Now you can access the remote instance from your d
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/SSHconnectionNN.png)  
 
 ###<a name="Running-an-App">Running an App</a>
+Here small demo application is building in PHP on Apache. Database is Mysql. So you need to install the nessesory packages in to new EC2 instance. Following step by step is shows to build an application.
 
+Step 1: Hope you connected to remote server through Mobaxterm.
+
+Step 2: just enter a ubuntu command for updating all packages 
+
+> sudo apt-get update
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
