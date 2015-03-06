@@ -198,6 +198,9 @@ After running all the above command all MySQL database mount in ebs1.
  `sudo mount /dev/xvdf /vol`
 
 Then you can access all your database which is created through previous instance. 
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/finalEBSAccess.png)
+
   
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
