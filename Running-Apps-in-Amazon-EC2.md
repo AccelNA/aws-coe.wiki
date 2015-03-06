@@ -3,6 +3,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
 ##Table of Contents
  * [EC2 Benefits][]
  * [Amazon Machine Images][]
+ * [Advantages of EC2 over Elastic Beanstalk][]
  * [Amazon EC2 Instance Types][]
  * [Amazon EC2 Instance Families][]
  * [Creating an Instance][]
@@ -29,6 +30,9 @@ If you are running small application, then you can run your application at zero 
 ###<a name="Amazon-Machine-Images"></a>Amazon Machine Images<br>
 The Amazon Machine Images(AMI) is an encrypted machine image that contains all necessary information to boot of operating system and software. <br>
 An _**Instance**_ is a system that running on amazon EC2 environment based on Amazon Machine Images(AMI) configuration.   
+
+###<a name="Advantages-of-EC2-over-Elastic-Beanstalk">Advantages of EC2 over Elastic Beanstalk</a>
+
 
 ###<a name="Amazon-EC2-Instance-Types"></a>Amazon EC2 Instance Types<br>
 Amazon instances types means it is the various combination of memory, CPU and network capacity.Some Amazon EC2 Instance types are shown below. 
@@ -211,3 +215,4 @@ Then you can access all your database which is created through previous instance
 [Accessing an Instance]: #Accessing-an-Instance
 [Running an App]: #Running-an-App
 [Elastic Block Storage]: #Elastic-Block-Storage
+[Advantages of EC2 over Elastic Beanstalk]: #Advantages-of-EC2-over-Elastic-Beanstalk
