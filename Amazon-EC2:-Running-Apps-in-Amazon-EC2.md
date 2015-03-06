@@ -68,6 +68,9 @@ When you are trying to build Game streaming, Video encoding  and other server si
 **Step 4:** Follow _**Configure instance**_ and Add _**Storage pages**_. Fifth page is _**Tag instance**_.Specify Key-value in tag instance page.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/TagInstance.png)
 
+**Step 5:** Configure security group page contains that controls the traffic of your instance. If you need to internet traffic the you should add _**HTTP**_ and _**HTTPS**_ ports.The images as shown below.
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/configPort.png)
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
