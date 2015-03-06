@@ -58,6 +58,7 @@ When you are trying to build Game streaming, Video encoding  and other server si
 
 ###<a name="Creating-an-Instance">Creating an Instance</a>
 
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EC2%20link.png)
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
