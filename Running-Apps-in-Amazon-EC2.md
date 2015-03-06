@@ -33,6 +33,12 @@ An _**Instance**_ is a system that running on amazon EC2 environment based on Am
 
 ###<a name="Advantages-of-EC2-over-Elastic-Beanstalk">Advantages of EC2 over Elastic Beanstalk</a>
 
+* If you need full control resources.
+* If you need application unlimited scaling.
+* If you need application unlimited customization.
+* If you need to run application on environment which is not available on Elastic Beanstalk.
+* If you need to install third party components(plugins) in your application.
+* If your application need different we server.  
 
 ###<a name="Amazon-EC2-Instance-Types"></a>Amazon EC2 Instance Types<br>
 Amazon instances types means it is the various combination of memory, CPU and network capacity.Some Amazon EC2 Instance types are shown below. 
@@ -136,7 +142,7 @@ Step 4: Now you need to check the PHP application installed successfully. First 
 Step 5: You need to edit or add new php pages in this instance then navigate to _**/var/www/html/**_ then delete current index.html page and add you php pages here.
 
 ###<a name="Elastic-Block-Storage">Elastic Block Storage</a>
-Amazon Elastic Block Storage(EBS)offers persistence block level storage for use with Amazon EC2. EBS assure secure and durable storage. It can easily scale up and scale down according to your needs.
+Amazon Elastic Block Storage(EBS) offers persistence block level storage for use with Amazon EC2. EBS assure secure and durable storage. It can easily scale up and scale down according to your needs.
 
 A automatic EBS volume will create with EC2. But when you are terminate the instance that EBS volume will delete. So you will lost entire data. The database data is very crucial in all application, you cannot lost these data at any cost. For avoiding these issue you need to store these data as backup. In this practical scenario you can use EBS volume.
 
