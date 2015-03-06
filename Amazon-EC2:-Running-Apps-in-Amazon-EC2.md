@@ -6,6 +6,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
  * [Amazon EC2 Instance Types][]
  * [Amazon EC2 Instance Families][]
  * [Creating an Instance][]
+ * [Accessing an Instance][]
 
 ###<a name="EC2-Benefits"></a>EC2 Benefits<br>
 ####Elastic
@@ -83,8 +84,11 @@ The final window of EC2 instance as follows
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/FinaloutEC2.png) 
 
 
+<a name="Accessing-an-Instance">Accessing an Instance<a/>
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
 [Amazon EC2 Instance Families]: #Amazon-EC2-Instance-Families
 [Creating an Instance]: #Creating-an-Instance
+[Accessing an Instance]: #Accessing-an-Instance
