@@ -89,6 +89,21 @@ You can access all the instance and customize our needs. For this purpose, first
 
 Next operation is make remote connection to newly installed instance.    
 
+Launch mobaxterm software.
+
+Click _**Session**_ Icon then click on _**SSH**_ Icon.
+ 
+Specify **Remote Host**. The Remote Host is the **Public IP** of newly launched instance.
+
+Enter User name for your instance. Here we launched ubuntu instance so we can use username _**ubuntu**_. Different operating system using different name.
+
+Upload your private key that was downloaded when new instance created. The private key is _**.pem**_ file.
+
+Final step is click _**OK**_ .Now you can access the remote instance from your desktop.
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/SSHconnectionNN.png)  
+
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
