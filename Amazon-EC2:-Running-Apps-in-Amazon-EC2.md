@@ -124,6 +124,10 @@ When this command is running you will get a page for configure MySQL password. E
 Step 3: After all installation completed, then restart web server Apache2 by following command.
 `sudo service apache2 restart`
 
+Step 4: Now you need to check the PHP application installed successfully. First copy **public DNS** or **public IP** from AWS EC2 management console page, then paste as new URL hit enter key. The final page shuold as follows. 
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/FinalPHPPage.png)  
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
