@@ -164,6 +164,24 @@ Mount that folder to newly attached EBS volume
 
 `sudo mount /dev/xvdf /ebs1`
 
+Move MySQl to EBS Volume by following command
+
+`sudo service mysql stop`
+`sudo mkdir /ebs1/etc /ebs1/lib /ebs1/log`
+`sudo mv /etc/mysql /ebs1/etc`
+`sudo mv /var/lib/mysql /ebs1/lib`
+`sudo mv /var/log/mysql /ebs1/log`
+`sudo mkdir /etc/mysql /var/lib/mysql /var/log/mysql`
+`echo "/ebs1/etc/mysql /etc/mysql none bind" | sudo tee -a /etc/fstab`
+`sudo mount /etc/mysql`
+`echo "/ebs1/lib/mysql /var/lib/mysql none bind" | sudo tee -a /etc/fstab`
+`sudo mount /var/lib/mysql`
+`echo "/ebs1/log/mysql /var/log/mysql none bind" | sudo tee -a /etc/fstab`
+`sudo mount /var/log/mysql`
+`sudo service mysql start`
+
+After running all these code all MySQL database mount in ebs1.
+
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
