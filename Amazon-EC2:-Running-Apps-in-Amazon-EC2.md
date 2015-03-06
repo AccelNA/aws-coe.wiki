@@ -56,4 +56,4 @@ When you are trying to build Game streaming, Video encoding  and other server si
 [EC2 Benefits]: #EC2-Benefits
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
 [Amazon EC2 Instance Families]: #Amazon-EC2-Instance-Families
-[Creatingan Instance]: #Creating-an-Instance
+[Creating an Instance]: #Creating-an-Instance
