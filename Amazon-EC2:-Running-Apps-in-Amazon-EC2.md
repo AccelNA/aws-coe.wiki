@@ -40,8 +40,9 @@ Amazon Instance families is collection of Amazon instance types which satisfied 
 ####General Purpose
 The General Purpose instances are mainly used in development environment, code repositories and low traffic web applications.when you are using small and mid-size database the general purpose instance are suitable than other instance category. **T2** and **M3** are comes under these general purpose category instances.
 ####Compute optimized
-
+The compute optimized instances are mainly used for high performance front end fleets, batch processing, distributed applications and video encoding. **C4** and **C3** type instances are comes under these category.
 ####Memory Optimized
+When you are trying to develop large database application or larger deployment of SAP, Microsoft share point then these type of instances are more suitable for you. **R3** type instances are memory optimized instances.   
 ####Storage Optimized
 ####Micro Instance
 ####GPU
