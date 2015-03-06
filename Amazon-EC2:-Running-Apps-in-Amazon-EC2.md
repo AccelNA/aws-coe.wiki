@@ -150,6 +150,18 @@ _**Step by step procedure showing how to create additional EBS vloume for curren
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EBSattachment.png)
 
+**Step 4:** Create a DATABSE as shown on _**Step2**_
+
+**Step 5:** Run following ubuntu command.
+`sudo mkfs -t ext3 /dev/xvdf`
+
+Create new folder 
+`sudo mkdir /ebs1`
+
+Mount that folder to newly attached EBS volume 
+sudo mount /dev/xvdf /ebs1
+
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
