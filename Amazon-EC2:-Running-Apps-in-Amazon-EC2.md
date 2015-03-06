@@ -8,6 +8,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
  * [Creating an Instance][]
  * [Accessing an Instance][]
  * [Running an App][]
+ * [Elastic Block Storage][]
 
 ###<a name="EC2-Benefits"></a>EC2 Benefits<br>
 ####Elastic
@@ -130,6 +131,8 @@ Step 4: Now you need to check the PHP application installed successfully. First 
 
 Step 5: You need to edit or add new php pages in this instance then navigate to _**/var/www/html/**_ then delete current index.html page and add you php pages here.
 
+<a name="Elastic-Block-Storage">Elastic Block Storage</a>
+
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
@@ -138,3 +141,4 @@ Step 5: You need to edit or add new php pages in this instance then navigate to 
 [Creating an Instance]: #Creating-an-Instance
 [Accessing an Instance]: #Accessing-an-Instance
 [Running an App]: #Running-an-App
+[Elastic Block Storage]: #Elastic-Block-Storage
