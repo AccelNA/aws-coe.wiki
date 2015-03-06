@@ -60,6 +60,7 @@ When you are trying to build Game streaming, Video encoding  and other server si
 **Step 1:** Login your Amazon account. Click EC2 service link on AWS management console. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EC2%20link.png)
 
+**Step 2:** Click _**Launch Instance**_ Button.
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
