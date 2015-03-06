@@ -153,13 +153,16 @@ _**Step by step procedure showing how to create additional EBS vloume for curren
 **Step 4:** Create a DATABSE as shown on _**Step2**_
 
 **Step 5:** Run following ubuntu command.
+
 `sudo mkfs -t ext3 /dev/xvdf`
 
 Create new folder 
+
 `sudo mkdir /ebs1`
 
 Mount that folder to newly attached EBS volume 
-sudo mount /dev/xvdf /ebs1
+
+`sudo mount /dev/xvdf /ebs1`
 
 
 [EC2 Benefits]: #EC2-Benefits
