@@ -146,6 +146,10 @@ _**Step by step procedure showing how to create additional EBS vloume for curren
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/MysqlDatabase.png)
 
+**Step 3:** Next attach New EBS volume attach with previously created EC2.Image as follows. 
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EBSattachment.png)
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
