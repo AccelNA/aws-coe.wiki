@@ -121,6 +121,8 @@ When this command is running you will get a page for configure MySQL password. E
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/MysqlPassword.png)  
 
+Step 3: After all installation completed, then restart web server Apache2 by following command.
+`sudo service apache2 restart`
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
