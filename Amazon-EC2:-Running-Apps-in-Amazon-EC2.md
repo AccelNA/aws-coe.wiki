@@ -38,8 +38,9 @@ Amazon instances types means it is the various combination of memory, CPU and ne
 ###<a name="Amazon-EC2-Instance-Families"></a>Amazon EC2 Instance Families<br>
 Amazon Instance families is collection of Amazon instance types which satisfied common goals.There 6 types of EC2 families are available.
 ####General Purpose
-The General Purpose instances are mainly used in development environment, code repositories and low traffic web applications.
+The General Purpose instances are mainly used in development environment, code repositories and low traffic web applications.when you are using small and mid-size database the general purpose instance are suitable than other instance category. **T2** and **M3** are comes under these general purpose category instances.
 ####Compute optimized
+
 ####Memory Optimized
 ####Storage Optimized
 ####Micro Instance
