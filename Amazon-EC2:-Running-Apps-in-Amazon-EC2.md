@@ -117,6 +117,10 @@ Step 3:The next step is to install PHP, APACHE and MYSQL. The following command 
 
 `sudo aptitude install apache2 php5-mysql libapache2-mod-php5 mysql-server ` 
 
+When this command is running you will get a page for configure MySQL password. Enter Mysql password for root user.The images as shown below.
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/MysqlPassword.png)  
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
