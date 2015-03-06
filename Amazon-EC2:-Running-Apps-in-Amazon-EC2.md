@@ -142,7 +142,9 @@ _**Step by step procedure showing how to create additional EBS vloume for curren
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EBSFirst.png)  
    
-**Step 2:**
+**Step 2:** For your application purpose, I consider previous EC2 instance. Then create MySql Database as follows.
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/MysqlDatabase.png)
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
