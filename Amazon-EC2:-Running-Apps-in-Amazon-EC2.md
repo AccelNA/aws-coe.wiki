@@ -136,8 +136,9 @@ Amazon Elastic Block Storage(EBS)offers persistence block level storage for use 
 
 A automatic EBS volume will create with EC2. But when you are terminate the instance that EBS volume will delete. So you will lost entire data. The database data is very crucial in all application, you cannot lost these data at any cost. For avoiding these issue you need to store these data as backup. In this practical scenario you can use EBS volume.
 
-_**Step by step procedure showing how to create additional EBS vloume for current instance and also demonstrate how this volume connect to another instance**_.   
-
+_**Step by step procedure showing how to create additional EBS vloume for current instance and also demonstrate how this volume connect to another instance**_. 
+  
+Step 1: First create a new EBS volume from AWS management console. Here you need special attention because the newly creating EBS volume and EC2 instance should be in same region. 
    
 
 [EC2 Benefits]: #EC2-Benefits
