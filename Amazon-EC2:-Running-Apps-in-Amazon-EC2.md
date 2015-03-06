@@ -166,19 +166,19 @@ Mount that folder to newly attached EBS volume
 
 Move MySQl to EBS Volume by following command
 
-`sudo service mysql stop`
-`sudo mkdir /ebs1/etc /ebs1/lib /ebs1/log`
-`sudo mv /etc/mysql /ebs1/etc`
-`sudo mv /var/lib/mysql /ebs1/lib`
-`sudo mv /var/log/mysql /ebs1/log`
-`sudo mkdir /etc/mysql /var/lib/mysql /var/log/mysql`
-`echo "/ebs1/etc/mysql /etc/mysql none bind" | sudo tee -a /etc/fstab`
-`sudo mount /etc/mysql`
-`echo "/ebs1/lib/mysql /var/lib/mysql none bind" | sudo tee -a /etc/fstab`
-`sudo mount /var/lib/mysql`
-`echo "/ebs1/log/mysql /var/log/mysql none bind" | sudo tee -a /etc/fstab`
-`sudo mount /var/log/mysql`
-`sudo service mysql start`
+`sudo service mysql stop`<br>
+`sudo mkdir /ebs1/etc /ebs1/lib /ebs1/log`<br>
+`sudo mv /etc/mysql /ebs1/etc`<br>
+`sudo mv /var/lib/mysql /ebs1/lib`<br>
+`sudo mv /var/log/mysql /ebs1/log`<br>
+`sudo mkdir /etc/mysql /var/lib/mysql /var/log/mysql`<br>
+`echo "/ebs1/etc/mysql /etc/mysql none bind" | sudo tee -a /etc/fstab`<br>
+`sudo mount /etc/mysql`<br>
+`echo "/ebs1/lib/mysql /var/lib/mysql none bind" | sudo tee -a /etc/fstab`<br>
+`sudo mount /var/lib/mysql`<br>
+`echo "/ebs1/log/mysql /var/log/mysql none bind" | sudo tee -a /etc/fstab`<br>
+`sudo mount /var/log/mysql`<br>
+`sudo service mysql start`<br>
 
 After running all these code all MySQL database mount in ebs1.
 
