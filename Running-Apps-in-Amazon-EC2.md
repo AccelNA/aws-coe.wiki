@@ -33,12 +33,12 @@ An _**Instance**_ is a system that running on amazon EC2 environment based on Am
 
 ###<a name="Advantages-of-EC2-over-Elastic-Beanstalk">Advantages of EC2 over Elastic Beanstalk</a>
 
-* If you need full control resources.
-* If you need application unlimited scaling.
-* If you need application unlimited customization.
-* If you need to run application on environment which is not available on Elastic Beanstalk.
+* If you need full control over resources.
+* If you need your application unlimited scaling.
+* If you need your application unlimited customization.
+* If you need to run your application on environment which is not available on Elastic Beanstalk.
 * If you need to install third party components(plugins) in your application.
-* If your application need different we server.  
+* If you need your application need different web servers.  
 
 ###<a name="Amazon-EC2-Instance-Types"></a>Amazon EC2 Instance Types<br>
 Amazon instances types means it is the various combination of memory, CPU and network capacity.Some Amazon EC2 Instance types are shown below. 
