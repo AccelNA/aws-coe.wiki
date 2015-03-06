@@ -182,6 +182,9 @@ Move MySQl to EBS Volume by following command
 
 After running all the above command all MySQL database mount in ebs1.
 
+Step 6:Detach this EBS from EC2 instance.
+ 
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/detachEBs.png)
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
