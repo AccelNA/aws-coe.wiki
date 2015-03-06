@@ -180,7 +180,7 @@ Move MySQl to EBS Volume by following command
 `sudo mount /var/log/mysql`<br>
 `sudo service mysql start`<br>
 
-After running all these code all MySQL database mount in ebs1.
+After running all the above command all MySQL database mount in ebs1.
 
 
 [EC2 Benefits]: #EC2-Benefits
