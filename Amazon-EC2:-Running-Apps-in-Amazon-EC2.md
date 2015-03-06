@@ -104,7 +104,7 @@ Final step is click _**OK**_ .Now you can access the remote instance from your d
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/SSHconnectionNN.png)  
 
-###<a href="Running-an-App">Running an App</a>
+###<a name="Running-an-App">Running an App</a>
 
 
 [EC2 Benefits]: #EC2-Benefits
