@@ -65,6 +65,7 @@ When you are trying to build Game streaming, Video encoding  and other server si
 **Step 3:** Choose any Amazon Machine Images(AMI). Here I am choosing _**Ubuntu**_ for demo purpose.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Amazon%20Machine%20Images.png)
 
+**Step 4:** Follow _**Configure instance**_ and Add _**Storage pages**_. Fifth page is _**Tag instance**_
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
