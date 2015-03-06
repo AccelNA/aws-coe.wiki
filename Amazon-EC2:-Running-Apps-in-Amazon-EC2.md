@@ -2,6 +2,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
     
 ##Table of Contents
  * [EC2 Benefits][]
+ * [Amazon Machine Images][]
  * [Amazon EC2 Instance Types][]
  * [Amazon EC2 Instance Families][]
  * [Creating an Instance][]
@@ -53,7 +54,9 @@ When you are trying to build Game streaming, Video encoding  and other server si
 
 ###<a name="Creating-an-Instance">Creating an Instance</a>
 
+
 [EC2 Benefits]: #EC2-Benefits
+[Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
 [Amazon EC2 Instance Families]: #Amazon-EC2-Instance-Families
 [Creating an Instance]: #Creating-an-Instance
