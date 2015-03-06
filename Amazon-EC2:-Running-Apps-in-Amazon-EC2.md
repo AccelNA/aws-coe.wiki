@@ -71,6 +71,8 @@ When you are trying to build Game streaming, Video encoding  and other server si
 **Step 5:** Configure security group page contains that controls the traffic of your instance. If you need to internet traffic the you should add _**HTTP**_ and _**HTTPS**_ ports.The images as shown below.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/configPort.png)
 
+**Step 6:** The final step is Review and Launch the Instance.For this purpose you just click _**Launch**_ Button. It may take few minutes for ready to use.
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
