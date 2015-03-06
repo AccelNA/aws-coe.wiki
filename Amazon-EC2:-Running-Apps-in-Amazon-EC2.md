@@ -44,9 +44,11 @@ The compute optimized instances are mainly used for high performance front end f
 ####Memory Optimized
 When you are trying to develop large database application or larger deployment of SAP, Microsoft share point then these type of instances are more suitable for you. **R3** type instances are memory optimized instances.   
 ####Storage Optimized
+NoSql databases like MongoDB or Cassandra, scale out transnational databases and cluster file systems are mainly used these category instances. **I2** instances are comes under Storage optimized instances.
 ####Micro Instance
+When we need to deploy small test application then micro instances are enough to meet your requirement.
 ####GPU
- 
+When you are trying to build Game streaming, Video encoding  and other server side graphics work then GPU instances are suitable for your application. **G2** typea are main GPU instances.
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
