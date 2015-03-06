@@ -195,6 +195,7 @@ After running all the above command all MySQL database mount in ebs1.
 **Step 11:** Run following command in your new instance terminal
 
 ` sudo mkdir -m 000 /vol`
+
  `sudo mount /dev/xvdf /vol`
 
 Then you can access all your database which is created through previous instance. 
