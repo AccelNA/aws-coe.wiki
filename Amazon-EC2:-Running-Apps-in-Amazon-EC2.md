@@ -182,10 +182,23 @@ Move MySQl to EBS Volume by following command
 
 After running all the above command all MySQL database mount in ebs1.
 
-Step 6:Detach this EBS from EC2 instance.
+**Step 6:** Detach this EBS from EC2 instance. The yu can terminate the current EC2 Instance.After terminate the instance, You need to create new instance.That instance should be in same region. 
  
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/detachEBs.png)
 
+**Step 7:** Create another instance. For create operation follow same operation as followed before.
+
+**Step 8:** Attach this instance with your old EBS volume.
+
+**Step 10:** Access this new instance through your SSH client tool. Here MobaXterm, steps already described as above.
+
+**Step 11:** Run following command in your new instance terminal
+
+` sudo mkdir -m 000 /vol`
+ `sudo mount /dev/xvdf /vol`
+
+Then you can access all your database which is created through previous instance. 
+  
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
