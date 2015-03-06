@@ -4,6 +4,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
  * [EC2 Benefits][]
  * [Amazon EC2 Instance Types][]
  * [Amazon EC2 Instance Families][]
+ * [Create an Instance][]
 
 ###<a name="EC2-Benefits"></a>EC2 Benefits<br>
 ####Elastic
@@ -50,6 +51,9 @@ When we need to deploy small test application then micro instances are enough to
 ####GPU
 When you are trying to build Game streaming, Video encoding  and other server side graphics work then GPU instances are suitable for your application. **G2** typea are main GPU instances.
 
+###Create an Instance
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
 [Amazon EC2 Instance Families]: #Amazon-EC2-Instance-Families
+[Create an Instance]: #Create-an-Instance
