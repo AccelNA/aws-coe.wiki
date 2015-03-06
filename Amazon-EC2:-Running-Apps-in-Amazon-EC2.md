@@ -57,7 +57,7 @@ When we need to deploy small test application then micro instances are enough to
 When you are trying to build Game streaming, Video encoding  and other server side graphics work then GPU instances are suitable for your application. **G2** typea are main GPU instances.
 
 ###<a name="Creating-an-Instance">Creating an Instance</a>
-
+**Step 1:** Login your Amazon account. Click EC2 service link on AWS management console. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EC2%20link.png)
 
 [EC2 Benefits]: #EC2-Benefits
