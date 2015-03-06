@@ -7,6 +7,7 @@ Elastic Cloud computing(_**EC2**_) is a service provided by Amazon, which is off
  * [Amazon EC2 Instance Families][]
  * [Creating an Instance][]
  * [Accessing an Instance][]
+ * [Running an Instance][]
 
 ###<a name="EC2-Benefits"></a>EC2 Benefits<br>
 ####Elastic
@@ -103,6 +104,8 @@ Final step is click _**OK**_ .Now you can access the remote instance from your d
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/SSHconnectionNN.png)  
 
+###<a href="Running-an-Instance"></a>
+
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
@@ -110,3 +113,4 @@ Final step is click _**OK**_ .Now you can access the remote instance from your d
 [Amazon EC2 Instance Families]: #Amazon-EC2-Instance-Families
 [Creating an Instance]: #Creating-an-Instance
 [Accessing an Instance]: #Accessing-an-Instance
+[Running an Instance]: #Running-an-Instance
