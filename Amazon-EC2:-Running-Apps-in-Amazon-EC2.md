@@ -79,6 +79,10 @@ After download operation you can click _**Launch**_ Button. The image are shown 
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/finalEc2.png)   
 
+The final window of EC2 instance as follows
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/FinaloutEC2.png) 
+
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
