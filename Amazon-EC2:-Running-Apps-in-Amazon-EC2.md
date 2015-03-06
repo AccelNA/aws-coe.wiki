@@ -71,7 +71,7 @@ When you are trying to build Game streaming, Video encoding  and other server si
 **Step 5:** Configure security group page contains that controls the traffic of your instance. If you need to internet traffic the you should add _**HTTP**_ and _**HTTPS**_ ports.The images as shown below.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/configPort.png)
 
-**Step 6:** The final step is Review and Launch the Instance.For this purpose you just click _**Launch**_ Button. When you click on Launch button a popup window will appear on the screen. In this popup window you need to specify key pair.Here i choose _**create a new key pair**_. This key pai is very important for future operation. Give a good key pair name.Then click _**Download Key pair**_. After download operation you can click _**Launch **_Button. The image are shown below.
+**Step 6:** The final step is Review and Launch the Instance.For this purpose you just click _**Launch**_ Button. When you click on Launch button a popup window will appear on the screen. In this popup window you need to specify key pair.Here i choose _**create a new key pair**_. This key pai is very important for future operation. Give a good key pair name.Then click _**Download Key pair**_. After download operation you can click _**Launch **_ Button. The image are shown below.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/finalEc2.png)   
 
 [EC2 Benefits]: #EC2-Benefits
