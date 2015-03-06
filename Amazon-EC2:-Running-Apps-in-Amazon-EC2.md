@@ -84,7 +84,7 @@ The final window of EC2 instance as follows
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/FinaloutEC2.png) 
 
 
-<a name="Accessing-an-Instance">Accessing an Instance<a/>
+###<a name="Accessing-an-Instance">Accessing an Instance<a/>
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
