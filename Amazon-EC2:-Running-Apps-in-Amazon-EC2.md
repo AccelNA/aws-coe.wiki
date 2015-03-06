@@ -138,8 +138,11 @@ A automatic EBS volume will create with EC2. But when you are terminate the inst
 
 _**Step by step procedure showing how to create additional EBS vloume for current instance and also demonstrate how this volume connect to another instance**_. 
   
-Step 1: First create a new EBS volume from AWS management console. Here you need special attention because the newly creating EBS volume and EC2 instance should be in same region. 
+**Step 1:** First create a new EBS volume from AWS management console. Here you need special attention because the newly creating EBS volume and EC2 instance should be in same region. 
+
+![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/EBSFirst.png)  
    
+**Step 2:**
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
