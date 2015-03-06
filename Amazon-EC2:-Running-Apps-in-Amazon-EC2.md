@@ -128,6 +128,9 @@ Step 4: Now you need to check the PHP application installed successfully. First 
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/FinalPHPPage.png)  
 
+Step 5: You need to edit or add new php pages in this instance then navigate to _**/var/www/html/**_ then delete current index.html page and add you php pages here.
+
+
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
 [Amazon EC2 Instance Types]: #Amazon-EC2-Instance-Types
