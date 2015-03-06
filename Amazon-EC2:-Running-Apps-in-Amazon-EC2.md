@@ -85,7 +85,9 @@ The final window of EC2 instance as follows
 
 
 ###<a name="Accessing-an-Instance">Accessing an Instance<a/>
-You can access all the instance and customize our needs. For this purpose, first download any SSH tools. Here I used [MobaXterm](http://mobaxterm.mobatek.net/).Download and install this tool in your windows desktop.   
+You can access all the instance and customize our needs. For this purpose, first download any SSH tools. Here I used [MobaXterm](http://mobaxterm.mobatek.net/). Download and install this tool in your windows desktop. After successful installation you can launch mobaxterm software just double click on desktop icon.
+
+Next operation is make remote connection to newly installed instance.    
 
 [EC2 Benefits]: #EC2-Benefits
 [Amazon Machine Images]: #Amazon-Machine-Images
