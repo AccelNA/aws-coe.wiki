@@ -3,7 +3,7 @@
 <tags ms.service="Building A Simple Web App On AWS With DynamoDB and S3" ms.workload="mobile" ms.tgt_pltfrm="na" ms.devlang="na" ms.topic="article" ms.date="12/02/2014" ms.author="AccelFrontline" />
 
 In this tutorial we will build a user registration and login page with Amazon DynamoDB and Amazon S3.
-###Goals 
+### Goals 
 The goal of the application are simple:<br>
 * [Allow any user to register][]
 * [Allow all registered users to signIn][]
@@ -15,9 +15,9 @@ The goal of the application are simple:<br>
 **At the end of this tutorial series the application should look like these:**
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/Final%20page.JPG)
 <br><br>
-##Requirements<br>
+## Requirements<br>
 We assume that you are familiar with PHP code, to know how to setup PHP SDK and familiar with windows terminal. For more detail to setup Amazon PHP SDK [visit here][]. Here all the data are stored in DynamoDB and images are uploaded in S3 buckets. The basic concept of [DynamoDB][] and [S3][] bucket explained here.
-##Folder Structure<br>
+## Folder Structure<br>
 The diagram below shows the folder structure of the application. 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/folder%20stracture.JPG)<br><br>
 You can download the source code of this application from [here](https://github.com/AccelNA/aws-coe/tree/master/demos/user-registration). Just put all these code into your PHP SDK installed directory. Normally it is **/www/your application folder name/**. You need some more configuration for running this application.<br>
@@ -41,12 +41,12 @@ Create a file _**config.php**_. This file should be placed in root directory whi
 Now your files and folder are ready to run. But we need to create some more items like S3 bucket and Database.
  So let's move to create a S3 bucket. The purpose of this bucket is to store the uploaded images for future purpose.
 
-####How to create a S3 bucket.<br>
+#### How to create a S3 bucket.<br>
 **Step 1: After login amazon account,select S3 service from amazon services**.<br>
 **Step 2: Click _Create Button_,It will generate a popup window and fill bucket name and region.**<br>
 Now your bucket is ready to use.<br>
  
-####How to create database in DynamoDb.<br>
+#### How to create database in DynamoDb.<br>
 Assume you logged in to amazon account. <br>
 **Step 1: Select Amazon service DynamoDb and make sure about your region.**<br>
 **Step 2: Click _Create Table_ button.**<br>
@@ -60,7 +60,7 @@ Assume you logged in to amazon account. <br>
 <br>
 Now you can run your application. But you should understand the code in detail.
 
-##<a name="It-should-allow-any-user-to-register"></a>Allow any user to register
+## <a name="It-should-allow-any-user-to-register"></a>Allow any user to register
 In this page user can register their details. **index.php** is used for this pupose. You will get [entire code from here][]. We are trying to explain small part of this code.
 
          <?php
@@ -99,7 +99,7 @@ Some essential files are included. For creating new item in table DynamoDb using
 User registration interface is:
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20registration.PNG)<br>
 
-##<a name="It-should-allow-registered-user-can-signIn"></a>Allow registered user can signIn
+## <a name="It-should-allow-registered-user-can-signIn"></a>Allow registered user can signIn
 Email address and password is used for login purpose. The user interface of login page as follows.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/user%20login.PNG)<br>
 The use login page also have some PHP code for handling DynamoDb operation.<br><br>
@@ -119,38 +119,38 @@ In the above code $client->getItem() is used to fetch user details from database
 ##<a name="It-should-allow-logged-user-can-logout"></a>Allow logged user to logout
 The logout.php file is used for user sign out page. This file contains simple php session clear code.
 
-##<a name="It-provides-basic-concept-of-DynamoDb"></a>Basic concept of DynamoDB
+## <a name="It-provides-basic-concept-of-DynamoDb"></a>Basic concept of DynamoDB
 DynamoDB is the first non relational database which is developed at Amazon. Amazon DynamoDB data are stored in solid state drivers(SSD) and replicate it synchronously across multiple availability zones. DynamoDB is fully managed NOSQL database with high performance and scalability. Amazon DynamoDB offeres high availability,reliability, and incremental scalability, with no limits on dataset. <br>
-####Features of DynamoDB
+#### Features of DynamoDB
 * DynamoDB is accessible via simple web service APIs.<br>
 * Serve any level of traffic.<br>
 * Store and retrieve any amount of data.<br>
 * Pay for what you use.<br>
 
-####Data Model
+#### Data Model
 
-#####Table,Items and Attributes
+##### Table,Items and Attributes
 
 * Table is collection of items.
 * Items is collection of attributes(name-value pairs).
 * Primary Key(Hash Key) required.
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/NOSQL%20Table.png)<br>.
   
-#####Data Types
+##### Data Types
 * Scalar Data types:<br>
 String, Binary and Number.<br>
 * Multi Values Data types:<br>
 String set, Binary set and Number set.<br>
 
-#####Primary Key
+##### Primary Key
 * Hash Key
 * Hash + Range Key
 
 ![Management console](https://github.com/AccelNA/aws-coe/blob/master/contents/images/DynamoDb%20where%20and%20not.png)<br>.
-##<a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
+## <a name="It-provides-basic-concept-of-S3"></a>Basic concept of S3
 Managing, distributing and storing data is very big challenge. We should need more storage space in every day. Building and maintaining more server need high cost and man power. What is the solution all these headaches? answer is amazon S3( Simple Storage Service).<br>S3 allow unlimited storage of objects or files. All data are kept unauthorized access through authentication mechanism. All the objects are stored in buckets. Buckets are simply a container for files or objects. A key is avalibale for each object in bucket. A bucket and key together uniquely identify an object in S3.  
 
-##<a name="Conclusion"></a>Conclusion
+## <a name="Conclusion"></a>Conclusion
 So, in this way we can create a simple user registration and login page. This article also covered creation of S3 bucket and DynamoDB. 
 
 [Allow any user to register]: #It-should-allow-any-user-to-register
